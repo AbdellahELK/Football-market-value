@@ -1,591 +1,590 @@
-name,club,url,age,nationality,height,position,preferred_foot,contract_until,market_value
-#13 Marcus Bettinelli,Manchester City,https://www.transfermarkt.com/marcus-bettinelli/profil/spieler/116648,,,,,,,
-#45 Abdukodir Khusanov,Manchester City,https://www.transfermarkt.com/abdukodir-khusanov/profil/spieler/763079,,,,,,,
-#11 J��r��,Manchester City,https://www.transfermarkt.com/jeremy-doku/profil/spieler/486049,,,,,,,
-#8 Mateo Kovacic,Manchester City,https://www.transfermarkt.com/mateo-kovacic/profil/spieler/51471,,,,,,,
-#41 Sverre Nypan,Manchester City,https://www.transfermarkt.com/sverre-nypan/profil/spieler/911736,,,,,,,
-#4 Tijjani Reijnders,Manchester City,https://www.transfermarkt.com/tijjani-reijnders/profil/spieler/460939,,,,,,,
-#14 Nico Gonz��,Manchester City,https://www.transfermarkt.com/nico-gonzalez/profil/spieler/466805,,,,,,,
-Josh Wilson-Esbrand,Manchester City,https://www.transfermarkt.com/josh-wilson-esbrand/profil/spieler/576121,,,,,,,
-#1 James Trafford,Manchester City,https://www.transfermarkt.com/james-trafford/profil/spieler/566799,,,,,,,
-#7 Omar Marmoush,Manchester City,https://www.transfermarkt.com/omar-marmoush/profil/spieler/445939,,,,,,,
-Issa Kabor�,Manchester City,https://www.transfermarkt.com/issa-kabore/profil/spieler/649452,,,,,,,
-Elliot Anderson,Manchester City,https://www.transfermarkt.com/elliot-anderson/profil/spieler/567576,,,,,,,
-#16 Rodri,Manchester City,https://www.transfermarkt.com/rodri/profil/spieler/357565,,,,,,,
-Juma Bah,Manchester City,https://www.transfermarkt.com/juma-bah/profil/spieler/1121298,,,,,,,
-Vitor Reis,Manchester City,https://www.transfermarkt.com/vitor-reis/profil/spieler/1005575,,,,,,,
-#9 Erling Haaland,Manchester City,https://www.transfermarkt.com/erling-haaland/profil/spieler/418560,,,,,,,
-#21 Rayan A��t-N,Manchester City,https://www.transfermarkt.com/rayan-ait-nouri/profil/spieler/578391,,,,,,,
-#33 Nico O'Reilly,Manchester City,https://www.transfermarkt.com/nico-oreilly/profil/spieler/743413,,,,,,,
-#25 Gianluigi Donnarumma,Manchester City,https://www.transfermarkt.com/gianluigi-donnarumma/profil/spieler/315858,,,,,,,
-#82 Rico Lewis,Manchester City,https://www.transfermarkt.com/rico-lewis/profil/spieler/701057,,,,,,,
-Mathys Detourbet,Manchester City,https://www.transfermarkt.com/mathys-detourbet/profil/spieler/1171981,,,,,,,
-#47 Phil Foden,Manchester City,https://www.transfermarkt.com/phil-foden/profil/spieler/406635,,,,,,,
-Jack Grealish,Manchester City,https://www.transfermarkt.com/jack-grealish/profil/spieler/203460,,,,,,,
-Claudio Echeverri,Manchester City,https://www.transfermarkt.com/claudio-echeverri/profil/spieler/994536,,,,,,,
-#15 Marc Gu��,Manchester City,https://www.transfermarkt.com/marc-guehi/profil/spieler/392757,,,,,,,
-#27 Matheus Nunes,Manchester City,https://www.transfermarkt.com/matheus-nunes/profil/spieler/601883,,,,,,,
-#44 Kalvin Phillips,Manchester City,https://www.transfermarkt.com/kalvin-phillips/profil/spieler/351749,,,,,,,
-#3 R��ben ,Manchester City,https://www.transfermarkt.com/ruben-dias/profil/spieler/258004,,,,,,,
-#6 Nathan Ak�,Manchester City,https://www.transfermarkt.com/nathan-ake/profil/spieler/177476,,,,,,,
-#42 Antoine Semenyo,Manchester City,https://www.transfermarkt.com/antoine-semenyo/profil/spieler/583255,,,,,,,
-#24 Josko Gvardiol,Manchester City,https://www.transfermarkt.com/josko-gvardiol/profil/spieler/475959,,,,,,,
-#68 Max Alleyne,Manchester City,https://www.transfermarkt.com/max-alleyne/profil/spieler/843595,,,,,,,
-#10 Rayan Cherki,Manchester City,https://www.transfermarkt.com/rayan-cherki/profil/spieler/607223,,,,,,,
-#26 Savinho,Manchester City,https://www.transfermarkt.com/savinho/profil/spieler/743591,,,,,,,
-#33 Riccardo Calafiori,Arsenal FC,https://www.transfermarkt.com/riccardo-calafiori/profil/spieler/502821,,,,,,,
-#23 Mikel Merino,Arsenal FC,https://www.transfermarkt.com/mikel-merino/profil/spieler/338424,,,,,,,
-#36 Mart��n Zubim,Arsenal FC,https://www.transfermarkt.com/martin-zubimendi/profil/spieler/423440,,,,,,,
-#4 Ben White,Arsenal FC,https://www.transfermarkt.com/ben-white/profil/spieler/335721,,,,,,,
-Reiss Nelson,Arsenal FC,https://www.transfermarkt.com/reiss-nelson/profil/spieler/340325,,,,,,,
-#6 Gabriel,Arsenal FC,https://www.transfermarkt.com/gabriel/profil/spieler/435338,,,,,,,
-Ethan Nwaneri,Arsenal FC,https://www.transfermarkt.com/ethan-nwaneri/profil/spieler/890719,,,,,,,
-#5 Piero Hincapi�,Arsenal FC,https://www.transfermarkt.com/piero-hincapie/profil/spieler/659813,,,,,,,
-#7 Bukayo Saka,Arsenal FC,https://www.transfermarkt.com/bukayo-saka/profil/spieler/433177,,,,,,,
-#14 Viktor Gy��k,Arsenal FC,https://www.transfermarkt.com/viktor-gyokeres/profil/spieler/325443,,,,,,,
-#12 Jurri��n Ti,Arsenal FC,https://www.transfermarkt.com/jurrien-timber/profil/spieler/420243,,,,,,,
-#11 Gabriel Martinelli,Arsenal FC,https://www.transfermarkt.com/gabriel-martinelli/profil/spieler/655488,,,,,,,
-#49 Myles Lewis-Skelly,Arsenal FC,https://www.transfermarkt.com/myles-lewis-skelly/profil/spieler/890721,,,,,,,
-#1 David Raya,Arsenal FC,https://www.transfermarkt.com/david-raya/profil/spieler/262749,,,,,,,
-#41 Declan Rice,Arsenal FC,https://www.transfermarkt.com/declan-rice/profil/spieler/357662,,,,,,,
-#8 Martin ��deg,Arsenal FC,https://www.transfermarkt.com/martin-odegaard/profil/spieler/316264,,,,,,,
-#3 Cristhian Mosquera,Arsenal FC,https://www.transfermarkt.com/cristhian-mosquera/profil/spieler/646750,,,,,,,
-F��bio Vi,Arsenal FC,https://www.transfermarkt.com/fabio-vieira/profil/spieler/537598,,,,,,,
-#56 Max Dowman,Arsenal FC,https://www.transfermarkt.com/max-dowman/profil/spieler/1187629,,,,,,,
-#29 Kai Havertz,Arsenal FC,https://www.transfermarkt.com/kai-havertz/profil/spieler/309400,,,,,,,
-#20 Noni Madueke,Arsenal FC,https://www.transfermarkt.com/noni-madueke/profil/spieler/503987,,,,,,,
-#2 William Saliba,Arsenal FC,https://www.transfermarkt.com/william-saliba/profil/spieler/495666,,,,,,,
-#19 Leandro Trossard,Arsenal FC,https://www.transfermarkt.com/leandro-trossard/profil/spieler/144028,,,,,,,
-#9 Gabriel Jesus,Arsenal FC,https://www.transfermarkt.com/gabriel-jesus/profil/spieler/363205,,,,,,,
-#16 Christian N��rg,Arsenal FC,https://www.transfermarkt.com/christian-norgaard/profil/spieler/148367,,,,,,,
-#10 Eberechi Eze,Arsenal FC,https://www.transfermarkt.com/eberechi-eze/profil/spieler/479999,,,,,,,
-#13 Kepa Arrizabalaga,Arsenal FC,https://www.transfermarkt.com/kepa-arrizabalaga/profil/spieler/192279,,,,,,,
-#21 Jorrel Hato,Chelsea FC,https://www.transfermarkt.com/jorrel-hato/profil/spieler/904802,,,,,,,
-#6 Levi Colwill,Chelsea FC,https://www.transfermarkt.com/levi-colwill/profil/spieler/614258,,,,,,,
-Nicolas Jackson,Chelsea FC,https://www.transfermarkt.com/nicolas-jackson/profil/spieler/776890,,,,,,,
-#1 Robert S��n,Chelsea FC,https://www.transfermarkt.com/robert-sanchez/profil/spieler/403151,,,,,,,
-#44 Gabriel Slonina,Chelsea FC,https://www.transfermarkt.com/gabriel-slonina/profil/spieler/656316,,,,,,,
-#24 Reece James,Chelsea FC,https://www.transfermarkt.com/reece-james/profil/spieler/472423,,,,,,,
-#7 Pedro Neto,Chelsea FC,https://www.transfermarkt.com/pedro-neto/profil/spieler/487465,,,,,,,
-#5 Beno��t Badias,Chelsea FC,https://www.transfermarkt.com/benoit-badiashile/profil/spieler/463603,,,,,,,
-#25 Mois��s Cai,Chelsea FC,https://www.transfermarkt.com/moises-caicedo/profil/spieler/687626,,,,,,,
-#29 Wesley Fofana,Chelsea FC,https://www.transfermarkt.com/wesley-fofana/profil/spieler/475411,,,,,,,
-Axel Disasi,Chelsea FC,https://www.transfermarkt.com/axel-disasi/profil/spieler/386047,,,,,,,
-#14 D��rio Es,Chelsea FC,https://www.transfermarkt.com/dario-essugo/profil/spieler/670717,,,,,,,
-Denner,Chelsea FC,https://www.transfermarkt.com/denner/profil/spieler/1261640,,,,,,,
-#4 Tosin Adarabioyo,Chelsea FC,https://www.transfermarkt.com/tosin-adarabioyo/profil/spieler/258878,,,,,,,
-#23 Trevoh Chalobah,Chelsea FC,https://www.transfermarkt.com/trevoh-chalobah/profil/spieler/346314,,,,,,,
-#8 Enzo Fern��,Chelsea FC,https://www.transfermarkt.com/enzo-fernandez/profil/spieler/648195,,,,,,,
-Mykhaylo Mudryk,Chelsea FC,https://www.transfermarkt.com/mykhaylo-mudryk/profil/spieler/537860,,,,,,,
-Geovany Quenda,Chelsea FC,https://www.transfermarkt.com/geovany-quenda/profil/spieler/1138758,,,,,,,
-Aar��n Ansel,Chelsea FC,https://www.transfermarkt.com/aaron-anselmino/profil/spieler/1145504,,,,,,,
-Tyrique George,Chelsea FC,https://www.transfermarkt.com/tyrique-george/profil/spieler/936874,,,,,,,
-#10 Cole Palmer,Chelsea FC,https://www.transfermarkt.com/cole-palmer/profil/spieler/568177,,,,,,,
-Marco Palestra,Chelsea FC,https://www.transfermarkt.com/marco-palestra/profil/spieler/895937,,,,,,,
-#11 Jamie Gittens,Chelsea FC,https://www.transfermarkt.com/jamie-gittens/profil/spieler/670882,,,,,,,
-#27 Malo Gusto,Chelsea FC,https://www.transfermarkt.com/malo-gusto/profil/spieler/620322,,,,,,,
-#9 Liam Delap,Chelsea FC,https://www.transfermarkt.com/liam-delap/profil/spieler/610849,,,,,,,
-#45 Rom��o L,Chelsea FC,https://www.transfermarkt.com/romeo-lavia/profil/spieler/628451,,,,,,,
-#12 Filip J��rge,Chelsea FC,https://www.transfermarkt.com/filip-jorgensen/profil/spieler/585323,,,,,,,
-#28 Teddy Sharman-Lowe,Chelsea FC,https://www.transfermarkt.com/teddy-sharman-lowe/profil/spieler/731466,,,,,,,
-Caleb Wiley,Chelsea FC,https://www.transfermarkt.com/caleb-wiley/profil/spieler/746833,,,,,,,
-Emmanuel Emegha,Chelsea FC,https://www.transfermarkt.com/emmanuel-emegha/profil/spieler/559328,,,,,,,
-David Datro Fofana,Chelsea FC,https://www.transfermarkt.com/david-datro-fofana/profil/spieler/787232,,,,,,,
-Mike Penders,Chelsea FC,https://www.transfermarkt.com/mike-penders/profil/spieler/834397,,,,,,,
-#19 Mamadou Sarr,Chelsea FC,https://www.transfermarkt.com/mamadou-sarr/profil/spieler/910905,,,,,,,
-#34 Josh Acheampong,Chelsea FC,https://www.transfermarkt.com/josh-acheampong/profil/spieler/1004708,,,,,,,
-#41 Est��,Chelsea FC,https://www.transfermarkt.com/estevao/profil/spieler/1056993,,,,,,,
-#17 Andrey Santos,Chelsea FC,https://www.transfermarkt.com/andrey-santos/profil/spieler/743600,,,,,,,
-#38 Marc Guiu,Chelsea FC,https://www.transfermarkt.com/marc-guiu/profil/spieler/938158,,,,,,,
-#49 Alejandro Garnacho,Chelsea FC,https://www.transfermarkt.com/alejandro-garnacho/profil/spieler/811779,,,,,,,
-#20 Jo��o P,Chelsea FC,https://www.transfermarkt.com/joao-pedro/profil/spieler/626724,,,,,,,
-#18 Cody Gakpo,Liverpool FC,https://www.transfermarkt.com/cody-gakpo/profil/spieler/434675,,,,,,,
-#15 Giovanni Leoni,Liverpool FC,https://www.transfermarkt.com/giovanni-leoni/profil/spieler/1086619,,,,,,,
-#17 Curtis Jones,Liverpool FC,https://www.transfermarkt.com/curtis-jones/profil/spieler/433188,,,,,,,
-J��r��my,Liverpool FC,https://www.transfermarkt.com/jeremy-jacquet/profil/spieler/1004301,,,,,,,
-#21 Konstantinos Tsimikas,Liverpool FC,https://www.transfermarkt.com/konstantinos-tsimikas/profil/spieler/338070,,,,,,,
-Harvey Elliott,Liverpool FC,https://www.transfermarkt.com/harvey-elliott/profil/spieler/565822,,,,,,,
-#8 Dominik Szoboszlai,Liverpool FC,https://www.transfermarkt.com/dominik-szoboszlai/profil/spieler/451276,,,,,,,
-#10 Alexis Mac Allister,Liverpool FC,https://www.transfermarkt.com/alexis-mac-allister/profil/spieler/534033,,,,,,,
-#6 Milos Kerkez,Liverpool FC,https://www.transfermarkt.com/milos-kerkez/profil/spieler/730861,,,,,,,
-V��ctor Mu,Liverpool FC,https://www.transfermarkt.com/victor-munoz/profil/spieler/935231,,,,,,,
-#2 Joe Gomez,Liverpool FC,https://www.transfermarkt.com/joe-gomez/profil/spieler/256178,,,,,,,
-#30 Jeremie Frimpong,Liverpool FC,https://www.transfermarkt.com/jeremie-frimpong/profil/spieler/484547,,,,,,,
-#43 Stefan Bajcetic,Liverpool FC,https://www.transfermarkt.com/stefan-bajcetic/profil/spieler/864799,,,,,,,
-#95 Harvey Davies,Liverpool FC,https://www.transfermarkt.com/harvey-davies/profil/spieler/706815,,,,,,,
-#38 Ryan Gravenberch,Liverpool FC,https://www.transfermarkt.com/ryan-gravenberch/profil/spieler/478573,,,,,,,
-#25 Giorgi Mamardashvili,Liverpool FC,https://www.transfermarkt.com/giorgi-mamardashvili/profil/spieler/502676,,,,,,,
-#47 Calvin Ramsay,Liverpool FC,https://www.transfermarkt.com/calvin-ramsay/profil/spieler/633652,,,,,,,
-#14 Federico Chiesa,Liverpool FC,https://www.transfermarkt.com/federico-chiesa/profil/spieler/341092,,,,,,,
-#4 Virgil van Dijk,Liverpool FC,https://www.transfermarkt.com/virgil-van-dijk/profil/spieler/139208,,,,,,,
-#22 Hugo Ekitik�,Liverpool FC,https://www.transfermarkt.com/hugo-ekitike/profil/spieler/709726,,,,,,,
-#12 Conor Bradley,Liverpool FC,https://www.transfermarkt.com/conor-bradley/profil/spieler/624258,,,,,,,
-#28 Freddie Woodman,Liverpool FC,https://www.transfermarkt.com/freddie-woodman/profil/spieler/226049,,,,,,,
-#9 Alexander Isak,Liverpool FC,https://www.transfermarkt.com/alexander-isak/profil/spieler/349066,,,,,,,
-#42 Trey Nyoni,Liverpool FC,https://www.transfermarkt.com/trey-nyoni/profil/spieler/1045123,,,,,,,
-#3 Wataru Endo,Liverpool FC,https://www.transfermarkt.com/wataru-endo/profil/spieler/146310,,,,,,,
-#1 Alisson,Liverpool FC,https://www.transfermarkt.com/alisson/profil/spieler/105470,,,,,,,
-Vitezslav Jaros,Liverpool FC,https://www.transfermarkt.com/vitezslav-jaros/profil/spieler/486604,,,,,,,
-#7 Florian Wirtz,Liverpool FC,https://www.transfermarkt.com/florian-wirtz/profil/spieler/598577,,,,,,,
-#73 Rio Ngumoha,Liverpool FC,https://www.transfermarkt.com/rio-ngumoha/profil/spieler/1108466,,,,,,,
-#30 Rodrigo Bentancur,Tottenham Hotspur,https://www.transfermarkt.com/rodrigo-bentancur/profil/spieler/354362,,,,,,,
-#18 Mateus Fernandes,Tottenham Hotspur,https://www.transfermarkt.com/mateus-fernandes/profil/spieler/880245,,,,,,,
-#1 Guglielmo Vicario,Tottenham Hotspur,https://www.transfermarkt.com/guglielmo-vicario/profil/spieler/286047,,,,,,,
-Ashley Phillips,Tottenham Hotspur,https://www.transfermarkt.com/ashley-phillips/profil/spieler/859951,,,,,,,
-#13 Destiny Udogie,Tottenham Hotspur,https://www.transfermarkt.com/destiny-udogie/profil/spieler/556385,,,,,,,
-Marcos Senesi,Tottenham Hotspur,https://www.transfermarkt.com/marcos-senesi/profil/spieler/469781,,,,,,,
-#40 Brandon Austin,Tottenham Hotspur,https://www.transfermarkt.com/brandon-austin/profil/spieler/428016,,,,,,,
-#8 Conor Gallagher,Tottenham Hotspur,https://www.transfermarkt.com/conor-gallagher/profil/spieler/488362,,,,,,,
-#23 Pedro Porro,Tottenham Hotspur,https://www.transfermarkt.com/pedro-porro/profil/spieler/553875,,,,,,,
-#29 Pape Matar Sarr,Tottenham Hotspur,https://www.transfermarkt.com/pape-matar-sarr/profil/spieler/568693,,,,,,,
-Andrew Robertson,Tottenham Hotspur,https://www.transfermarkt.com/andrew-robertson/profil/spieler/234803,,,,,,,
-Mikey Moore,Tottenham Hotspur,https://www.transfermarkt.com/mikey-moore/profil/spieler/1011147,,,,,,,
-#28 Wilson Odobert,Tottenham Hotspur,https://www.transfermarkt.com/wilson-odobert/profil/spieler/743498,,,,,,,
-#19 Dominic Solanke,Tottenham Hotspur,https://www.transfermarkt.com/dominic-solanke/profil/spieler/258889,,,,,,,
-Min-hyeok Yang,Tottenham Hotspur,https://www.transfermarkt.com/min-hyeok-yang/profil/spieler/1004327,,,,,,,
-#21 Dejan Kulusevski,Tottenham Hotspur,https://www.transfermarkt.com/dejan-kulusevski/profil/spieler/431755,,,,,,,
-#24 Djed Spence,Tottenham Hotspur,https://www.transfermarkt.com/djed-spence/profil/spieler/483348,,,,,,,
-Jan Paul van Hecke,Tottenham Hotspur,https://www.transfermarkt.com/jan-paul-van-hecke/profil/spieler/576314,,,,,,,
-#14 Archie Gray,Tottenham Hotspur,https://www.transfermarkt.com/archie-gray/profil/spieler/922693,,,,,,,
-#3 Radu Dr��gu,Tottenham Hotspur,https://www.transfermarkt.com/radu-dragusin/profil/spieler/568559,,,,,,,
-#17 Cristian Romero,Tottenham Hotspur,https://www.transfermarkt.com/cristian-romero/profil/spieler/355915,,,,,,,
-#7 Xavi Simons,Tottenham Hotspur,https://www.transfermarkt.com/xavi-simons/profil/spieler/566931,,,,,,,
-#31 Anton��n Kin,Tottenham Hotspur,https://www.transfermarkt.com/antonin-kinsky/profil/spieler/725912,,,,,,,
-#38 Souza,Tottenham Hotspur,https://www.transfermarkt.com/souza/profil/spieler/1086258,,,,,,,
-Kota Takai,Tottenham Hotspur,https://www.transfermarkt.com/kota-takai/profil/spieler/671108,,,,,,,
-#15 Lucas Bergvall,Tottenham Hotspur,https://www.transfermarkt.com/lucas-bergvall/profil/spieler/866246,,,,,,,
-#10 James Maddison,Tottenham Hotspur,https://www.transfermarkt.com/james-maddison/profil/spieler/294057,,,,,,,
-#37 Micky van de Ven,Tottenham Hotspur,https://www.transfermarkt.com/micky-van-de-ven/profil/spieler/557459,,,,,,,
-Alfie Devine,Tottenham Hotspur,https://www.transfermarkt.com/alfie-devine/profil/spieler/728734,,,,,,,
-#4 Kevin Danso,Tottenham Hotspur,https://www.transfermarkt.com/kevin-danso/profil/spieler/263236,,,,,,,
-#33 Ben Davies,Tottenham Hotspur,https://www.transfermarkt.com/ben-davies/profil/spieler/192765,,,,,,,
-Manor Solomon,Tottenham Hotspur,https://www.transfermarkt.com/manor-solomon/profil/spieler/396638,,,,,,,
-#9 Richarlison,Tottenham Hotspur,https://www.transfermarkt.com/richarlison/profil/spieler/378710,,,,,,,
-Martin D��br,Tottenham Hotspur,https://www.transfermarkt.com/martin-dubravka/profil/spieler/74960,,,,,,,
-Luka Vuskovic,Tottenham Hotspur,https://www.transfermarkt.com/luka-vuskovic/profil/spieler/892160,,,,,,,
-#11 Mathys Tel,Tottenham Hotspur,https://www.transfermarkt.com/mathys-tel/profil/spieler/801734,,,,,,,
-#44 Dane Scarlett,Tottenham Hotspur,https://www.transfermarkt.com/dane-scarlett/profil/spieler/670883,,,,,,,
-#20 Mohammed Kudus,Tottenham Hotspur,https://www.transfermarkt.com/mohammed-kudus/profil/spieler/543499,,,,,,,
-#13 Patrick Dorgu,Manchester United,https://www.transfermarkt.com/patrick-dorgu/profil/spieler/926952,,,,,,,
-#25 Manuel Ugarte,Manchester United,https://www.transfermarkt.com/manuel-ugarte/profil/spieler/476701,,,,,,,
-#38 Jack Fletcher,Manchester United,https://www.transfermarkt.com/jack-fletcher/profil/spieler/1011140,,,,,,,
-#22 Tom Heaton,Manchester United,https://www.transfermarkt.com/tom-heaton/profil/spieler/34130,,,,,,,
-#44 Dan Gore,Manchester United,https://www.transfermarkt.com/dan-gore/profil/spieler/747153,,,,,,,
-#11 Joshua Zirkzee,Manchester United,https://www.transfermarkt.com/joshua-zirkzee/profil/spieler/435648,,,,,,,
-#43 Toby Collyer,Manchester United,https://www.transfermarkt.com/toby-collyer/profil/spieler/654253,,,,,,,
-#2 Diogo Dalot,Manchester United,https://www.transfermarkt.com/diogo-dalot/profil/spieler/357147,,,,,,,
-#3 Noussair Mazraoui,Manchester United,https://www.transfermarkt.com/noussair-mazraoui/profil/spieler/340456,,,,,,,
-#4 Matthijs de Ligt,Manchester United,https://www.transfermarkt.com/matthijs-de-ligt/profil/spieler/326031,,,,,,,
-#37 Kobbie Mainoo,Manchester United,https://www.transfermarkt.com/kobbie-mainoo/profil/spieler/820374,,,,,,,
-#15 Leny Yoro,Manchester United,https://www.transfermarkt.com/leny-yoro/profil/spieler/923831,,,,,,,
-#31 Senne Lammens,Manchester United,https://www.transfermarkt.com/senne-lammens/profil/spieler/503883,,,,,,,
-#41 Harry Amass,Manchester United,https://www.transfermarkt.com/harry-amass/profil/spieler/1011738,,,,,,,
-#19 Bryan Mbeumo,Manchester United,https://www.transfermarkt.com/bryan-mbeumo/profil/spieler/413039,,,,,,,
-#26 Ayden Heaven,Manchester United,https://www.transfermarkt.com/ayden-heaven/profil/spieler/1078163,,,,,,,
-#7 Mason Mount,Manchester United,https://www.transfermarkt.com/mason-mount/profil/spieler/346483,,,,,,,
-#16 Amad Diallo,Manchester United,https://www.transfermarkt.com/amad-diallo/profil/spieler/536835,,,,,,,
-#39 Tyler Fletcher,Manchester United,https://www.transfermarkt.com/tyler-fletcher/profil/spieler/1049911,,,,,,,
-#10 Matheus Cunha,Manchester United,https://www.transfermarkt.com/matheus-cunha/profil/spieler/517894,,,,,,,
-#35 Diego Le�,Manchester United,https://www.transfermarkt.com/diego-leon/profil/spieler/1283997,,,,,,,
-#32 Chido Obi,Manchester United,https://www.transfermarkt.com/chido-obi/profil/spieler/1042886,,,,,,,
-#8 Bruno Fernandes,Manchester United,https://www.transfermarkt.com/bruno-fernandes/profil/spieler/240306,,,,,,,
-#33 Tyler Fredricson,Manchester United,https://www.transfermarkt.com/tyler-fredricson/profil/spieler/911424,,,,,,,
-Marcus Rashford,Manchester United,https://www.transfermarkt.com/marcus-rashford/profil/spieler/258923,,,,,,,
-#23 Luke Shaw,Manchester United,https://www.transfermarkt.com/luke-shaw/profil/spieler/183288,,,,,,,
-#24 Andr�� O,Manchester United,https://www.transfermarkt.com/andre-onana/profil/spieler/234509,,,,,,,
-#6 Lisandro Mart��,Manchester United,https://www.transfermarkt.com/lisandro-martinez/profil/spieler/480762,,,,,,,
-#30 Benjamin Sesko,Manchester United,https://www.transfermarkt.com/benjamin-sesko/profil/spieler/627442,,,,,,,
-#5 Harry Maguire,Manchester United,https://www.transfermarkt.com/harry-maguire/profil/spieler/177907,,,,,,,
-#26 Yasin Ayari,Brighton & Hove Albion,https://www.transfermarkt.com/yasin-ayari/profil/spieler/667287,,,,,,,
-#14 Tom Watson,Brighton & Hove Albion,https://www.transfermarkt.com/tom-watson/profil/spieler/933018,,,,,,,
-#27 Mats Wieffer,Brighton & Hove Albion,https://www.transfermarkt.com/mats-wieffer/profil/spieler/415381,,,,,,,
-#25 Diego G��,Brighton & Hove Albion,https://www.transfermarkt.com/diego-gomez/profil/spieler/996897,,,,,,,
-#21 Olivier Boscagli,Brighton & Hove Albion,https://www.transfermarkt.com/olivier-boscagli/profil/spieler/318508,,,,,,,
-Rodrigo R��,Brighton & Hove Albion,https://www.transfermarkt.com/rodrigo-rego/profil/spieler/984544,,,,,,,
-#9 Stefanos Tzimas,Brighton & Hove Albion,https://www.transfermarkt.com/stefanos-tzimas/profil/spieler/950091,,,,,,,
-Michael Svoboda,Brighton & Hove Albion,https://www.transfermarkt.com/michael-svoboda/profil/spieler/438961,,,,,,,
-#23 Jason Steele,Brighton & Hove Albion,https://www.transfermarkt.com/jason-steele/profil/spieler/73564,,,,,,,
-Eiran Cashin,Brighton & Hove Albion,https://www.transfermarkt.com/eiran-cashin/profil/spieler/581330,,,,,,,
-Do-young Yoon,Brighton & Hove Albion,https://www.transfermarkt.com/do-young-yoon/profil/spieler/1015959,,,,,,,
-#10 Georginio Rutter,Brighton & Hove Albion,https://www.transfermarkt.com/georginio-rutter/profil/spieler/538977,,,,,,,
-Pascal Struijk,Brighton & Hove Albion,https://www.transfermarkt.com/pascal-struijk/profil/spieler/410708,,,,,,,
-Ibrahim Osman,Brighton & Hove Albion,https://www.transfermarkt.com/ibrahim-osman/profil/spieler/1110406,,,,,,,
-Malick Yalcouy�,Brighton & Hove Albion,https://www.transfermarkt.com/malick-yalcouye/profil/spieler/1178758,,,,,,,
-#38 Tom McGill,Brighton & Hove Albion,https://www.transfermarkt.com/tom-mcgill/profil/spieler/406556,,,,,,,
-#29 Maxim De Cuyper,Brighton & Hove Albion,https://www.transfermarkt.com/maxim-de-cuyper/profil/spieler/429915,,,,,,,
-Zadok Yohanna,Brighton & Hove Albion,https://www.transfermarkt.com/zadok-yohanna/profil/spieler/1421433,,,,,,,
-#19 Charalampos Kostoulas,Brighton & Hove Albion,https://www.transfermarkt.com/charalampos-kostoulas/profil/spieler/1060087,,,,,,,
-Brajan Gruda,Brighton & Hove Albion,https://www.transfermarkt.com/brajan-gruda/profil/spieler/700106,,,,,,,
-Evan Ferguson,Brighton & Hove Albion,https://www.transfermarkt.com/evan-ferguson/profil/spieler/648046,,,,,,,
-#11 Yankuba Minteh,Brighton & Hove Albion,https://www.transfermarkt.com/yankuba-minteh/profil/spieler/1012534,,,,,,,
-#13 Jack Hinshelwood,Brighton & Hove Albion,https://www.transfermarkt.com/jack-hinshelwood/profil/spieler/867688,,,,,,,
-Facundo Buonanotte,Brighton & Hove Albion,https://www.transfermarkt.com/facundo-buonanotte/profil/spieler/983989,,,,,,,
-#30 Pascal Gro�,Brighton & Hove Albion,https://www.transfermarkt.com/pascal-gross/profil/spieler/82873,,,,,,,
-#22 Kaoru Mitoma,Brighton & Hove Albion,https://www.transfermarkt.com/kaoru-mitoma/profil/spieler/504849,,,,,,,
-#24 Ferdi Kad��o,Brighton & Hove Albion,https://www.transfermarkt.com/ferdi-kadioglu/profil/spieler/369316,,,,,,,
-Diego Coppola,Brighton & Hove Albion,https://www.transfermarkt.com/diego-coppola/profil/spieler/660860,,,,,,,
-#5 Lewis Dunk,Brighton & Hove Albion,https://www.transfermarkt.com/lewis-dunk/profil/spieler/148153,,,,,,,
-#3 Igor Julio,Brighton & Hove Albion,https://www.transfermarkt.com/igor-julio/profil/spieler/380350,,,,,,,
-#18 Danny Welbeck,Brighton & Hove Albion,https://www.transfermarkt.com/danny-welbeck/profil/spieler/67063,,,,,,,
-#17 Carlos Baleba,Brighton & Hove Albion,https://www.transfermarkt.com/carlos-baleba/profil/spieler/973085,,,,,,,
-Carl Rushworth,Brighton & Hove Albion,https://www.transfermarkt.com/carl-rushworth/profil/spieler/646353,,,,,,,
-Costinha,Brighton & Hove Albion,https://www.transfermarkt.com/costinha/profil/spieler/539252,,,,,,,
-Amario Cozier-Duberry,Brighton & Hove Albion,https://www.transfermarkt.com/amario-cozier-duberry/profil/spieler/878150,,,,,,,
-#1 Bart Verbruggen,Brighton & Hove Albion,https://www.transfermarkt.com/bart-verbruggen/profil/spieler/565093,,,,,,,
-James Beadle,Brighton & Hove Albion,https://www.transfermarkt.com/james-beadle/profil/spieler/670860,,,,,,,
-#1 Nick Pope,Newcastle United,https://www.transfermarkt.com/nick-pope/profil/spieler/192080,,,,,,,
-#9 Yoane Wissa,Newcastle United,https://www.transfermarkt.com/yoane-wissa/profil/spieler/388165,,,,,,,
-#12 Malick Thiaw,Newcastle United,https://www.transfermarkt.com/malick-thiaw/profil/spieler/521964,,,,,,,
-#33 Dan Burn,Newcastle United,https://www.transfermarkt.com/dan-burn/profil/spieler/134270,,,,,,,
-Anto��ito Cor,Newcastle United,https://www.transfermarkt.com/antonito-cordero/profil/spieler/1178393,,,,,,,
-#37 Alex Murphy,Newcastle United,https://www.transfermarkt.com/alex-murphy/profil/spieler/900601,,,,,,,
-#27 Nick Woltemade,Newcastle United,https://www.transfermarkt.com/nick-woltemade/profil/spieler/455661,,,,,,,
-#5 Fabian Sch�,Newcastle United,https://www.transfermarkt.com/fabian-schar/profil/spieler/135343,,,,,,,
-#11 Harvey Barnes,Newcastle United,https://www.transfermarkt.com/harvey-barnes/profil/spieler/398065,,,,,,,
-#23 Jacob Murphy,Newcastle United,https://www.transfermarkt.com/jacob-murphy/profil/spieler/199527,,,,,,,
-#8 Sandro Tonali,Newcastle United,https://www.transfermarkt.com/sandro-tonali/profil/spieler/397033,,,,,,,
-Ewen Jaouen,Newcastle United,https://www.transfermarkt.com/ewen-jaouen/profil/spieler/923757,,,,,,,
-#29 Mark Gillespie,Newcastle United,https://www.transfermarkt.com/mark-gillespie/profil/spieler/142389,,,,,,,
-#20 Anthony Elanga,Newcastle United,https://www.transfermarkt.com/anthony-elanga/profil/spieler/583189,,,,,,,
-#4 Sven Botman,Newcastle United,https://www.transfermarkt.com/sven-botman/profil/spieler/361093,,,,,,,
-#30 Harrison Ashby,Newcastle United,https://www.transfermarkt.com/harrison-ashby/profil/spieler/559130,,,,,,,
-#18 William Osula,Newcastle United,https://www.transfermarkt.com/william-osula/profil/spieler/609556,,,,,,,
-#21 Tino Livramento,Newcastle United,https://www.transfermarkt.com/tino-livramento/profil/spieler/503981,,,,,,,
-#40 Joe White,Newcastle United,https://www.transfermarkt.com/joe-white/profil/spieler/614811,,,,,,,
-#39 Bruno Guimar��,Newcastle United,https://www.transfermarkt.com/bruno-guimaraes/profil/spieler/520624,,,,,,,
-#67 Lewis Miley,Newcastle United,https://www.transfermarkt.com/lewis-miley/profil/spieler/922769,,,,,,,
-#41 Jacob Ramsey,Newcastle United,https://www.transfermarkt.com/jacob-ramsey/profil/spieler/503749,,,,,,,
-#28 Joe Willock,Newcastle United,https://www.transfermarkt.com/joe-willock/profil/spieler/340329,,,,,,,
-#7 Joelinton,Newcastle United,https://www.transfermarkt.com/joelinton/profil/spieler/333241,,,,,,,
-#3 Lewis Hall,Newcastle United,https://www.transfermarkt.com/lewis-hall/profil/spieler/670858,,,,,,,
-Ben Winterburn,AFC Bournemouth,https://www.transfermarkt.com/ben-winterburn/profil/spieler/854721,,,,,,,
-#45 Matai Akinmboni,AFC Bournemouth,https://www.transfermarkt.com/matai-akinmboni/profil/spieler/994604,,,,,,,
-#10 Ryan Christie,AFC Bournemouth,https://www.transfermarkt.com/ryan-christie/profil/spieler/188077,,,,,,,
-#11 Ben Gannon-Doak,AFC Bournemouth,https://www.transfermarkt.com/ben-gannon-doak/profil/spieler/719673,,,,,,,
-Juli��n Ar,AFC Bournemouth,https://www.transfermarkt.com/julian-araujo/profil/spieler/513970,,,,,,,
-#21 Amine Adli,AFC Bournemouth,https://www.transfermarkt.com/amine-adli/profil/spieler/532776,,,,,,,
-#18 Bafod�� Diak,AFC Bournemouth,https://www.transfermarkt.com/bafode-diakite/profil/spieler/463605,,,,,,,
-��lex Jim��nez,AFC Bournemouth,https://www.transfermarkt.com/alex-jimenez/profil/spieler/741257,,,,,,,
-Alex Paulsen,AFC Bournemouth,https://www.transfermarkt.com/alex-paulsen/profil/spieler/617009,,,,,,,
-#27 Alex T��,AFC Bournemouth,https://www.transfermarkt.com/alex-toth/profil/spieler/998101,,,,,,,
-Max Aarons,AFC Bournemouth,https://www.transfermarkt.com/max-aarons/profil/spieler/471690,,,,,,,
-Romain Faivre,AFC Bournemouth,https://www.transfermarkt.com/romain-faivre/profil/spieler/555076,,,,,,,
-#15 Adam Smith,AFC Bournemouth,https://www.transfermarkt.com/adam-smith/profil/spieler/61841,,,,,,,
-#23 James Hill,AFC Bournemouth,https://www.transfermarkt.com/james-hill/profil/spieler/611793,,,,,,,
-#12 Tyler Adams,AFC Bournemouth,https://www.transfermarkt.com/tyler-adams/profil/spieler/332705,,,,,,,
-#22 Junior Kroupi,AFC Bournemouth,https://www.transfermarkt.com/junior-kroupi/profil/spieler/955357,,,,,,,
-#9 Evanilson,AFC Bournemouth,https://www.transfermarkt.com/evanilson/profil/spieler/711337,,,,,,,
-#7 David Brooks,AFC Bournemouth,https://www.transfermarkt.com/david-brooks/profil/spieler/277033,,,,,,,
-#26 Enes ��,AFC Bournemouth,https://www.transfermarkt.com/enes-unal/profil/spieler/251106,,,,,,,
-#4 Lewis Cook,AFC Bournemouth,https://www.transfermarkt.com/lewis-cook/profil/spieler/249089,,,,,,,
-Daniel Jebbison,AFC Bournemouth,https://www.transfermarkt.com/daniel-jebbison/profil/spieler/746740,,,,,,,
-Will Dennis,AFC Bournemouth,https://www.transfermarkt.com/will-dennis/profil/spieler/582078,,,,,,,
-#37 Rayan,AFC Bournemouth,https://www.transfermarkt.com/rayan/profil/spieler/1012564,,,,,,,
-#1 Djordje Petrovic,AFC Bournemouth,https://www.transfermarkt.com/djordje-petrovic/profil/spieler/465555,,,,,,,
-#17 Fraser Forster,AFC Bournemouth,https://www.transfermarkt.com/fraser-forster/profil/spieler/52570,,,,,,,
-#19 Justin Kluivert,AFC Bournemouth,https://www.transfermarkt.com/justin-kluivert/profil/spieler/330659,,,,,,,
-#3 Adrien Truffert,AFC Bournemouth,https://www.transfermarkt.com/adrien-truffert/profil/spieler/654539,,,,,,,
-#44 Veljko Milosavljevic,AFC Bournemouth,https://www.transfermarkt.com/veljko-milosavljevic/profil/spieler/989112,,,,,,,
-#6 Julio Soler,AFC Bournemouth,https://www.transfermarkt.com/julio-soler/profil/spieler/1009658,,,,,,,
-#16 Marcus Tavernier,AFC Bournemouth,https://www.transfermarkt.com/marcus-tavernier/profil/spieler/399434,,,,,,,
-#8 Alex Scott,AFC Bournemouth,https://www.transfermarkt.com/alex-scott/profil/spieler/855256,,,,,,,
-#33 Lewis Dobbin,Aston Villa,https://www.transfermarkt.com/lewis-dobbin/profil/spieler/627248,,,,,,,
-Kosta Nedeljkovic,Aston Villa,https://www.transfermarkt.com/kosta-nedeljkovic/profil/spieler/848682,,,,,,,
-#4 Ezri Konsa,Aston Villa,https://www.transfermarkt.com/ezri-konsa/profil/spieler/413403,,,,,,,
-#22 Ian Maatsen,Aston Villa,https://www.transfermarkt.com/ian-maatsen/profil/spieler/485585,,,,,,,
-Evann Guessand,Aston Villa,https://www.transfermarkt.com/evann-guessand/profil/spieler/500689,,,,,,,
-#44 Boubacar Kamara,Aston Villa,https://www.transfermarkt.com/boubacar-kamara/profil/spieler/394327,,,,,,,
-#14 Pau Torres,Aston Villa,https://www.transfermarkt.com/pau-torres/profil/spieler/399776,,,,,,,
-#11 Ollie Watkins,Aston Villa,https://www.transfermarkt.com/ollie-watkins/profil/spieler/324358,,,,,,,
-#27 Morgan Rogers,Aston Villa,https://www.transfermarkt.com/morgan-rogers/profil/spieler/503743,,,,,,,
-#47 Alysson,Aston Villa,https://www.transfermarkt.com/alysson/profil/spieler/1005583,,,,,,,
-Modou K��ba Ci,Aston Villa,https://www.transfermarkt.com/modou-keba-cisse/profil/spieler/1282860,,,,,,,
-#40 Marco Bizot,Aston Villa,https://www.transfermarkt.com/marco-bizot/profil/spieler/124884,,,,,,,
-#23 Emiliano Mart��,Aston Villa,https://www.transfermarkt.com/emiliano-martinez/profil/spieler/111873,,,,,,,
-#31 Leon Bailey,Aston Villa,https://www.transfermarkt.com/leon-bailey/profil/spieler/387626,,,,,,,
-Oliwier Zych,Aston Villa,https://www.transfermarkt.com/oliwier-zych/profil/spieler/555074,,,,,,,
-#2 Matty Cash,Aston Villa,https://www.transfermarkt.com/matty-cash/profil/spieler/425334,,,,,,,
-Samuel Iling-Junior,Aston Villa,https://www.transfermarkt.com/samuel-iling-junior/profil/spieler/581672,,,,,,,
-#6 Ross Barkley,Aston Villa,https://www.transfermarkt.com/ross-barkley/profil/spieler/131978,,,,,,,
-#8 Youri Tielemans,Aston Villa,https://www.transfermarkt.com/youri-tielemans/profil/spieler/249565,,,,,,,
-#26 Lamare Bogarde,Aston Villa,https://www.transfermarkt.com/lamare-bogarde/profil/spieler/645686,,,,,,,
-#18 Tammy Abraham,Aston Villa,https://www.transfermarkt.com/tammy-abraham/profil/spieler/331726,,,,,,,
-#16 Andr��s Gar,Aston Villa,https://www.transfermarkt.com/andres-garcia/profil/spieler/1063329,,,,,,,
-#7 John McGinn,Aston Villa,https://www.transfermarkt.com/john-mcginn/profil/spieler/193116,,,,,,,
-#3 Victor Lindel�,Aston Villa,https://www.transfermarkt.com/victor-lindelof/profil/spieler/184573,,,,,,,
-#10 Emiliano Buend�,Aston Villa,https://www.transfermarkt.com/emiliano-buendia/profil/spieler/321247,,,,,,,
-#5 Tyrone Mings,Aston Villa,https://www.transfermarkt.com/tyrone-mings/profil/spieler/253677,,,,,,,
-Joe Gauci,Aston Villa,https://www.transfermarkt.com/joe-gauci/profil/spieler/591844,,,,,,,
-#12 Lucas Digne,Aston Villa,https://www.transfermarkt.com/lucas-digne/profil/spieler/126664,,,,,,,
-#24 Amadou Onana,Aston Villa,https://www.transfermarkt.com/amadou-onana/profil/spieler/485706,,,,,,,
-#25 Luca Netz,Nottingham Forest,https://www.transfermarkt.com/luca-netz/profil/spieler/524285,,,,,,,
-#5 Murillo,Nottingham Forest,https://www.transfermarkt.com/murillo/profil/spieler/1005649,,,,,,,
-#44 Zach Abbott,Nottingham Forest,https://www.transfermarkt.com/zach-abbott/profil/spieler/933017,,,,,,,
-#6 Ibrahim Sangar�,Nottingham Forest,https://www.transfermarkt.com/ibrahim-sangare/profil/spieler/375885,,,,,,,
-Tyler Bindon,Nottingham Forest,https://www.transfermarkt.com/tyler-bindon/profil/spieler/1007720,,,,,,,
-#4 Morato,Nottingham Forest,https://www.transfermarkt.com/morato/profil/spieler/673492,,,,,,,
-#31 Nikola Milenkovi�,Nottingham Forest,https://www.transfermarkt.com/nikola-milenkovic/profil/spieler/413507,,,,,,,
-#3 Neco Williams,Nottingham Forest,https://www.transfermarkt.com/neco-williams/profil/spieler/503680,,,,,,,
-#9 Taiwo Awoniyi,Nottingham Forest,https://www.transfermarkt.com/taiwo-awoniyi/profil/spieler/295313,,,,,,,
-Arnaud Kalimuendo,Nottingham Forest,https://www.transfermarkt.com/arnaud-kalimuendo/profil/spieler/585959,,,,,,,
-Jota Silva,Nottingham Forest,https://www.transfermarkt.com/jota-silva/profil/spieler/663244,,,,,,,
-#37 Nicol�� Sa,Nottingham Forest,https://www.transfermarkt.com/nicolo-savona/profil/spieler/708072,,,,,,,
-#19 Igor Jesus,Nottingham Forest,https://www.transfermarkt.com/igor-jesus/profil/spieler/432164,,,,,,,
-#22 Ryan Yates,Nottingham Forest,https://www.transfermarkt.com/ryan-yates/profil/spieler/425902,,,,,,,
-#10 Morgan Gibbs-White,Nottingham Forest,https://www.transfermarkt.com/morgan-gibbs-white/profil/spieler/429014,,,,,,,
-#11 Chris Wood,Nottingham Forest,https://www.transfermarkt.com/chris-wood/profil/spieler/108725,,,,,,,
-#26 Matz Sels,Nottingham Forest,https://www.transfermarkt.com/matz-sels/profil/spieler/127202,,,,,,,
-#13 John Victor,Nottingham Forest,https://www.transfermarkt.com/john-victor/profil/spieler/432914,,,,,,,
-#17 Eric da Silva Moreira,Nottingham Forest,https://www.transfermarkt.com/eric-da-silva-moreira/profil/spieler/897481,,,,,,,
-#23 Jair Cunha,Nottingham Forest,https://www.transfermarkt.com/jair-cunha/profil/spieler/984096,,,,,,,
-#7 Callum Hudson-Odoi,Nottingham Forest,https://www.transfermarkt.com/callum-hudson-odoi/profil/spieler/392768,,,,,,,
-#16 Nicol��s Dom�,Nottingham Forest,https://www.transfermarkt.com/nicolas-dominguez/profil/spieler/497291,,,,,,,
-#29 Dilane Bakwa,Nottingham Forest,https://www.transfermarkt.com/dilane-bakwa/profil/spieler/540664,,,,,,,
-Omar Richards,Nottingham Forest,https://www.transfermarkt.com/omar-richards/profil/spieler/424881,,,,,,,
-#24 James McAtee,Nottingham Forest,https://www.transfermarkt.com/james-mcatee/profil/spieler/583199,,,,,,,
-#21 Omari Hutchinson,Nottingham Forest,https://www.transfermarkt.com/omari-hutchinson/profil/spieler/741238,,,,,,,
-#34 Ola Aina,Nottingham Forest,https://www.transfermarkt.com/ola-aina/profil/spieler/236490,,,,,,,
-#14 Dan Ndoye,Nottingham Forest,https://www.transfermarkt.com/dan-ndoye/profil/spieler/365108,,,,,,,
-#26 Chris Richards,Crystal Palace,https://www.transfermarkt.com/chris-richards/profil/spieler/578539,,,,,,,
-#58 Caleb Kporha,Crystal Palace,https://www.transfermarkt.com/caleb-kporha/profil/spieler/1047261,,,,,,,
-#9 Eddie Nketiah,Crystal Palace,https://www.transfermarkt.com/eddie-nketiah/profil/spieler/340324,,,,,,,
-#22 J��rgen Strand La,Crystal Palace,https://www.transfermarkt.com/jorgen-strand-larsen/profil/spieler/429983,,,,,,,
-#24 Borna Sosa,Crystal Palace,https://www.transfermarkt.com/borna-sosa/profil/spieler/293194,,,,,,,
-#2 Daniel Mu��,Crystal Palace,https://www.transfermarkt.com/daniel-munoz/profil/spieler/493003,,,,,,,
-#8 Jefferson Lerma,Crystal Palace,https://www.transfermarkt.com/jefferson-lerma/profil/spieler/262980,,,,,,,
-#28 Cheick Doucour�,Crystal Palace,https://www.transfermarkt.com/cheick-doucoure/profil/spieler/543387,,,,,,,
-#21 Romain Esse,Crystal Palace,https://www.transfermarkt.com/romain-esse/profil/spieler/967319,,,,,,,
-#10 Y��remy ,Crystal Palace,https://www.transfermarkt.com/yeremy-pino/profil/spieler/568157,,,,,,,
-#49 Jesurun Rak-Sakyi,Crystal Palace,https://www.transfermarkt.com/jesurun-rak-sakyi/profil/spieler/586834,,,,,,,
-#20 Adam Wharton,Crystal Palace,https://www.transfermarkt.com/adam-wharton/profil/spieler/744149,,,,,,,
-#17 Nathaniel Clyne,Crystal Palace,https://www.transfermarkt.com/nathaniel-clyne/profil/spieler/85177,,,,,,,
-#59 Rio Cardines,Crystal Palace,https://www.transfermarkt.com/rio-cardines/profil/spieler/1047257,,,,,,,
-#19 Will Hughes,Crystal Palace,https://www.transfermarkt.com/will-hughes/profil/spieler/207014,,,,,,,
-#55 Justin Devenny,Crystal Palace,https://www.transfermarkt.com/justin-devenny/profil/spieler/747009,,,,,,,
-#5 Maxence Lacroix,Crystal Palace,https://www.transfermarkt.com/maxence-lacroix/profil/spieler/434224,,,,,,,
-Matheus Fran�,Crystal Palace,https://www.transfermarkt.com/matheus-franca/profil/spieler/743597,,,,,,,
-#44 Walter Ben��,Crystal Palace,https://www.transfermarkt.com/walter-benitez/profil/spieler/296802,,,,,,,
-#1 Dean Henderson,Crystal Palace,https://www.transfermarkt.com/dean-henderson/profil/spieler/258919,,,,,,,
-#34 Chadi Riad,Crystal Palace,https://www.transfermarkt.com/chadi-riad/profil/spieler/689637,,,,,,,
-#3 Tyrick Mitchell,Crystal Palace,https://www.transfermarkt.com/tyrick-mitchell/profil/spieler/730893,,,,,,,
-#11 Brennan Johnson,Crystal Palace,https://www.transfermarkt.com/brennan-johnson/profil/spieler/470607,,,,,,,
-#14 Jean-Philippe Mateta,Crystal Palace,https://www.transfermarkt.com/jean-philippe-mateta/profil/spieler/420002,,,,,,,
-David Ozoh,Crystal Palace,https://www.transfermarkt.com/david-ozoh/profil/spieler/865993,,,,,,,
-#31 Remi Matthews,Crystal Palace,https://www.transfermarkt.com/remi-matthews/profil/spieler/196722,,,,,,,
-Owen Goodman,Crystal Palace,https://www.transfermarkt.com/owen-goodman/profil/spieler/814848,,,,,,,
-#7 Isma��la ,Crystal Palace,https://www.transfermarkt.com/ismaila-sarr/profil/spieler/410225,,,,,,,
-#23 Jaydee Canvot,Crystal Palace,https://www.transfermarkt.com/jaydee-canvot/profil/spieler/1006411,,,,,,,
-#17 Antoni Milambo,Brentford FC,https://www.transfermarkt.com/antoni-milambo/profil/spieler/683620,,,,,,,
-#33 Michael Kayode,Brentford FC,https://www.transfermarkt.com/michael-kayode/profil/spieler/823486,,,,,,,
-#26 Yunus Konak,Brentford FC,https://www.transfermarkt.com/yunus-konak/profil/spieler/1141628,,,,,,,
-#22 Nathan Collins,Brentford FC,https://www.transfermarkt.com/nathan-collins/profil/spieler/469050,,,,,,,
-#1 Caoimh��n Kell,Brentford FC,https://www.transfermarkt.com/caoimhin-kelleher/profil/spieler/340918,,,,,,,
-#27 Vitaly Janelt,Brentford FC,https://www.transfermarkt.com/vitaly-janelt/profil/spieler/270171,,,,,,,
-Gustavo Nunes,Brentford FC,https://www.transfermarkt.com/gustavo-nunes/profil/spieler/1086375,,,,,,,
-#9 Igor Thiago,Brentford FC,https://www.transfermarkt.com/igor-thiago/profil/spieler/739443,,,,,,,
-#6 Jordan Henderson,Brentford FC,https://www.transfermarkt.com/jordan-henderson/profil/spieler/61651,,,,,,,
-#20 Kristoffer Ajer,Brentford FC,https://www.transfermarkt.com/kristoffer-ajer/profil/spieler/328658,,,,,,,
-#2 Aaron Hickey,Brentford FC,https://www.transfermarkt.com/aaron-hickey/profil/spieler/591949,,,,,,,
-#19 Dango Ouattara,Brentford FC,https://www.transfermarkt.com/dango-ouattara/profil/spieler/823231,,,,,,,
-#18 Yegor Yarmolyuk,Brentford FC,https://www.transfermarkt.com/yegor-yarmolyuk/profil/spieler/717411,,,,,,,
-#24 Mikkel Damsgaard,Brentford FC,https://www.transfermarkt.com/mikkel-damsgaard/profil/spieler/540941,,,,,,,
-#8 Mathias Jensen,Brentford FC,https://www.transfermarkt.com/mathias-jensen/profil/spieler/319859,,,,,,,
-#3 Rico Henry,Brentford FC,https://www.transfermarkt.com/rico-henry/profil/spieler/339556,,,,,,,
-#23 Keane Lewis-Potter,Brentford FC,https://www.transfermarkt.com/keane-lewis-potter/profil/spieler/644401,,,,,,,
-#12 H��kon Valdimar,Brentford FC,https://www.transfermarkt.com/hakon-valdimarsson/profil/spieler/488935,,,,,,,
-#45 Romelle Donovan,Brentford FC,https://www.transfermarkt.com/romelle-donovan/profil/spieler/1091562,,,,,,,
-#14 F��bio Carv,Brentford FC,https://www.transfermarkt.com/fabio-carvalho/profil/spieler/559263,,,,,,,
-#4 Sepp van den Berg,Brentford FC,https://www.transfermarkt.com/sepp-van-den-berg/profil/spieler/541231,,,,,,,
-#31 Ellery Balcombe,Brentford FC,https://www.transfermarkt.com/ellery-balcombe/profil/spieler/456292,,,,,,,
-#47 Kaye Furo,Brentford FC,https://www.transfermarkt.com/kaye-furo/profil/spieler/1011936,,,,,,,
-#7 Kevin Schade,Brentford FC,https://www.transfermarkt.com/kevin-schade/profil/spieler/473050,,,,,,,
-#41 Julian Eyestone,Brentford FC,https://www.transfermarkt.com/julian-eyestone/profil/spieler/1008553,,,,,,,
-Jayden Meghoma,Brentford FC,https://www.transfermarkt.com/jayden-meghoma/profil/spieler/954104,,,,,,,
-Matthew Cox,Brentford FC,https://www.transfermarkt.com/matthew-cox/profil/spieler/741236,,,,,,,
-Ji-soo Kim,Brentford FC,https://www.transfermarkt.com/ji-soo-kim/profil/spieler/709767,,,,,,,
-Jannik Schuster,Brentford FC,https://www.transfermarkt.com/jannik-schuster/profil/spieler/915418,,,,,,,
-Benjamin Arthur,Brentford FC,https://www.transfermarkt.com/benjamin-arthur/profil/spieler/1144158,,,,,,,
-#10 Josh Dasilva,Brentford FC,https://www.transfermarkt.com/josh-dasilva/profil/spieler/340321,,,,,,,
-#5 Ethan Pinnock,Brentford FC,https://www.transfermarkt.com/ethan-pinnock/profil/spieler/442248,,,,,,,
-#45 Harrison Armstrong,Everton FC,https://www.transfermarkt.com/harrison-armstrong/profil/spieler/1107733,,,,,,,
-#1 Jordan Pickford,Everton FC,https://www.transfermarkt.com/jordan-pickford/profil/spieler/130164,,,,,,,
-#9 Beto,Everton FC,https://www.transfermarkt.com/beto/profil/spieler/595809,,,,,,,
-#5 Michael Keane,Everton FC,https://www.transfermarkt.com/michael-keane/profil/spieler/118534,,,,,,,
-#24 Carlos Alcaraz,Everton FC,https://www.transfermarkt.com/carlos-alcaraz/profil/spieler/748319,,,,,,,
-#16 Vitaliy Mykolenko,Everton FC,https://www.transfermarkt.com/vitaliy-mykolenko/profil/spieler/404842,,,,,,,
-Hayden Hackney,Everton FC,https://www.transfermarkt.com/hayden-hackney/profil/spieler/538216,,,,,,,
-#7 Dwight McNeil,Everton FC,https://www.transfermarkt.com/dwight-mcneil/profil/spieler/584769,,,,,,,
-#2 Nathan Patterson,Everton FC,https://www.transfermarkt.com/nathan-patterson/profil/spieler/424015,,,,,,,
-#22 Kiernan Dewsbury-Hall,Everton FC,https://www.transfermarkt.com/kiernan-dewsbury-hall/profil/spieler/475188,,,,,,,
-#32 Jarrad Branthwaite,Everton FC,https://www.transfermarkt.com/jarrad-branthwaite/profil/spieler/661053,,,,,,,
-#34 Merlin R��,Everton FC,https://www.transfermarkt.com/merlin-rohl/profil/spieler/608832,,,,,,,
-#20 Tyler Dibling,Everton FC,https://www.transfermarkt.com/tyler-dibling/profil/spieler/866655,,,,,,,
-#39 Adam Aznou,Everton FC,https://www.transfermarkt.com/adam-aznou/profil/spieler/938146,,,,,,,
-#12 Mark Travers,Everton FC,https://www.transfermarkt.com/mark-travers/profil/spieler/357658,,,,,,,
-#11 Thierno Barry,Everton FC,https://www.transfermarkt.com/thierno-barry/profil/spieler/937941,,,,,,,
-#42 Tim Iroegbunam,Everton FC,https://www.transfermarkt.com/tim-iroegbunam/profil/spieler/696589,,,,,,,
-#10 Iliman Ndiaye,Everton FC,https://www.transfermarkt.com/iliman-ndiaye/profil/spieler/623570,,,,,,,
-#37 James Garner,Everton FC,https://www.transfermarkt.com/james-garner/profil/spieler/505219,,,,,,,
-#31 Tom King,Everton FC,https://www.transfermarkt.com/tom-king/profil/spieler/215810,,,,,,,
-#15 Jake O'Brien,Everton FC,https://www.transfermarkt.com/jake-obrien/profil/spieler/711544,,,,,,,
-#6 James Tarkowski,Everton FC,https://www.transfermarkt.com/james-tarkowski/profil/spieler/173504,,,,,,,
-#29 Ahmed Abdullahi,Sunderland AFC,https://www.transfermarkt.com/ahmed-abdullahi/profil/spieler/1015619,,,,,,,
-#31 Melker Ellborg,Sunderland AFC,https://www.transfermarkt.com/melker-ellborg/profil/spieler/605426,,,,,,,
-#18 Wilson Isidor,Sunderland AFC,https://www.transfermarkt.com/wilson-isidor/profil/spieler/494237,,,,,,,
-#37 Jocelin Ta Bi,Sunderland AFC,https://www.transfermarkt.com/jocelin-ta-bi/profil/spieler/1322090,,,,,,,
-#19 Habib Diarra,Sunderland AFC,https://www.transfermarkt.com/habib-diarra/profil/spieler/876631,,,,,,,
-#28 Enzo Le F�,Sunderland AFC,https://www.transfermarkt.com/enzo-le-fee/profil/spieler/633992,,,,,,,
-#9 Brian Brobbey,Sunderland AFC,https://www.transfermarkt.com/brian-brobbey/profil/spieler/473169,,,,,,,
-Alan Browne,Sunderland AFC,https://www.transfermarkt.com/alan-browne/profil/spieler/277697,,,,,,,
-#14 Romaine Mundle,Sunderland AFC,https://www.transfermarkt.com/romaine-mundle/profil/spieler/696181,,,,,,,
-#7 Chemsdine Talbi,Sunderland AFC,https://www.transfermarkt.com/chemsdine-talbi/profil/spieler/743384,,,,,,,
-Anthony Patterson,Sunderland AFC,https://www.transfermarkt.com/anthony-patterson/profil/spieler/475946,,,,,,,
-Arthur Masuaku,Sunderland AFC,https://www.transfermarkt.com/arthur-masuaku/profil/spieler/181380,,,,,,,
-#20 Nordi Mukiele,Sunderland AFC,https://www.transfermarkt.com/nordi-mukiele/profil/spieler/348026,,,,,,,
-#46 Abdoullah Ba,Sunderland AFC,https://www.transfermarkt.com/abdoullah-ba/profil/spieler/654412,,,,,,,
-#15 Omar Alderete,Sunderland AFC,https://www.transfermarkt.com/omar-alderete/profil/spieler/353032,,,,,,,
-Simon Adingra,Sunderland AFC,https://www.transfermarkt.com/simon-adingra/profil/spieler/658536,,,,,,,
-#21 Simon Moore,Sunderland AFC,https://www.transfermarkt.com/simon-moore/profil/spieler/123536,,,,,,,
-#10 Nilson Angulo,Sunderland AFC,https://www.transfermarkt.com/nilson-angulo/profil/spieler/903611,,,,,,,
-#12 Eliezer Mayenda,Sunderland AFC,https://www.transfermarkt.com/eliezer-mayenda/profil/spieler/967346,,,,,,,
-Timoth��e Pemb�,Sunderland AFC,https://www.transfermarkt.com/timothee-pembele/profil/spieler/538998,,,,,,,
-Aji Alese,Sunderland AFC,https://www.transfermarkt.com/aji-alese/profil/spieler/502065,,,,,,,
-Leo Hjelde,Sunderland AFC,https://www.transfermarkt.com/leo-hjelde/profil/spieler/661208,,,,,,,
-Lu��s Se,Sunderland AFC,https://www.transfermarkt.com/luis-semedo/profil/spieler/840687,,,,,,,
-#5 Dan Ballard,Sunderland AFC,https://www.transfermarkt.com/dan-ballard/profil/spieler/503686,,,,,,,
-#22 Robin Roefs,Sunderland AFC,https://www.transfermarkt.com/robin-roefs/profil/spieler/646991,,,,,,,
-#11 Chris Rigg,Sunderland AFC,https://www.transfermarkt.com/chris-rigg/profil/spieler/947411,,,,,,,
-Jenson Seelt,Sunderland AFC,https://www.transfermarkt.com/jenson-seelt/profil/spieler/617755,,,,,,,
-#32 Trai Hume,Sunderland AFC,https://www.transfermarkt.com/trai-hume/profil/spieler/515544,,,,,,,
-#13 Luke O'Nien,Sunderland AFC,https://www.transfermarkt.com/luke-onien/profil/spieler/282939,,,,,,,
-#17 Reinildo Mandava,Sunderland AFC,https://www.transfermarkt.com/reinildo-mandava/profil/spieler/240692,,,,,,,
-#34 Granit Xhaka,Sunderland AFC,https://www.transfermarkt.com/granit-xhaka/profil/spieler/111455,,,,,,,
-#6 Joe Rodon,Leeds United,https://www.transfermarkt.com/joe-rodon/profil/spieler/297212,,,,,,,
-#24 James Justin,Leeds United,https://www.transfermarkt.com/james-justin/profil/spieler/413220,,,,,,,
-Mateo Joseph,Leeds United,https://www.transfermarkt.com/mateo-joseph/profil/spieler/834742,,,,,,,
-#8 Sean Longstaff,Leeds United,https://www.transfermarkt.com/sean-longstaff/profil/spieler/346707,,,,,,,
-#23 Sebastiaan Bornauw,Leeds United,https://www.transfermarkt.com/sebastiaan-bornauw/profil/spieler/338629,,,,,,,
-#50 Charlie Crew,Leeds United,https://www.transfermarkt.com/charlie-crew/profil/spieler/883539,,,,,,,
-#29 Wilfried Gnonto,Leeds United,https://www.transfermarkt.com/wilfried-gnonto/profil/spieler/627626,,,,,,,
-Largie Ramazani,Leeds United,https://www.transfermarkt.com/largie-ramazani/profil/spieler/518644,,,,,,,
-#22 Ao Tanaka,Leeds United,https://www.transfermarkt.com/ao-tanaka/profil/spieler/489359,,,,,,,
-#7 Daniel James,Leeds United,https://www.transfermarkt.com/daniel-james/profil/spieler/319301,,,,,,,
-#4 Ethan Ampadu,Leeds United,https://www.transfermarkt.com/ethan-ampadu/profil/spieler/392771,,,,,,,
-#11 Brenden Aaronson,Leeds United,https://www.transfermarkt.com/brenden-aaronson/profil/spieler/393323,,,,,,,
-#14 Lukas Nmecha,Leeds United,https://www.transfermarkt.com/lukas-nmecha/profil/spieler/314288,,,,,,,
-#26 Karl Darlow,Leeds United,https://www.transfermarkt.com/karl-darlow/profil/spieler/99397,,,,,,,
-#44 Ilia Gruev,Leeds United,https://www.transfermarkt.com/ilia-gruev/profil/spieler/381753,,,,,,,
-Isaac Schmidt,Leeds United,https://www.transfermarkt.com/isaac-schmidt/profil/spieler/449597,,,,,,,
-#15 Jaka Bijol,Leeds United,https://www.transfermarkt.com/jaka-bijol/profil/spieler/371851,,,,,,,
-#18 Anton Stach,Leeds United,https://www.transfermarkt.com/anton-stach/profil/spieler/344069,,,,,,,
-#1 Lucas Perri,Leeds United,https://www.transfermarkt.com/lucas-perri/profil/spieler/352041,,,,,,,
-#10 Jo��l P,Leeds United,https://www.transfermarkt.com/joel-piroe/profil/spieler/369962,,,,,,,
-Jack Harrison,Leeds United,https://www.transfermarkt.com/jack-harrison/profil/spieler/417346,,,,,,,
-#3 Gabriel Gudmundsson,Leeds United,https://www.transfermarkt.com/gabriel-gudmundsson/profil/spieler/362108,,,,,,,
-#9 Dominic Calvert-Lewin,Leeds United,https://www.transfermarkt.com/dominic-calvert-lewin/profil/spieler/306024,,,,,,,
-#25 Sam Byram,Leeds United,https://www.transfermarkt.com/sam-byram/profil/spieler/236953,,,,,,,
-#21 Alex Cairns,Leeds United,https://www.transfermarkt.com/alex-cairns/profil/spieler/194386,,,,,,,
-Joe Gelhardt,Leeds United,https://www.transfermarkt.com/joe-gelhardt/profil/spieler/503980,,,,,,,
-#19 Noah Okafor,Leeds United,https://www.transfermarkt.com/noah-okafor/profil/spieler/346890,,,,,,,
-Maximilian W��,Leeds United,https://www.transfermarkt.com/maximilian-wober/profil/spieler/263361,,,,,,,
-#2 Jayden Bogle,Leeds United,https://www.transfermarkt.com/jayden-bogle/profil/spieler/465717,,,,,,,
-#31 Issa Diop,Fulham FC,https://www.transfermarkt.com/issa-diop/profil/spieler/272622,,,,,,,
-#14 Oscar Bobb,Fulham FC,https://www.transfermarkt.com/oscar-bobb/profil/spieler/661207,,,,,,,
-#3 Calvin Bassey,Fulham FC,https://www.transfermarkt.com/calvin-bassey/profil/spieler/461883,,,,,,,
-#33 Antonee Robinson,Fulham FC,https://www.transfermarkt.com/antonee-robinson/profil/spieler/349701,,,,,,,
-#24 Josh King,Fulham FC,https://www.transfermarkt.com/josh-king/profil/spieler/1011131,,,,,,,
-#30 Ryan Sessegnon,Fulham FC,https://www.transfermarkt.com/ryan-sessegnon/profil/spieler/392775,,,,,,,
-#22 Kevin,Fulham FC,https://www.transfermarkt.com/kevin/profil/spieler/900195,,,,,,,
-#1 Bernd Leno,Fulham FC,https://www.transfermarkt.com/bernd-leno/profil/spieler/72476,,,,,,,
-#6 Harrison Reed,Fulham FC,https://www.transfermarkt.com/harrison-reed/profil/spieler/226973,,,,,,,
-#15 Jorge Cuenca,Fulham FC,https://www.transfermarkt.com/jorge-cuenca/profil/spieler/494880,,,,,,,
-#2 Kenny Tete,Fulham FC,https://www.transfermarkt.com/kenny-tete/profil/spieler/206746,,,,,,,
-#18 Jonah Kusi-Asare,Fulham FC,https://www.transfermarkt.com/jonah-kusi-asare/profil/spieler/1069512,,,,,,,
-#17 Alex Iwobi,Fulham FC,https://www.transfermarkt.com/alex-iwobi/profil/spieler/242631,,,,,,,
-Luke Harris,Fulham FC,https://www.transfermarkt.com/luke-harris/profil/spieler/817612,,,,,,,
-#5 Joachim Andersen,Fulham FC,https://www.transfermarkt.com/joachim-andersen/profil/spieler/260827,,,,,,,
-#16 Sander Berge,Fulham FC,https://www.transfermarkt.com/sander-berge/profil/spieler/333014,,,,,,,
-#10 Tom Cairney,Fulham FC,https://www.transfermarkt.com/tom-cairney/profil/spieler/123275,,,,,,,
-#32 Emile Smith Rowe,Fulham FC,https://www.transfermarkt.com/emile-smith-rowe/profil/spieler/392765,,,,,,,
-#23 Benjamin Lecomte,Fulham FC,https://www.transfermarkt.com/benjamin-lecomte/profil/spieler/127181,,,,,,,
-#20 Sa��a Lu,Fulham FC,https://www.transfermarkt.com/sasa-lukic/profil/spieler/245056,,,,,,,
-#9 Rodrigo Muniz,Fulham FC,https://www.transfermarkt.com/rodrigo-muniz/profil/spieler/735571,,,,,,,
-#25 Elkan Baggott,Ipswich Town,https://www.transfermarkt.com/elkan-baggott/profil/spieler/758030,,,,,,,
-#3 Leif Davis,Ipswich Town,https://www.transfermarkt.com/leif-davis/profil/spieler/596446,,,,,,,
-Chuba Akpom,Ipswich Town,https://www.transfermarkt.com/chuba-akpom/profil/spieler/197642,,,,,,,
-#11 Jaden Philogene,Ipswich Town,https://www.transfermarkt.com/jaden-philogene/profil/spieler/665390,,,,,,,
-#19 Darnell Furlong,Ipswich Town,https://www.transfermarkt.com/darnell-furlong/profil/spieler/351755,,,,,,,
-Cameron Humphreys,Ipswich Town,https://www.transfermarkt.com/cameron-humphreys/profil/spieler/871335,,,,,,,
-Ali Al-Hamadi,Ipswich Town,https://www.transfermarkt.com/ali-al-hamadi/profil/spieler/610581,,,,,,,
-#1 Alex Palmer,Ipswich Town,https://www.transfermarkt.com/alex-palmer/profil/spieler/245625,,,,,,,
-#26 Dara O'Shea,Ipswich Town,https://www.transfermarkt.com/dara-oshea/profil/spieler/401320,,,,,,,
-#47 Jack Clarke,Ipswich Town,https://www.transfermarkt.com/jack-clarke/profil/spieler/559794,,,,,,,
-#24 Jacob Greaves,Ipswich Town,https://www.transfermarkt.com/jacob-greaves/profil/spieler/693095,,,,,,,
-#27 David Button,Ipswich Town,https://www.transfermarkt.com/david-button/profil/spieler/61814,,,,,,,
-#14 Jack Taylor,Ipswich Town,https://www.transfermarkt.com/jack-taylor/profil/spieler/458178,,,,,,,
-Sammie Szmodics,Ipswich Town,https://www.transfermarkt.com/sammie-szmodics/profil/spieler/292139,,,,,,,
-C��dric Ki,Ipswich Town,https://www.transfermarkt.com/cedric-kipre/profil/spieler/364827,,,,,,,
-#7 Wes Burns,Ipswich Town,https://www.transfermarkt.com/wes-burns/profil/spieler/255731,,,,,,,
-#5 Azor Matusiwa,Ipswich Town,https://www.transfermarkt.com/azor-matusiwa/profil/spieler/315145,,,,,,,
-Harry Clarke,Ipswich Town,https://www.transfermarkt.com/harry-clarke/profil/spieler/528892,,,,,,,
-Cieran Slicker,Ipswich Town,https://www.transfermarkt.com/cieran-slicker/profil/spieler/621997,,,,,,,
-#8 Sindre Walle Egeli,Ipswich Town,https://www.transfermarkt.com/sindre-walle-egeli/profil/spieler/923504,,,,,,,
-Chiedozie Ogbene,Ipswich Town,https://www.transfermarkt.com/chiedozie-ogbene/profil/spieler/392591,,,,,,,
-#32 Marcelino N��,Ipswich Town,https://www.transfermarkt.com/marcelino-nunez/profil/spieler/715558,,,,,,,
-#33 Anis Mehmeti,Ipswich Town,https://www.transfermarkt.com/anis-mehmeti/profil/spieler/530813,,,,,,,
-#9 George Hirst,Ipswich Town,https://www.transfermarkt.com/george-hirst/profil/spieler/420808,,,,,,,
-#18 Ben Johnson,Ipswich Town,https://www.transfermarkt.com/ben-johnson/profil/spieler/468002,,,,,,,
-#20 Kasey McAteer,Ipswich Town,https://www.transfermarkt.com/kasey-mcateer/profil/spieler/621193,,,,,,,
-#28 Christian Walton,Ipswich Town,https://www.transfermarkt.com/christian-walton/profil/spieler/208379,,,,,,,
-#33 Miguel ��ngel ,Coventry City,https://www.transfermarkt.com/miguel-angel-brau/profil/spieler/713649,,,,,,,
-#11 Haji Wright,Coventry City,https://www.transfermarkt.com/haji-wright/profil/spieler/315291,,,,,,,
-#28 Josh Eccles,Coventry City,https://www.transfermarkt.com/josh-eccles/profil/spieler/618903,,,,,,,
-#22 Joel Latibeaudiere,Coventry City,https://www.transfermarkt.com/joel-latibeaudiere/profil/spieler/412823,,,,,,,
-#24 Jahnoah Markelo,Coventry City,https://www.transfermarkt.com/jahnoah-markelo/profil/spieler/677382,,,,,,,
-#7 Tatsuhiro Sakamoto,Coventry City,https://www.transfermarkt.com/tatsuhiro-sakamoto/profil/spieler/617408,,,,,,,
-#5 Jack Rudoni,Coventry City,https://www.transfermarkt.com/jack-rudoni/profil/spieler/662476,,,,,,,
-#3 Jay Dasilva,Coventry City,https://www.transfermarkt.com/jay-dasilva/profil/spieler/258915,,,,,,,
-#9 Ellis Simms,Coventry City,https://www.transfermarkt.com/ellis-simms/profil/spieler/511550,,,,,,,
-#27 Milan van Ewijk,Coventry City,https://www.transfermarkt.com/milan-van-ewijk/profil/spieler/587335,,,,,,,
-#26 Luke Woolfenden,Coventry City,https://www.transfermarkt.com/luke-woolfenden/profil/spieler/527425,,,,,,,
-#10 Ephron Mason-Clark,Coventry City,https://www.transfermarkt.com/ephron-mason-clark/profil/spieler/466637,,,,,,,
-#1 Oliver Dovin,Coventry City,https://www.transfermarkt.com/oliver-dovin/profil/spieler/527329,,,,,,,
-#13 Ben Wilson,Coventry City,https://www.transfermarkt.com/ben-wilson/profil/spieler/121352,,,,,,,
-#23 Brandon Thomas-Asante,Coventry City,https://www.transfermarkt.com/brandon-thomas-asante/profil/spieler/451747,,,,,,,
-#21 Jake Bidwell,Coventry City,https://www.transfermarkt.com/jake-bidwell/profil/spieler/121250,,,,,,,
-Norman Bassette,Coventry City,https://www.transfermarkt.com/norman-bassette/profil/spieler/802997,,,,,,,
-#15 Liam Kitching,Coventry City,https://www.transfermarkt.com/liam-kitching/profil/spieler/534701,,,,,,,
-#20 Kaine Kesler-Hayden,Coventry City,https://www.transfermarkt.com/kaine-kesler-hayden/profil/spieler/626888,,,,,,,
-#4 Bobby Thomas,Coventry City,https://www.transfermarkt.com/bobby-thomas/profil/spieler/788283,,,,,,,
-#29 Victor Torp,Coventry City,https://www.transfermarkt.com/victor-torp/profil/spieler/403692,,,,,,,
-Kai Andrews,Coventry City,https://www.transfermarkt.com/kai-andrews/profil/spieler/965924,,,,,,,
-#6 Matt Grimes,Coventry City,https://www.transfermarkt.com/matt-grimes/profil/spieler/265471,,,,,,,
-Raphael Borges Rodrigues,Coventry City,https://www.transfermarkt.com/raphael-borges-rodrigues/profil/spieler/704398,,,,,,,
-Frank Onyeka,Coventry City,https://www.transfermarkt.com/frank-onyeka/profil/spieler/421637,,,,,,,
-Thimoth��e Lo-Tu,Hull City,https://www.transfermarkt.com/thimothee-lo-tutala/profil/spieler/655877,,,,,,,
-Kasey Palmer,Hull City,https://www.transfermarkt.com/kasey-palmer/profil/spieler/258216,,,,,,,
-Harvey Cartwright,Hull City,https://www.transfermarkt.com/harvey-cartwright/profil/spieler/712592,,,,,,,
-Jack Butland,Hull City,https://www.transfermarkt.com/jack-butland/profil/spieler/128899,,,,,,,
-Abd��lkadir �,Hull City,https://www.transfermarkt.com/abdulkadir-omur/profil/spieler/271495,,,,,,,
-#27 Regan Slater,Hull City,https://www.transfermarkt.com/regan-slater/profil/spieler/473080,,,,,,,
-Abu Kamara,Hull City,https://www.transfermarkt.com/abu-kamara/profil/spieler/696764,,,,,,,
-#8 Eliot Matazo,Hull City,https://www.transfermarkt.com/eliot-matazo/profil/spieler/535834,,,,,,,
-#15 John Egan,Hull City,https://www.transfermarkt.com/john-egan/profil/spieler/121324,,,,,,,
-#9 Oli McBurnie,Hull City,https://www.transfermarkt.com/oli-mcburnie/profil/spieler/298477,,,,,,,
-#4 Charlie Hughes,Hull City,https://www.transfermarkt.com/charlie-hughes/profil/spieler/746357,,,,,,,
-#6 Semi Ajayi,Hull City,https://www.transfermarkt.com/semi-ajayi/profil/spieler/251912,,,,,,,
-#12 Dillon Phillips,Hull City,https://www.transfermarkt.com/dillon-phillips/profil/spieler/308431,,,,,,,
-#16 Matty Jacob,Hull City,https://www.transfermarkt.com/matty-jacob/profil/spieler/729940,,,,,,,
-#3 Ryan Giles,Hull City,https://www.transfermarkt.com/ryan-giles/profil/spieler/504581,,,,,,,
-#2 Lewie Coyle,Hull City,https://www.transfermarkt.com/lewie-coyle/profil/spieler/413402,,,,,,,
-#10 Mohamed Belloumi,Hull City,https://www.transfermarkt.com/mohamed-belloumi/profil/spieler/857079,,,,,,,
-Mason Burstow,Hull City,https://www.transfermarkt.com/mason-burstow/profil/spieler/874080,,,,,,,
-#24 Darko Gyabi,Hull City,https://www.transfermarkt.com/darko-gyabi/profil/spieler/663264,,,,,,,
-#37 Paddy McNair,Hull City,https://www.transfermarkt.com/paddy-mcnair/profil/spieler/167268,,,,,,,
-Enis Destan,Hull City,https://www.transfermarkt.com/enis-destan/profil/spieler/699980,,,,,,,
-#11 David Akintola,Hull City,https://www.transfermarkt.com/david-akintola/profil/spieler/353775,,,,,,,
-#22 Kyle Joseph,Hull City,https://www.transfermarkt.com/kyle-joseph/profil/spieler/647395,,,,,,,
-#25 Matt Crooks,Hull City,https://www.transfermarkt.com/matt-crooks/profil/spieler/169416,,,,,,,
-#18 Cody Drameh,Hull City,https://www.transfermarkt.com/cody-drameh/profil/spieler/531957,,,,,,,
-#7 Liam Millar,Hull City,https://www.transfermarkt.com/liam-millar/profil/spieler/487417,,,,,,,
-#26 Kieran Dowell,Hull City,https://www.transfermarkt.com/kieran-dowell/profil/spieler/258916,,,,,,,
+name,club,url,age,nationality,height,position,preferred_foot,contract_until,market_value,league
+#3 Rúben Dias,Manchester City,https://www.transfermarkt.com/ruben-dias/profil/spieler/258004,,,,,,,,premier_league
+Vitor Reis,Manchester City,https://www.transfermarkt.com/vitor-reis/profil/spieler/1005575,,,,,,,,premier_league
+#44 Kalvin Phillips,Manchester City,https://www.transfermarkt.com/kalvin-phillips/profil/spieler/351749,,,,,,,,premier_league
+#27 Matheus Nunes,Manchester City,https://www.transfermarkt.com/matheus-nunes/profil/spieler/601883,,,,,,,,premier_league
+#25 Gianluigi Donnarumma,Manchester City,https://www.transfermarkt.com/gianluigi-donnarumma/profil/spieler/315858,,,,,,,,premier_league
+#68 Max Alleyne,Manchester City,https://www.transfermarkt.com/max-alleyne/profil/spieler/843595,,,,,,,,premier_league
+#15 Marc Guéhi,Manchester City,https://www.transfermarkt.com/marc-guehi/profil/spieler/392757,,,,,,,,premier_league
+#47 Phil Foden,Manchester City,https://www.transfermarkt.com/phil-foden/profil/spieler/406635,,,,,,,,premier_league
+#41 Sverre Nypan,Manchester City,https://www.transfermarkt.com/sverre-nypan/profil/spieler/911736,,,,,,,,premier_league
+#8 Mateo Kovacic,Manchester City,https://www.transfermarkt.com/mateo-kovacic/profil/spieler/51471,,,,,,,,premier_league
+Juma Bah,Manchester City,https://www.transfermarkt.com/juma-bah/profil/spieler/1121298,,,,,,,,premier_league
+Josh Wilson-Esbrand,Manchester City,https://www.transfermarkt.com/josh-wilson-esbrand/profil/spieler/576121,,,,,,,,premier_league
+Jack Grealish,Manchester City,https://www.transfermarkt.com/jack-grealish/profil/spieler/203460,,,,,,,,premier_league
+Claudio Echeverri,Manchester City,https://www.transfermarkt.com/claudio-echeverri/profil/spieler/994536,,,,,,,,premier_league
+#4 Tijjani Reijnders,Manchester City,https://www.transfermarkt.com/tijjani-reijnders/profil/spieler/460939,,,,,,,,premier_league
+#42 Antoine Semenyo,Manchester City,https://www.transfermarkt.com/antoine-semenyo/profil/spieler/583255,,,,,,,,premier_league
+#24 Josko Gvardiol,Manchester City,https://www.transfermarkt.com/josko-gvardiol/profil/spieler/475959,,,,,,,,premier_league
+#1 James Trafford,Manchester City,https://www.transfermarkt.com/james-trafford/profil/spieler/566799,,,,,,,,premier_league
+Issa Kaboré,Manchester City,https://www.transfermarkt.com/issa-kabore/profil/spieler/649452,,,,,,,,premier_league
+#9 Erling Haaland,Manchester City,https://www.transfermarkt.com/erling-haaland/profil/spieler/418560,,,,,,,,premier_league
+Elliot Anderson,Manchester City,https://www.transfermarkt.com/elliot-anderson/profil/spieler/567576,,,,,,,,premier_league
+#10 Rayan Cherki,Manchester City,https://www.transfermarkt.com/rayan-cherki/profil/spieler/607223,,,,,,,,premier_league
+#82 Rico Lewis,Manchester City,https://www.transfermarkt.com/rico-lewis/profil/spieler/701057,,,,,,,,premier_league
+#21 Rayan Aït-Nouri,Manchester City,https://www.transfermarkt.com/rayan-ait-nouri/profil/spieler/578391,,,,,,,,premier_league
+#11 Jérémy Doku,Manchester City,https://www.transfermarkt.com/jeremy-doku/profil/spieler/486049,,,,,,,,premier_league
+#14 Nico González,Manchester City,https://www.transfermarkt.com/nico-gonzalez/profil/spieler/466805,,,,,,,,premier_league
+#26 Savinho,Manchester City,https://www.transfermarkt.com/savinho/profil/spieler/743591,,,,,,,,premier_league
+#7 Omar Marmoush,Manchester City,https://www.transfermarkt.com/omar-marmoush/profil/spieler/445939,,,,,,,,premier_league
+#33 Nico O'Reilly,Manchester City,https://www.transfermarkt.com/nico-oreilly/profil/spieler/743413,,,,,,,,premier_league
+#16 Rodri,Manchester City,https://www.transfermarkt.com/rodri/profil/spieler/357565,,,,,,,,premier_league
+#13 Marcus Bettinelli,Manchester City,https://www.transfermarkt.com/marcus-bettinelli/profil/spieler/116648,,,,,,,,premier_league
+#45 Abdukodir Khusanov,Manchester City,https://www.transfermarkt.com/abdukodir-khusanov/profil/spieler/763079,,,,,,,,premier_league
+#41 Declan Rice,Arsenal FC,https://www.transfermarkt.com/declan-rice/profil/spieler/357662,,,,,,,,premier_league
+#4 Ben White,Arsenal FC,https://www.transfermarkt.com/ben-white/profil/spieler/335721,,,,,,,,premier_league
+#5 Piero Hincapié,Arsenal FC,https://www.transfermarkt.com/piero-hincapie/profil/spieler/659813,,,,,,,,premier_league
+#56 Max Dowman,Arsenal FC,https://www.transfermarkt.com/max-dowman/profil/spieler/1187629,,,,,,,,premier_league
+#6 Gabriel,Arsenal FC,https://www.transfermarkt.com/gabriel/profil/spieler/435338,,,,,,,,premier_league
+#8 Martin Ødegaard,Arsenal FC,https://www.transfermarkt.com/martin-odegaard/profil/spieler/316264,,,,,,,,premier_league
+#33 Riccardo Calafiori,Arsenal FC,https://www.transfermarkt.com/riccardo-calafiori/profil/spieler/502821,,,,,,,,premier_league
+#20 Noni Madueke,Arsenal FC,https://www.transfermarkt.com/noni-madueke/profil/spieler/503987,,,,,,,,premier_league
+#36 Martín Zubimendi,Arsenal FC,https://www.transfermarkt.com/martin-zubimendi/profil/spieler/423440,,,,,,,,premier_league
+#11 Gabriel Martinelli,Arsenal FC,https://www.transfermarkt.com/gabriel-martinelli/profil/spieler/655488,,,,,,,,premier_league
+#21 Fábio Vieira,Arsenal FC,https://www.transfermarkt.com/fabio-vieira/profil/spieler/537598,,,,,,,,premier_league
+#3 Cristhian Mosquera,Arsenal FC,https://www.transfermarkt.com/cristhian-mosquera/profil/spieler/646750,,,,,,,,premier_league
+#14 Viktor Gyökeres,Arsenal FC,https://www.transfermarkt.com/viktor-gyokeres/profil/spieler/325443,,,,,,,,premier_league
+#7 Bukayo Saka,Arsenal FC,https://www.transfermarkt.com/bukayo-saka/profil/spieler/433177,,,,,,,,premier_league
+#24 Reiss Nelson,Arsenal FC,https://www.transfermarkt.com/reiss-nelson/profil/spieler/340325,,,,,,,,premier_league
+#13 Kepa Arrizabalaga,Arsenal FC,https://www.transfermarkt.com/kepa-arrizabalaga/profil/spieler/192279,,,,,,,,premier_league
+#22 Ethan Nwaneri,Arsenal FC,https://www.transfermarkt.com/ethan-nwaneri/profil/spieler/890719,,,,,,,,premier_league
+#9 Gabriel Jesus,Arsenal FC,https://www.transfermarkt.com/gabriel-jesus/profil/spieler/363205,,,,,,,,premier_league
+#49 Myles Lewis-Skelly,Arsenal FC,https://www.transfermarkt.com/myles-lewis-skelly/profil/spieler/890721,,,,,,,,premier_league
+#10 Eberechi Eze,Arsenal FC,https://www.transfermarkt.com/eberechi-eze/profil/spieler/479999,,,,,,,,premier_league
+#29 Kai Havertz,Arsenal FC,https://www.transfermarkt.com/kai-havertz/profil/spieler/309400,,,,,,,,premier_league
+#23 Mikel Merino,Arsenal FC,https://www.transfermarkt.com/mikel-merino/profil/spieler/338424,,,,,,,,premier_league
+#12 Jurriën Timber,Arsenal FC,https://www.transfermarkt.com/jurrien-timber/profil/spieler/420243,,,,,,,,premier_league
+#19 Leandro Trossard,Arsenal FC,https://www.transfermarkt.com/leandro-trossard/profil/spieler/144028,,,,,,,,premier_league
+#2 William Saliba,Arsenal FC,https://www.transfermarkt.com/william-saliba/profil/spieler/495666,,,,,,,,premier_league
+#16 Christian Nørgaard,Arsenal FC,https://www.transfermarkt.com/christian-norgaard/profil/spieler/148367,,,,,,,,premier_league
+#1 David Raya,Arsenal FC,https://www.transfermarkt.com/david-raya/profil/spieler/262749,,,,,,,,premier_league
+#28 Teddy Sharman-Lowe,Chelsea FC,https://www.transfermarkt.com/teddy-sharman-lowe/profil/spieler/731466,,,,,,,,premier_league
+#45 Roméo Lavia,Chelsea FC,https://www.transfermarkt.com/romeo-lavia/profil/spieler/628451,,,,,,,,premier_league
+#38 Marc Guiu,Chelsea FC,https://www.transfermarkt.com/marc-guiu/profil/spieler/938158,,,,,,,,premier_league
+#19 Mamadou Sarr,Chelsea FC,https://www.transfermarkt.com/mamadou-sarr/profil/spieler/910905,,,,,,,,premier_league
+#12 Filip Jørgensen,Chelsea FC,https://www.transfermarkt.com/filip-jorgensen/profil/spieler/585323,,,,,,,,premier_league
+#14 Dário Essugo,Chelsea FC,https://www.transfermarkt.com/dario-essugo/profil/spieler/670717,,,,,,,,premier_league
+#29 Wesley Fofana,Chelsea FC,https://www.transfermarkt.com/wesley-fofana/profil/spieler/475411,,,,,,,,premier_league
+Geovany Quenda,Chelsea FC,https://www.transfermarkt.com/geovany-quenda/profil/spieler/1138758,,,,,,,,premier_league
+Axel Disasi,Chelsea FC,https://www.transfermarkt.com/axel-disasi/profil/spieler/386047,,,,,,,,premier_league
+#9 Liam Delap,Chelsea FC,https://www.transfermarkt.com/liam-delap/profil/spieler/610849,,,,,,,,premier_league
+Tyrique George,Chelsea FC,https://www.transfermarkt.com/tyrique-george/profil/spieler/936874,,,,,,,,premier_league
+#44 Gabriel Slonina,Chelsea FC,https://www.transfermarkt.com/gabriel-slonina/profil/spieler/656316,,,,,,,,premier_league
+#7 Pedro Neto,Chelsea FC,https://www.transfermarkt.com/pedro-neto/profil/spieler/487465,,,,,,,,premier_league
+#20 João Pedro,Chelsea FC,https://www.transfermarkt.com/joao-pedro/profil/spieler/626724,,,,,,,,premier_league
+Mike Penders,Chelsea FC,https://www.transfermarkt.com/mike-penders/profil/spieler/834397,,,,,,,,premier_league
+Mykhaylo Mudryk,Chelsea FC,https://www.transfermarkt.com/mykhaylo-mudryk/profil/spieler/537860,,,,,,,,premier_league
+#10 Cole Palmer,Chelsea FC,https://www.transfermarkt.com/cole-palmer/profil/spieler/568177,,,,,,,,premier_league
+#11 Jamie Gittens,Chelsea FC,https://www.transfermarkt.com/jamie-gittens/profil/spieler/670882,,,,,,,,premier_league
+#4 Tosin Adarabioyo,Chelsea FC,https://www.transfermarkt.com/tosin-adarabioyo/profil/spieler/258878,,,,,,,,premier_league
+#25 Moisés Caicedo,Chelsea FC,https://www.transfermarkt.com/moises-caicedo/profil/spieler/687626,,,,,,,,premier_league
+#1 Robert Sánchez,Chelsea FC,https://www.transfermarkt.com/robert-sanchez/profil/spieler/403151,,,,,,,,premier_league
+#41 Estêvão,Chelsea FC,https://www.transfermarkt.com/estevao/profil/spieler/1056993,,,,,,,,premier_league
+#23 Trevoh Chalobah,Chelsea FC,https://www.transfermarkt.com/trevoh-chalobah/profil/spieler/346314,,,,,,,,premier_league
+Aarón Anselmino,Chelsea FC,https://www.transfermarkt.com/aaron-anselmino/profil/spieler/1145504,,,,,,,,premier_league
+#17 Andrey Santos,Chelsea FC,https://www.transfermarkt.com/andrey-santos/profil/spieler/743600,,,,,,,,premier_league
+#34 Josh Acheampong,Chelsea FC,https://www.transfermarkt.com/josh-acheampong/profil/spieler/1004708,,,,,,,,premier_league
+Denner,Chelsea FC,https://www.transfermarkt.com/denner/profil/spieler/1261640,,,,,,,,premier_league
+#24 Reece James,Chelsea FC,https://www.transfermarkt.com/reece-james/profil/spieler/472423,,,,,,,,premier_league
+Marco Palestra,Chelsea FC,https://www.transfermarkt.com/marco-palestra/profil/spieler/895937,,,,,,,,premier_league
+Caleb Wiley,Chelsea FC,https://www.transfermarkt.com/caleb-wiley/profil/spieler/746833,,,,,,,,premier_league
+#5 Benoît Badiashile,Chelsea FC,https://www.transfermarkt.com/benoit-badiashile/profil/spieler/463603,,,,,,,,premier_league
+Emmanuel Emegha,Chelsea FC,https://www.transfermarkt.com/emmanuel-emegha/profil/spieler/559328,,,,,,,,premier_league
+#49 Alejandro Garnacho,Chelsea FC,https://www.transfermarkt.com/alejandro-garnacho/profil/spieler/811779,,,,,,,,premier_league
+#6 Levi Colwill,Chelsea FC,https://www.transfermarkt.com/levi-colwill/profil/spieler/614258,,,,,,,,premier_league
+Nicolas Jackson,Chelsea FC,https://www.transfermarkt.com/nicolas-jackson/profil/spieler/776890,,,,,,,,premier_league
+#8 Enzo Fernández,Chelsea FC,https://www.transfermarkt.com/enzo-fernandez/profil/spieler/648195,,,,,,,,premier_league
+#27 Malo Gusto,Chelsea FC,https://www.transfermarkt.com/malo-gusto/profil/spieler/620322,,,,,,,,premier_league
+David Datro Fofana,Chelsea FC,https://www.transfermarkt.com/david-datro-fofana/profil/spieler/787232,,,,,,,,premier_league
+#21 Jorrel Hato,Chelsea FC,https://www.transfermarkt.com/jorrel-hato/profil/spieler/904802,,,,,,,,premier_league
+#17 Curtis Jones,Liverpool FC,https://www.transfermarkt.com/curtis-jones/profil/spieler/433188,,,,,,,,premier_league
+#3 Wataru Endo,Liverpool FC,https://www.transfermarkt.com/wataru-endo/profil/spieler/146310,,,,,,,,premier_league
+#22 Hugo Ekitiké,Liverpool FC,https://www.transfermarkt.com/hugo-ekitike/profil/spieler/709726,,,,,,,,premier_league
+#43 Stefan Bajcetic,Liverpool FC,https://www.transfermarkt.com/stefan-bajcetic/profil/spieler/864799,,,,,,,,premier_league
+Vitezslav Jaros,Liverpool FC,https://www.transfermarkt.com/vitezslav-jaros/profil/spieler/486604,,,,,,,,premier_league
+#47 Calvin Ramsay,Liverpool FC,https://www.transfermarkt.com/calvin-ramsay/profil/spieler/633652,,,,,,,,premier_league
+#28 Freddie Woodman,Liverpool FC,https://www.transfermarkt.com/freddie-woodman/profil/spieler/226049,,,,,,,,premier_league
+Víctor Muñoz,Liverpool FC,https://www.transfermarkt.com/victor-munoz/profil/spieler/935231,,,,,,,,premier_league
+#1 Alisson,Liverpool FC,https://www.transfermarkt.com/alisson/profil/spieler/105470,,,,,,,,premier_league
+#15 Giovanni Leoni,Liverpool FC,https://www.transfermarkt.com/giovanni-leoni/profil/spieler/1086619,,,,,,,,premier_league
+#30 Jeremie Frimpong,Liverpool FC,https://www.transfermarkt.com/jeremie-frimpong/profil/spieler/484547,,,,,,,,premier_league
+#14 Federico Chiesa,Liverpool FC,https://www.transfermarkt.com/federico-chiesa/profil/spieler/341092,,,,,,,,premier_league
+#21 Konstantinos Tsimikas,Liverpool FC,https://www.transfermarkt.com/konstantinos-tsimikas/profil/spieler/338070,,,,,,,,premier_league
+#12 Conor Bradley,Liverpool FC,https://www.transfermarkt.com/conor-bradley/profil/spieler/624258,,,,,,,,premier_league
+#25 Giorgi Mamardashvili,Liverpool FC,https://www.transfermarkt.com/giorgi-mamardashvili/profil/spieler/502676,,,,,,,,premier_league
+#19 Harvey Elliott,Liverpool FC,https://www.transfermarkt.com/harvey-elliott/profil/spieler/565822,,,,,,,,premier_league
+#8 Dominik Szoboszlai,Liverpool FC,https://www.transfermarkt.com/dominik-szoboszlai/profil/spieler/451276,,,,,,,,premier_league
+#42 Trey Nyoni,Liverpool FC,https://www.transfermarkt.com/trey-nyoni/profil/spieler/1045123,,,,,,,,premier_league
+#7 Florian Wirtz,Liverpool FC,https://www.transfermarkt.com/florian-wirtz/profil/spieler/598577,,,,,,,,premier_league
+#38 Ryan Gravenberch,Liverpool FC,https://www.transfermarkt.com/ryan-gravenberch/profil/spieler/478573,,,,,,,,premier_league
+#18 Cody Gakpo,Liverpool FC,https://www.transfermarkt.com/cody-gakpo/profil/spieler/434675,,,,,,,,premier_league
+#9 Alexander Isak,Liverpool FC,https://www.transfermarkt.com/alexander-isak/profil/spieler/349066,,,,,,,,premier_league
+#2 Joe Gomez,Liverpool FC,https://www.transfermarkt.com/joe-gomez/profil/spieler/256178,,,,,,,,premier_league
+#95 Harvey Davies,Liverpool FC,https://www.transfermarkt.com/harvey-davies/profil/spieler/706815,,,,,,,,premier_league
+#10 Alexis Mac Allister,Liverpool FC,https://www.transfermarkt.com/alexis-mac-allister/profil/spieler/534033,,,,,,,,premier_league
+#6 Milos Kerkez,Liverpool FC,https://www.transfermarkt.com/milos-kerkez/profil/spieler/730861,,,,,,,,premier_league
+#4 Virgil van Dijk,Liverpool FC,https://www.transfermarkt.com/virgil-van-dijk/profil/spieler/139208,,,,,,,,premier_league
+Jérémy Jacquet,Liverpool FC,https://www.transfermarkt.com/jeremy-jacquet/profil/spieler/1004301,,,,,,,,premier_league
+#73 Rio Ngumoha,Liverpool FC,https://www.transfermarkt.com/rio-ngumoha/profil/spieler/1108466,,,,,,,,premier_league
+#45 Alfie Devine,Tottenham Hotspur,https://www.transfermarkt.com/alfie-devine/profil/spieler/728734,,,,,,,,premier_league
+#28 Wilson Odobert,Tottenham Hotspur,https://www.transfermarkt.com/wilson-odobert/profil/spieler/743498,,,,,,,,premier_league
+#1 Guglielmo Vicario,Tottenham Hotspur,https://www.transfermarkt.com/guglielmo-vicario/profil/spieler/286047,,,,,,,,premier_league
+#21 Dejan Kulusevski,Tottenham Hotspur,https://www.transfermarkt.com/dejan-kulusevski/profil/spieler/431755,,,,,,,,premier_league
+Marcos Senesi,Tottenham Hotspur,https://www.transfermarkt.com/marcos-senesi/profil/spieler/469781,,,,,,,,premier_league
+#16 Luka Vuskovic,Tottenham Hotspur,https://www.transfermarkt.com/luka-vuskovic/profil/spieler/892160,,,,,,,,premier_league
+#17 Cristian Romero,Tottenham Hotspur,https://www.transfermarkt.com/cristian-romero/profil/spieler/355915,,,,,,,,premier_league
+#30 Rodrigo Bentancur,Tottenham Hotspur,https://www.transfermarkt.com/rodrigo-bentancur/profil/spieler/354362,,,,,,,,premier_league
+Jan Paul van Hecke,Tottenham Hotspur,https://www.transfermarkt.com/jan-paul-van-hecke/profil/spieler/576314,,,,,,,,premier_league
+#7 Xavi Simons,Tottenham Hotspur,https://www.transfermarkt.com/xavi-simons/profil/spieler/566931,,,,,,,,premier_league
+#33 Ben Davies,Tottenham Hotspur,https://www.transfermarkt.com/ben-davies/profil/spieler/192765,,,,,,,,premier_league
+#13 Destiny Udogie,Tottenham Hotspur,https://www.transfermarkt.com/destiny-udogie/profil/spieler/556385,,,,,,,,premier_league
+#44 Dane Scarlett,Tottenham Hotspur,https://www.transfermarkt.com/dane-scarlett/profil/spieler/670883,,,,,,,,premier_league
+#18 Mateus Fernandes,Tottenham Hotspur,https://www.transfermarkt.com/mateus-fernandes/profil/spieler/880245,,,,,,,,premier_league
+#3 Radu Drăgușin,Tottenham Hotspur,https://www.transfermarkt.com/radu-dragusin/profil/spieler/568559,,,,,,,,premier_league
+Andrew Robertson,Tottenham Hotspur,https://www.transfermarkt.com/andrew-robertson/profil/spieler/234803,,,,,,,,premier_league
+#38 Souza,Tottenham Hotspur,https://www.transfermarkt.com/souza/profil/spieler/1086258,,,,,,,,premier_league
+#24 Djed Spence,Tottenham Hotspur,https://www.transfermarkt.com/djed-spence/profil/spieler/483348,,,,,,,,premier_league
+#8 Conor Gallagher,Tottenham Hotspur,https://www.transfermarkt.com/conor-gallagher/profil/spieler/488362,,,,,,,,premier_league
+#4 Kevin Danso,Tottenham Hotspur,https://www.transfermarkt.com/kevin-danso/profil/spieler/263236,,,,,,,,premier_league
+#37 Micky van de Ven,Tottenham Hotspur,https://www.transfermarkt.com/micky-van-de-ven/profil/spieler/557459,,,,,,,,premier_league
+#25 Kota Takai,Tottenham Hotspur,https://www.transfermarkt.com/kota-takai/profil/spieler/671108,,,,,,,,premier_league
+#23 Pedro Porro,Tottenham Hotspur,https://www.transfermarkt.com/pedro-porro/profil/spieler/553875,,,,,,,,premier_league
+#31 Antonín Kinský,Tottenham Hotspur,https://www.transfermarkt.com/antonin-kinsky/profil/spieler/725912,,,,,,,,premier_league
+#14 Archie Gray,Tottenham Hotspur,https://www.transfermarkt.com/archie-gray/profil/spieler/922693,,,,,,,,premier_league
+#19 Dominic Solanke,Tottenham Hotspur,https://www.transfermarkt.com/dominic-solanke/profil/spieler/258889,,,,,,,,premier_league
+#10 James Maddison,Tottenham Hotspur,https://www.transfermarkt.com/james-maddison/profil/spieler/294057,,,,,,,,premier_league
+#9 Richarlison,Tottenham Hotspur,https://www.transfermarkt.com/richarlison/profil/spieler/378710,,,,,,,,premier_league
+Min-hyeok Yang,Tottenham Hotspur,https://www.transfermarkt.com/min-hyeok-yang/profil/spieler/1004327,,,,,,,,premier_league
+#40 Brandon Austin,Tottenham Hotspur,https://www.transfermarkt.com/brandon-austin/profil/spieler/428016,,,,,,,,premier_league
+#20 Mohammed Kudus,Tottenham Hotspur,https://www.transfermarkt.com/mohammed-kudus/profil/spieler/543499,,,,,,,,premier_league
+Martin Dúbravka,Tottenham Hotspur,https://www.transfermarkt.com/martin-dubravka/profil/spieler/74960,,,,,,,,premier_league
+#11 Mathys Tel,Tottenham Hotspur,https://www.transfermarkt.com/mathys-tel/profil/spieler/801734,,,,,,,,premier_league
+#29 Pape Matar Sarr,Tottenham Hotspur,https://www.transfermarkt.com/pape-matar-sarr/profil/spieler/568693,,,,,,,,premier_league
+#27 Manor Solomon,Tottenham Hotspur,https://www.transfermarkt.com/manor-solomon/profil/spieler/396638,,,,,,,,premier_league
+#15 Lucas Bergvall,Tottenham Hotspur,https://www.transfermarkt.com/lucas-bergvall/profil/spieler/866246,,,,,,,,premier_league
+Mikey Moore,Tottenham Hotspur,https://www.transfermarkt.com/mikey-moore/profil/spieler/1011147,,,,,,,,premier_league
+#35 Ashley Phillips,Tottenham Hotspur,https://www.transfermarkt.com/ashley-phillips/profil/spieler/859951,,,,,,,,premier_league
+#11 Joshua Zirkzee,Manchester United,https://www.transfermarkt.com/joshua-zirkzee/profil/spieler/435648,,,,,,,,premier_league
+#1 Altay Bayındır,Manchester United,https://www.transfermarkt.com/altay-bayindir/profil/spieler/336077,,,,,,,,premier_league
+#8 Bruno Fernandes,Manchester United,https://www.transfermarkt.com/bruno-fernandes/profil/spieler/240306,,,,,,,,premier_league
+#37 Kobbie Mainoo,Manchester United,https://www.transfermarkt.com/kobbie-mainoo/profil/spieler/820374,,,,,,,,premier_league
+#41 Harry Amass,Manchester United,https://www.transfermarkt.com/harry-amass/profil/spieler/1011738,,,,,,,,premier_league
+#35 Diego León,Manchester United,https://www.transfermarkt.com/diego-leon/profil/spieler/1283997,,,,,,,,premier_league
+#44 Dan Gore,Manchester United,https://www.transfermarkt.com/dan-gore/profil/spieler/747153,,,,,,,,premier_league
+#19 Bryan Mbeumo,Manchester United,https://www.transfermarkt.com/bryan-mbeumo/profil/spieler/413039,,,,,,,,premier_league
+#36 Ethan Wheatley,Manchester United,https://www.transfermarkt.com/ethan-wheatley/profil/spieler/888639,,,,,,,,premier_league
+#2 Diogo Dalot,Manchester United,https://www.transfermarkt.com/diogo-dalot/profil/spieler/357147,,,,,,,,premier_league
+#4 Matthijs de Ligt,Manchester United,https://www.transfermarkt.com/matthijs-de-ligt/profil/spieler/326031,,,,,,,,premier_league
+#13 Patrick Dorgu,Manchester United,https://www.transfermarkt.com/patrick-dorgu/profil/spieler/926952,,,,,,,,premier_league
+#23 Luke Shaw,Manchester United,https://www.transfermarkt.com/luke-shaw/profil/spieler/183288,,,,,,,,premier_league
+#7 Mason Mount,Manchester United,https://www.transfermarkt.com/mason-mount/profil/spieler/346483,,,,,,,,premier_league
+#38 Jack Fletcher,Manchester United,https://www.transfermarkt.com/jack-fletcher/profil/spieler/1011140,,,,,,,,premier_league
+#32 Chido Obi,Manchester United,https://www.transfermarkt.com/chido-obi/profil/spieler/1042886,,,,,,,,premier_league
+#39 Tyler Fletcher,Manchester United,https://www.transfermarkt.com/tyler-fletcher/profil/spieler/1049911,,,,,,,,premier_league
+#25 Manuel Ugarte,Manchester United,https://www.transfermarkt.com/manuel-ugarte/profil/spieler/476701,,,,,,,,premier_league
+#26 Ayden Heaven,Manchester United,https://www.transfermarkt.com/ayden-heaven/profil/spieler/1078163,,,,,,,,premier_league
+#30 Benjamin Sesko,Manchester United,https://www.transfermarkt.com/benjamin-sesko/profil/spieler/627442,,,,,,,,premier_league
+#15 Leny Yoro,Manchester United,https://www.transfermarkt.com/leny-yoro/profil/spieler/923831,,,,,,,,premier_league
+#33 Tyler Fredricson,Manchester United,https://www.transfermarkt.com/tyler-fredricson/profil/spieler/911424,,,,,,,,premier_league
+#22 Tom Heaton,Manchester United,https://www.transfermarkt.com/tom-heaton/profil/spieler/34130,,,,,,,,premier_league
+#10 Matheus Cunha,Manchester United,https://www.transfermarkt.com/matheus-cunha/profil/spieler/517894,,,,,,,,premier_league
+Marcus Rashford,Manchester United,https://www.transfermarkt.com/marcus-rashford/profil/spieler/258923,,,,,,,,premier_league
+#6 Lisandro Martínez,Manchester United,https://www.transfermarkt.com/lisandro-martinez/profil/spieler/480762,,,,,,,,premier_league
+#31 Senne Lammens,Manchester United,https://www.transfermarkt.com/senne-lammens/profil/spieler/503883,,,,,,,,premier_league
+#43 Toby Collyer,Manchester United,https://www.transfermarkt.com/toby-collyer/profil/spieler/654253,,,,,,,,premier_league
+#5 Harry Maguire,Manchester United,https://www.transfermarkt.com/harry-maguire/profil/spieler/177907,,,,,,,,premier_league
+#16 Amad Diallo,Manchester United,https://www.transfermarkt.com/amad-diallo/profil/spieler/536835,,,,,,,,premier_league
+#3 Noussair Mazraoui,Manchester United,https://www.transfermarkt.com/noussair-mazraoui/profil/spieler/340456,,,,,,,,premier_league
+#24 Ferdi Kadıoğlu,Brighton & Hove Albion,https://www.transfermarkt.com/ferdi-kadioglu/profil/spieler/369316,,,,,,,,premier_league
+#3 Igor Julio,Brighton & Hove Albion,https://www.transfermarkt.com/igor-julio/profil/spieler/380350,,,,,,,,premier_league
+#19 Charalampos Kostoulas,Brighton & Hove Albion,https://www.transfermarkt.com/charalampos-kostoulas/profil/spieler/1060087,,,,,,,,premier_league
+Evan Ferguson,Brighton & Hove Albion,https://www.transfermarkt.com/evan-ferguson/profil/spieler/648046,,,,,,,,premier_league
+#22 Kaoru Mitoma,Brighton & Hove Albion,https://www.transfermarkt.com/kaoru-mitoma/profil/spieler/504849,,,,,,,,premier_league
+Do-young Yoon,Brighton & Hove Albion,https://www.transfermarkt.com/do-young-yoon/profil/spieler/1015959,,,,,,,,premier_league
+#27 Mats Wieffer,Brighton & Hove Albion,https://www.transfermarkt.com/mats-wieffer/profil/spieler/415381,,,,,,,,premier_league
+Carl Rushworth,Brighton & Hove Albion,https://www.transfermarkt.com/carl-rushworth/profil/spieler/646353,,,,,,,,premier_league
+#10 Georginio Rutter,Brighton & Hove Albion,https://www.transfermarkt.com/georginio-rutter/profil/spieler/538977,,,,,,,,premier_league
+Zadok Yohanna,Brighton & Hove Albion,https://www.transfermarkt.com/zadok-yohanna/profil/spieler/1421433,,,,,,,,premier_league
+Eiran Cashin,Brighton & Hove Albion,https://www.transfermarkt.com/eiran-cashin/profil/spieler/581330,,,,,,,,premier_league
+#13 Jack Hinshelwood,Brighton & Hove Albion,https://www.transfermarkt.com/jack-hinshelwood/profil/spieler/867688,,,,,,,,premier_league
+#26 Yasin Ayari,Brighton & Hove Albion,https://www.transfermarkt.com/yasin-ayari/profil/spieler/667287,,,,,,,,premier_league
+Costinha,Brighton & Hove Albion,https://www.transfermarkt.com/costinha/profil/spieler/539252,,,,,,,,premier_league
+#1 Bart Verbruggen,Brighton & Hove Albion,https://www.transfermarkt.com/bart-verbruggen/profil/spieler/565093,,,,,,,,premier_league
+#33 Matt O'Riley,Brighton & Hove Albion,https://www.transfermarkt.com/matt-oriley/profil/spieler/406634,,,,,,,,premier_league
+Facundo Buonanotte,Brighton & Hove Albion,https://www.transfermarkt.com/facundo-buonanotte/profil/spieler/983989,,,,,,,,premier_league
+#5 Lewis Dunk,Brighton & Hove Albion,https://www.transfermarkt.com/lewis-dunk/profil/spieler/148153,,,,,,,,premier_league
+James Beadle,Brighton & Hove Albion,https://www.transfermarkt.com/james-beadle/profil/spieler/670860,,,,,,,,premier_league
+#18 Danny Welbeck,Brighton & Hove Albion,https://www.transfermarkt.com/danny-welbeck/profil/spieler/67063,,,,,,,,premier_league
+Brajan Gruda,Brighton & Hove Albion,https://www.transfermarkt.com/brajan-gruda/profil/spieler/700106,,,,,,,,premier_league
+#25 Diego Gómez,Brighton & Hove Albion,https://www.transfermarkt.com/diego-gomez/profil/spieler/996897,,,,,,,,premier_league
+#30 Pascal Groß,Brighton & Hove Albion,https://www.transfermarkt.com/pascal-gross/profil/spieler/82873,,,,,,,,premier_league
+#23 Jason Steele,Brighton & Hove Albion,https://www.transfermarkt.com/jason-steele/profil/spieler/73564,,,,,,,,premier_league
+#17 Carlos Baleba,Brighton & Hove Albion,https://www.transfermarkt.com/carlos-baleba/profil/spieler/973085,,,,,,,,premier_league
+Michael Svoboda,Brighton & Hove Albion,https://www.transfermarkt.com/michael-svoboda/profil/spieler/438961,,,,,,,,premier_league
+Pascal Struijk,Brighton & Hove Albion,https://www.transfermarkt.com/pascal-struijk/profil/spieler/410708,,,,,,,,premier_league
+Diego Coppola,Brighton & Hove Albion,https://www.transfermarkt.com/diego-coppola/profil/spieler/660860,,,,,,,,premier_league
+Rodrigo Rêgo,Brighton & Hove Albion,https://www.transfermarkt.com/rodrigo-rego/profil/spieler/984544,,,,,,,,premier_league
+#11 Yankuba Minteh,Brighton & Hove Albion,https://www.transfermarkt.com/yankuba-minteh/profil/spieler/1012534,,,,,,,,premier_league
+#9 Stefanos Tzimas,Brighton & Hove Albion,https://www.transfermarkt.com/stefanos-tzimas/profil/spieler/950091,,,,,,,,premier_league
+Malick Yalcouyé,Brighton & Hove Albion,https://www.transfermarkt.com/malick-yalcouye/profil/spieler/1178758,,,,,,,,premier_league
+#14 Tom Watson,Brighton & Hove Albion,https://www.transfermarkt.com/tom-watson/profil/spieler/933018,,,,,,,,premier_league
+Amario Cozier-Duberry,Brighton & Hove Albion,https://www.transfermarkt.com/amario-cozier-duberry/profil/spieler/878150,,,,,,,,premier_league
+#21 Olivier Boscagli,Brighton & Hove Albion,https://www.transfermarkt.com/olivier-boscagli/profil/spieler/318508,,,,,,,,premier_league
+#38 Tom McGill,Brighton & Hove Albion,https://www.transfermarkt.com/tom-mcgill/profil/spieler/406556,,,,,,,,premier_league
+Ibrahim Osman,Brighton & Hove Albion,https://www.transfermarkt.com/ibrahim-osman/profil/spieler/1110406,,,,,,,,premier_league
+#29 Maxim De Cuyper,Brighton & Hove Albion,https://www.transfermarkt.com/maxim-de-cuyper/profil/spieler/429915,,,,,,,,premier_league
+#11 Harvey Barnes,Newcastle United,https://www.transfermarkt.com/harvey-barnes/profil/spieler/398065,,,,,,,,premier_league
+Ewen Jaouen,Newcastle United,https://www.transfermarkt.com/ewen-jaouen/profil/spieler/923757,,,,,,,,premier_league
+#33 Dan Burn,Newcastle United,https://www.transfermarkt.com/dan-burn/profil/spieler/134270,,,,,,,,premier_league
+#67 Lewis Miley,Newcastle United,https://www.transfermarkt.com/lewis-miley/profil/spieler/922769,,,,,,,,premier_league
+#4 Sven Botman,Newcastle United,https://www.transfermarkt.com/sven-botman/profil/spieler/361093,,,,,,,,premier_league
+#40 Joe White,Newcastle United,https://www.transfermarkt.com/joe-white/profil/spieler/614811,,,,,,,,premier_league
+#39 Bruno Guimarães,Newcastle United,https://www.transfermarkt.com/bruno-guimaraes/profil/spieler/520624,,,,,,,,premier_league
+Antoñito Cordero,Newcastle United,https://www.transfermarkt.com/antonito-cordero/profil/spieler/1178393,,,,,,,,premier_league
+#37 Alex Murphy,Newcastle United,https://www.transfermarkt.com/alex-murphy/profil/spieler/900601,,,,,,,,premier_league
+#41 Jacob Ramsey,Newcastle United,https://www.transfermarkt.com/jacob-ramsey/profil/spieler/503749,,,,,,,,premier_league
+#8 Sandro Tonali,Newcastle United,https://www.transfermarkt.com/sandro-tonali/profil/spieler/397033,,,,,,,,premier_league
+#23 Jacob Murphy,Newcastle United,https://www.transfermarkt.com/jacob-murphy/profil/spieler/199527,,,,,,,,premier_league
+#21 Tino Livramento,Newcastle United,https://www.transfermarkt.com/tino-livramento/profil/spieler/503981,,,,,,,,premier_league
+#12 Malick Thiaw,Newcastle United,https://www.transfermarkt.com/malick-thiaw/profil/spieler/521964,,,,,,,,premier_league
+#3 Lewis Hall,Newcastle United,https://www.transfermarkt.com/lewis-hall/profil/spieler/670858,,,,,,,,premier_league
+#5 Fabian Schär,Newcastle United,https://www.transfermarkt.com/fabian-schar/profil/spieler/135343,,,,,,,,premier_league
+#20 Anthony Elanga,Newcastle United,https://www.transfermarkt.com/anthony-elanga/profil/spieler/583189,,,,,,,,premier_league
+#7 Joelinton,Newcastle United,https://www.transfermarkt.com/joelinton/profil/spieler/333241,,,,,,,,premier_league
+#9 Yoane Wissa,Newcastle United,https://www.transfermarkt.com/yoane-wissa/profil/spieler/388165,,,,,,,,premier_league
+#30 Harrison Ashby,Newcastle United,https://www.transfermarkt.com/harrison-ashby/profil/spieler/559130,,,,,,,,premier_league
+#29 Mark Gillespie,Newcastle United,https://www.transfermarkt.com/mark-gillespie/profil/spieler/142389,,,,,,,,premier_league
+#27 Nick Woltemade,Newcastle United,https://www.transfermarkt.com/nick-woltemade/profil/spieler/455661,,,,,,,,premier_league
+#18 William Osula,Newcastle United,https://www.transfermarkt.com/william-osula/profil/spieler/609556,,,,,,,,premier_league
+#28 Joe Willock,Newcastle United,https://www.transfermarkt.com/joe-willock/profil/spieler/340329,,,,,,,,premier_league
+#1 Nick Pope,Newcastle United,https://www.transfermarkt.com/nick-pope/profil/spieler/192080,,,,,,,,premier_league
+#44 Veljko Milosavljevic,AFC Bournemouth,https://www.transfermarkt.com/veljko-milosavljevic/profil/spieler/989112,,,,,,,,premier_league
+#22 Junior Kroupi,AFC Bournemouth,https://www.transfermarkt.com/junior-kroupi/profil/spieler/955357,,,,,,,,premier_league
+Ben Winterburn,AFC Bournemouth,https://www.transfermarkt.com/ben-winterburn/profil/spieler/854721,,,,,,,,premier_league
+#21 Amine Adli,AFC Bournemouth,https://www.transfermarkt.com/amine-adli/profil/spieler/532776,,,,,,,,premier_league
+#6 Julio Soler,AFC Bournemouth,https://www.transfermarkt.com/julio-soler/profil/spieler/1009658,,,,,,,,premier_league
+#16 Marcus Tavernier,AFC Bournemouth,https://www.transfermarkt.com/marcus-tavernier/profil/spieler/399434,,,,,,,,premier_league
+#45 Matai Akinmboni,AFC Bournemouth,https://www.transfermarkt.com/matai-akinmboni/profil/spieler/994604,,,,,,,,premier_league
+Will Dennis,AFC Bournemouth,https://www.transfermarkt.com/will-dennis/profil/spieler/582078,,,,,,,,premier_league
+#12 Tyler Adams,AFC Bournemouth,https://www.transfermarkt.com/tyler-adams/profil/spieler/332705,,,,,,,,premier_league
+#19 Justin Kluivert,AFC Bournemouth,https://www.transfermarkt.com/justin-kluivert/profil/spieler/330659,,,,,,,,premier_league
+#4 Lewis Cook,AFC Bournemouth,https://www.transfermarkt.com/lewis-cook/profil/spieler/249089,,,,,,,,premier_league
+Julián Araujo,AFC Bournemouth,https://www.transfermarkt.com/julian-araujo/profil/spieler/513970,,,,,,,,premier_league
+#7 David Brooks,AFC Bournemouth,https://www.transfermarkt.com/david-brooks/profil/spieler/277033,,,,,,,,premier_league
+Alex Paulsen,AFC Bournemouth,https://www.transfermarkt.com/alex-paulsen/profil/spieler/617009,,,,,,,,premier_league
+Daniel Jebbison,AFC Bournemouth,https://www.transfermarkt.com/daniel-jebbison/profil/spieler/746740,,,,,,,,premier_league
+#17 Fraser Forster,AFC Bournemouth,https://www.transfermarkt.com/fraser-forster/profil/spieler/52570,,,,,,,,premier_league
+#18 Bafodé Diakité,AFC Bournemouth,https://www.transfermarkt.com/bafode-diakite/profil/spieler/463605,,,,,,,,premier_league
+#11 Ben Gannon-Doak,AFC Bournemouth,https://www.transfermarkt.com/ben-gannon-doak/profil/spieler/719673,,,,,,,,premier_league
+#9 Evanilson,AFC Bournemouth,https://www.transfermarkt.com/evanilson/profil/spieler/711337,,,,,,,,premier_league
+#26 Enes Ünal,AFC Bournemouth,https://www.transfermarkt.com/enes-unal/profil/spieler/251106,,,,,,,,premier_league
+#23 James Hill,AFC Bournemouth,https://www.transfermarkt.com/james-hill/profil/spieler/611793,,,,,,,,premier_league
+Max Aarons,AFC Bournemouth,https://www.transfermarkt.com/max-aarons/profil/spieler/471690,,,,,,,,premier_league
+#27 Alex Tóth,AFC Bournemouth,https://www.transfermarkt.com/alex-toth/profil/spieler/998101,,,,,,,,premier_league
+#1 Djordje Petrovic,AFC Bournemouth,https://www.transfermarkt.com/djordje-petrovic/profil/spieler/465555,,,,,,,,premier_league
+#8 Alex Scott,AFC Bournemouth,https://www.transfermarkt.com/alex-scott/profil/spieler/855256,,,,,,,,premier_league
+#3 Adrien Truffert,AFC Bournemouth,https://www.transfermarkt.com/adrien-truffert/profil/spieler/654539,,,,,,,,premier_league
+#10 Ryan Christie,AFC Bournemouth,https://www.transfermarkt.com/ryan-christie/profil/spieler/188077,,,,,,,,premier_league
+#37 Rayan,AFC Bournemouth,https://www.transfermarkt.com/rayan/profil/spieler/1012564,,,,,,,,premier_league
+#15 Adam Smith,AFC Bournemouth,https://www.transfermarkt.com/adam-smith/profil/spieler/61841,,,,,,,,premier_league
+Álex Jiménez,AFC Bournemouth,https://www.transfermarkt.com/alex-jimenez/profil/spieler/741257,,,,,,,,premier_league
+#24 Amadou Onana,Aston Villa,https://www.transfermarkt.com/amadou-onana/profil/spieler/485706,,,,,,,,premier_league
+#12 Lucas Digne,Aston Villa,https://www.transfermarkt.com/lucas-digne/profil/spieler/126664,,,,,,,,premier_league
+#6 Ross Barkley,Aston Villa,https://www.transfermarkt.com/ross-barkley/profil/spieler/131978,,,,,,,,premier_league
+#22 Ian Maatsen,Aston Villa,https://www.transfermarkt.com/ian-maatsen/profil/spieler/485585,,,,,,,,premier_league
+#11 Ollie Watkins,Aston Villa,https://www.transfermarkt.com/ollie-watkins/profil/spieler/324358,,,,,,,,premier_league
+#18 Joe Gauci,Aston Villa,https://www.transfermarkt.com/joe-gauci/profil/spieler/591844,,,,,,,,premier_league
+#4 Ezri Konsa,Aston Villa,https://www.transfermarkt.com/ezri-konsa/profil/spieler/413403,,,,,,,,premier_league
+#20 Kosta Nedeljkovic,Aston Villa,https://www.transfermarkt.com/kosta-nedeljkovic/profil/spieler/848682,,,,,,,,premier_league
+#26 Lamare Bogarde,Aston Villa,https://www.transfermarkt.com/lamare-bogarde/profil/spieler/645686,,,,,,,,premier_league
+#5 Tyrone Mings,Aston Villa,https://www.transfermarkt.com/tyrone-mings/profil/spieler/253677,,,,,,,,premier_league
+#3 Victor Lindelöf,Aston Villa,https://www.transfermarkt.com/victor-lindelof/profil/spieler/184573,,,,,,,,premier_league
+#31 Leon Bailey,Aston Villa,https://www.transfermarkt.com/leon-bailey/profil/spieler/387626,,,,,,,,premier_league
+#48 Oliwier Zych,Aston Villa,https://www.transfermarkt.com/oliwier-zych/profil/spieler/555074,,,,,,,,premier_league
+#47 Alysson,Aston Villa,https://www.transfermarkt.com/alysson/profil/spieler/1005583,,,,,,,,premier_league
+Modou Kéba Cissé,Aston Villa,https://www.transfermarkt.com/modou-keba-cisse/profil/spieler/1282860,,,,,,,,premier_league
+#7 John McGinn,Aston Villa,https://www.transfermarkt.com/john-mcginn/profil/spieler/193116,,,,,,,,premier_league
+#27 Morgan Rogers,Aston Villa,https://www.transfermarkt.com/morgan-rogers/profil/spieler/503743,,,,,,,,premier_league
+Samuel Iling-Junior,Aston Villa,https://www.transfermarkt.com/samuel-iling-junior/profil/spieler/581672,,,,,,,,premier_league
+#18 Tammy Abraham,Aston Villa,https://www.transfermarkt.com/tammy-abraham/profil/spieler/331726,,,,,,,,premier_league
+#8 Youri Tielemans,Aston Villa,https://www.transfermarkt.com/youri-tielemans/profil/spieler/249565,,,,,,,,premier_league
+#40 Marco Bizot,Aston Villa,https://www.transfermarkt.com/marco-bizot/profil/spieler/124884,,,,,,,,premier_league
+#44 Boubacar Kamara,Aston Villa,https://www.transfermarkt.com/boubacar-kamara/profil/spieler/394327,,,,,,,,premier_league
+#14 Pau Torres,Aston Villa,https://www.transfermarkt.com/pau-torres/profil/spieler/399776,,,,,,,,premier_league
+#33 Lewis Dobbin,Aston Villa,https://www.transfermarkt.com/lewis-dobbin/profil/spieler/627248,,,,,,,,premier_league
+#16 Andrés García,Aston Villa,https://www.transfermarkt.com/andres-garcia/profil/spieler/1063329,,,,,,,,premier_league
+#10 Emiliano Buendía,Aston Villa,https://www.transfermarkt.com/emiliano-buendia/profil/spieler/321247,,,,,,,,premier_league
+#23 Emiliano Martínez,Aston Villa,https://www.transfermarkt.com/emiliano-martinez/profil/spieler/111873,,,,,,,,premier_league
+#2 Matty Cash,Aston Villa,https://www.transfermarkt.com/matty-cash/profil/spieler/425334,,,,,,,,premier_league
+#29 Evann Guessand,Aston Villa,https://www.transfermarkt.com/evann-guessand/profil/spieler/500689,,,,,,,,premier_league
+#5 Murillo,Nottingham Forest,https://www.transfermarkt.com/murillo/profil/spieler/1005649,,,,,,,,premier_league
+#7 Callum Hudson-Odoi,Nottingham Forest,https://www.transfermarkt.com/callum-hudson-odoi/profil/spieler/392768,,,,,,,,premier_league
+#9 Taiwo Awoniyi,Nottingham Forest,https://www.transfermarkt.com/taiwo-awoniyi/profil/spieler/295313,,,,,,,,premier_league
+#14 Dan Ndoye,Nottingham Forest,https://www.transfermarkt.com/dan-ndoye/profil/spieler/365108,,,,,,,,premier_league
+#31 Nikola Milenković,Nottingham Forest,https://www.transfermarkt.com/nikola-milenkovic/profil/spieler/413507,,,,,,,,premier_league
+#19 Igor Jesus,Nottingham Forest,https://www.transfermarkt.com/igor-jesus/profil/spieler/432164,,,,,,,,premier_league
+#24 James McAtee,Nottingham Forest,https://www.transfermarkt.com/james-mcatee/profil/spieler/583199,,,,,,,,premier_league
+#26 Matz Sels,Nottingham Forest,https://www.transfermarkt.com/matz-sels/profil/spieler/127202,,,,,,,,premier_league
+#25 Luca Netz,Nottingham Forest,https://www.transfermarkt.com/luca-netz/profil/spieler/524285,,,,,,,,premier_league
+Omar Richards,Nottingham Forest,https://www.transfermarkt.com/omar-richards/profil/spieler/424881,,,,,,,,premier_league
+#37 Nicolò Savona,Nottingham Forest,https://www.transfermarkt.com/nicolo-savona/profil/spieler/708072,,,,,,,,premier_league
+Tyler Bindon,Nottingham Forest,https://www.transfermarkt.com/tyler-bindon/profil/spieler/1007720,,,,,,,,premier_league
+#3 Neco Williams,Nottingham Forest,https://www.transfermarkt.com/neco-williams/profil/spieler/503680,,,,,,,,premier_league
+#6 Ibrahim Sangaré,Nottingham Forest,https://www.transfermarkt.com/ibrahim-sangare/profil/spieler/375885,,,,,,,,premier_league
+#23 Jair Cunha,Nottingham Forest,https://www.transfermarkt.com/jair-cunha/profil/spieler/984096,,,,,,,,premier_league
+#17 Eric da Silva Moreira,Nottingham Forest,https://www.transfermarkt.com/eric-da-silva-moreira/profil/spieler/897481,,,,,,,,premier_league
+#4 Morato,Nottingham Forest,https://www.transfermarkt.com/morato/profil/spieler/673492,,,,,,,,premier_league
+#10 Morgan Gibbs-White,Nottingham Forest,https://www.transfermarkt.com/morgan-gibbs-white/profil/spieler/429014,,,,,,,,premier_league
+#13 John Victor,Nottingham Forest,https://www.transfermarkt.com/john-victor/profil/spieler/432914,,,,,,,,premier_league
+#22 Ryan Yates,Nottingham Forest,https://www.transfermarkt.com/ryan-yates/profil/spieler/425902,,,,,,,,premier_league
+#34 Ola Aina,Nottingham Forest,https://www.transfermarkt.com/ola-aina/profil/spieler/236490,,,,,,,,premier_league
+#44 Zach Abbott,Nottingham Forest,https://www.transfermarkt.com/zach-abbott/profil/spieler/933017,,,,,,,,premier_league
+#29 Dilane Bakwa,Nottingham Forest,https://www.transfermarkt.com/dilane-bakwa/profil/spieler/540664,,,,,,,,premier_league
+#21 Omari Hutchinson,Nottingham Forest,https://www.transfermarkt.com/omari-hutchinson/profil/spieler/741238,,,,,,,,premier_league
+#11 Chris Wood,Nottingham Forest,https://www.transfermarkt.com/chris-wood/profil/spieler/108725,,,,,,,,premier_league
+Arnaud Kalimuendo,Nottingham Forest,https://www.transfermarkt.com/arnaud-kalimuendo/profil/spieler/585959,,,,,,,,premier_league
+Jota Silva,Nottingham Forest,https://www.transfermarkt.com/jota-silva/profil/spieler/663244,,,,,,,,premier_league
+#16 Nicolás Domínguez,Nottingham Forest,https://www.transfermarkt.com/nicolas-dominguez/profil/spieler/497291,,,,,,,,premier_league
+#1 Dean Henderson,Crystal Palace,https://www.transfermarkt.com/dean-henderson/profil/spieler/258919,,,,,,,,premier_league
+#23 Jaydee Canvot,Crystal Palace,https://www.transfermarkt.com/jaydee-canvot/profil/spieler/1006411,,,,,,,,premier_league
+#34 Chadi Riad,Crystal Palace,https://www.transfermarkt.com/chadi-riad/profil/spieler/689637,,,,,,,,premier_league
+#59 Rio Cardines,Crystal Palace,https://www.transfermarkt.com/rio-cardines/profil/spieler/1047257,,,,,,,,premier_league
+Matheus França,Crystal Palace,https://www.transfermarkt.com/matheus-franca/profil/spieler/743597,,,,,,,,premier_league
+#21 Romain Esse,Crystal Palace,https://www.transfermarkt.com/romain-esse/profil/spieler/967319,,,,,,,,premier_league
+#2 Daniel Muñoz,Crystal Palace,https://www.transfermarkt.com/daniel-munoz/profil/spieler/493003,,,,,,,,premier_league
+#7 Ismaïla Sarr,Crystal Palace,https://www.transfermarkt.com/ismaila-sarr/profil/spieler/410225,,,,,,,,premier_league
+Owen Goodman,Crystal Palace,https://www.transfermarkt.com/owen-goodman/profil/spieler/814848,,,,,,,,premier_league
+#31 Remi Matthews,Crystal Palace,https://www.transfermarkt.com/remi-matthews/profil/spieler/196722,,,,,,,,premier_league
+#22 Jørgen Strand Larsen,Crystal Palace,https://www.transfermarkt.com/jorgen-strand-larsen/profil/spieler/429983,,,,,,,,premier_league
+#14 Jean-Philippe Mateta,Crystal Palace,https://www.transfermarkt.com/jean-philippe-mateta/profil/spieler/420002,,,,,,,,premier_league
+#28 Cheick Doucouré,Crystal Palace,https://www.transfermarkt.com/cheick-doucoure/profil/spieler/543387,,,,,,,,premier_league
+#20 Adam Wharton,Crystal Palace,https://www.transfermarkt.com/adam-wharton/profil/spieler/744149,,,,,,,,premier_league
+#55 Justin Devenny,Crystal Palace,https://www.transfermarkt.com/justin-devenny/profil/spieler/747009,,,,,,,,premier_league
+#11 Brennan Johnson,Crystal Palace,https://www.transfermarkt.com/brennan-johnson/profil/spieler/470607,,,,,,,,premier_league
+#17 Nathaniel Clyne,Crystal Palace,https://www.transfermarkt.com/nathaniel-clyne/profil/spieler/85177,,,,,,,,premier_league
+#26 Chris Richards,Crystal Palace,https://www.transfermarkt.com/chris-richards/profil/spieler/578539,,,,,,,,premier_league
+#8 Jefferson Lerma,Crystal Palace,https://www.transfermarkt.com/jefferson-lerma/profil/spieler/262980,,,,,,,,premier_league
+#5 Maxence Lacroix,Crystal Palace,https://www.transfermarkt.com/maxence-lacroix/profil/spieler/434224,,,,,,,,premier_league
+#3 Tyrick Mitchell,Crystal Palace,https://www.transfermarkt.com/tyrick-mitchell/profil/spieler/730893,,,,,,,,premier_league
+David Ozoh,Crystal Palace,https://www.transfermarkt.com/david-ozoh/profil/spieler/865993,,,,,,,,premier_league
+#44 Walter Benítez,Crystal Palace,https://www.transfermarkt.com/walter-benitez/profil/spieler/296802,,,,,,,,premier_league
+#58 Caleb Kporha,Crystal Palace,https://www.transfermarkt.com/caleb-kporha/profil/spieler/1047261,,,,,,,,premier_league
+#49 Jesurun Rak-Sakyi,Crystal Palace,https://www.transfermarkt.com/jesurun-rak-sakyi/profil/spieler/586834,,,,,,,,premier_league
+#10 Yéremy Pino,Crystal Palace,https://www.transfermarkt.com/yeremy-pino/profil/spieler/568157,,,,,,,,premier_league
+#24 Borna Sosa,Crystal Palace,https://www.transfermarkt.com/borna-sosa/profil/spieler/293194,,,,,,,,premier_league
+#9 Eddie Nketiah,Crystal Palace,https://www.transfermarkt.com/eddie-nketiah/profil/spieler/340324,,,,,,,,premier_league
+#19 Will Hughes,Crystal Palace,https://www.transfermarkt.com/will-hughes/profil/spieler/207014,,,,,,,,premier_league
+#9 Igor Thiago,Brentford FC,https://www.transfermarkt.com/igor-thiago/profil/spieler/739443,,,,,,,,premier_league
+#7 Kevin Schade,Brentford FC,https://www.transfermarkt.com/kevin-schade/profil/spieler/473050,,,,,,,,premier_league
+#47 Kaye Furo,Brentford FC,https://www.transfermarkt.com/kaye-furo/profil/spieler/1011936,,,,,,,,premier_league
+#33 Michael Kayode,Brentford FC,https://www.transfermarkt.com/michael-kayode/profil/spieler/823486,,,,,,,,premier_league
+#22 Nathan Collins,Brentford FC,https://www.transfermarkt.com/nathan-collins/profil/spieler/469050,,,,,,,,premier_league
+#24 Mikkel Damsgaard,Brentford FC,https://www.transfermarkt.com/mikkel-damsgaard/profil/spieler/540941,,,,,,,,premier_league
+#31 Ellery Balcombe,Brentford FC,https://www.transfermarkt.com/ellery-balcombe/profil/spieler/456292,,,,,,,,premier_league
+Benjamin Arthur,Brentford FC,https://www.transfermarkt.com/benjamin-arthur/profil/spieler/1144158,,,,,,,,premier_league
+#17 Antoni Milambo,Brentford FC,https://www.transfermarkt.com/antoni-milambo/profil/spieler/683620,,,,,,,,premier_league
+#20 Kristoffer Ajer,Brentford FC,https://www.transfermarkt.com/kristoffer-ajer/profil/spieler/328658,,,,,,,,premier_league
+#45 Romelle Donovan,Brentford FC,https://www.transfermarkt.com/romelle-donovan/profil/spieler/1091562,,,,,,,,premier_league
+#12 Hákon Valdimarsson,Brentford FC,https://www.transfermarkt.com/hakon-valdimarsson/profil/spieler/488935,,,,,,,,premier_league
+#41 Julian Eyestone,Brentford FC,https://www.transfermarkt.com/julian-eyestone/profil/spieler/1008553,,,,,,,,premier_league
+#26 Yunus Konak,Brentford FC,https://www.transfermarkt.com/yunus-konak/profil/spieler/1141628,,,,,,,,premier_league
+#6 Jordan Henderson,Brentford FC,https://www.transfermarkt.com/jordan-henderson/profil/spieler/61651,,,,,,,,premier_league
+#23 Keane Lewis-Potter,Brentford FC,https://www.transfermarkt.com/keane-lewis-potter/profil/spieler/644401,,,,,,,,premier_league
+#19 Dango Ouattara,Brentford FC,https://www.transfermarkt.com/dango-ouattara/profil/spieler/823231,,,,,,,,premier_league
+Ji-soo Kim,Brentford FC,https://www.transfermarkt.com/ji-soo-kim/profil/spieler/709767,,,,,,,,premier_league
+#18 Yegor Yarmolyuk,Brentford FC,https://www.transfermarkt.com/yegor-yarmolyuk/profil/spieler/717411,,,,,,,,premier_league
+Matthew Cox,Brentford FC,https://www.transfermarkt.com/matthew-cox/profil/spieler/741236,,,,,,,,premier_league
+#14 Fábio Carvalho,Brentford FC,https://www.transfermarkt.com/fabio-carvalho/profil/spieler/559263,,,,,,,,premier_league
+Jannik Schuster,Brentford FC,https://www.transfermarkt.com/jannik-schuster/profil/spieler/915418,,,,,,,,premier_league
+Gustavo Nunes,Brentford FC,https://www.transfermarkt.com/gustavo-nunes/profil/spieler/1086375,,,,,,,,premier_league
+#5 Ethan Pinnock,Brentford FC,https://www.transfermarkt.com/ethan-pinnock/profil/spieler/442248,,,,,,,,premier_league
+#3 Rico Henry,Brentford FC,https://www.transfermarkt.com/rico-henry/profil/spieler/339556,,,,,,,,premier_league
+#10 Josh Dasilva,Brentford FC,https://www.transfermarkt.com/josh-dasilva/profil/spieler/340321,,,,,,,,premier_league
+Jayden Meghoma,Brentford FC,https://www.transfermarkt.com/jayden-meghoma/profil/spieler/954104,,,,,,,,premier_league
+#4 Sepp van den Berg,Brentford FC,https://www.transfermarkt.com/sepp-van-den-berg/profil/spieler/541231,,,,,,,,premier_league
+#2 Aaron Hickey,Brentford FC,https://www.transfermarkt.com/aaron-hickey/profil/spieler/591949,,,,,,,,premier_league
+#1 Caoimhín Kelleher,Brentford FC,https://www.transfermarkt.com/caoimhin-kelleher/profil/spieler/340918,,,,,,,,premier_league
+#27 Vitaly Janelt,Brentford FC,https://www.transfermarkt.com/vitaly-janelt/profil/spieler/270171,,,,,,,,premier_league
+#8 Mathias Jensen,Brentford FC,https://www.transfermarkt.com/mathias-jensen/profil/spieler/319859,,,,,,,,premier_league
+#11 Thierno Barry,Everton FC,https://www.transfermarkt.com/thierno-barry/profil/spieler/937941,,,,,,,,premier_league
+#22 Kiernan Dewsbury-Hall,Everton FC,https://www.transfermarkt.com/kiernan-dewsbury-hall/profil/spieler/475188,,,,,,,,premier_league
+#12 Mark Travers,Everton FC,https://www.transfermarkt.com/mark-travers/profil/spieler/357658,,,,,,,,premier_league
+#45 Harrison Armstrong,Everton FC,https://www.transfermarkt.com/harrison-armstrong/profil/spieler/1107733,,,,,,,,premier_league
+#15 Jake O'Brien,Everton FC,https://www.transfermarkt.com/jake-obrien/profil/spieler/711544,,,,,,,,premier_league
+#20 Tyler Dibling,Everton FC,https://www.transfermarkt.com/tyler-dibling/profil/spieler/866655,,,,,,,,premier_league
+#32 Jarrad Branthwaite,Everton FC,https://www.transfermarkt.com/jarrad-branthwaite/profil/spieler/661053,,,,,,,,premier_league
+#5 Michael Keane,Everton FC,https://www.transfermarkt.com/michael-keane/profil/spieler/118534,,,,,,,,premier_league
+#16 Vitaliy Mykolenko,Everton FC,https://www.transfermarkt.com/vitaliy-mykolenko/profil/spieler/404842,,,,,,,,premier_league
+#6 James Tarkowski,Everton FC,https://www.transfermarkt.com/james-tarkowski/profil/spieler/173504,,,,,,,,premier_league
+#42 Tim Iroegbunam,Everton FC,https://www.transfermarkt.com/tim-iroegbunam/profil/spieler/696589,,,,,,,,premier_league
+#10 Iliman Ndiaye,Everton FC,https://www.transfermarkt.com/iliman-ndiaye/profil/spieler/623570,,,,,,,,premier_league
+#7 Dwight McNeil,Everton FC,https://www.transfermarkt.com/dwight-mcneil/profil/spieler/584769,,,,,,,,premier_league
+#37 James Garner,Everton FC,https://www.transfermarkt.com/james-garner/profil/spieler/505219,,,,,,,,premier_league
+#31 Tom King,Everton FC,https://www.transfermarkt.com/tom-king/profil/spieler/215810,,,,,,,,premier_league
+#24 Carlos Alcaraz,Everton FC,https://www.transfermarkt.com/carlos-alcaraz/profil/spieler/748319,,,,,,,,premier_league
+#2 Nathan Patterson,Everton FC,https://www.transfermarkt.com/nathan-patterson/profil/spieler/424015,,,,,,,,premier_league
+Hayden Hackney,Everton FC,https://www.transfermarkt.com/hayden-hackney/profil/spieler/538216,,,,,,,,premier_league
+#1 Jordan Pickford,Everton FC,https://www.transfermarkt.com/jordan-pickford/profil/spieler/130164,,,,,,,,premier_league
+#39 Adam Aznou,Everton FC,https://www.transfermarkt.com/adam-aznou/profil/spieler/938146,,,,,,,,premier_league
+#9 Beto,Everton FC,https://www.transfermarkt.com/beto/profil/spieler/595809,,,,,,,,premier_league
+#34 Merlin Röhl,Everton FC,https://www.transfermarkt.com/merlin-rohl/profil/spieler/608832,,,,,,,,premier_league
+Aji Alese,Sunderland AFC,https://www.transfermarkt.com/aji-alese/profil/spieler/502065,,,,,,,,premier_league
+#46 Abdoullah Ba,Sunderland AFC,https://www.transfermarkt.com/abdoullah-ba/profil/spieler/654412,,,,,,,,premier_league
+#10 Nilson Angulo,Sunderland AFC,https://www.transfermarkt.com/nilson-angulo/profil/spieler/903611,,,,,,,,premier_league
+#9 Brian Brobbey,Sunderland AFC,https://www.transfermarkt.com/brian-brobbey/profil/spieler/473169,,,,,,,,premier_league
+#31 Melker Ellborg,Sunderland AFC,https://www.transfermarkt.com/melker-ellborg/profil/spieler/605426,,,,,,,,premier_league
+#13 Luke O'Nien,Sunderland AFC,https://www.transfermarkt.com/luke-onien/profil/spieler/282939,,,,,,,,premier_league
+Jenson Seelt,Sunderland AFC,https://www.transfermarkt.com/jenson-seelt/profil/spieler/617755,,,,,,,,premier_league
+#5 Dan Ballard,Sunderland AFC,https://www.transfermarkt.com/dan-ballard/profil/spieler/503686,,,,,,,,premier_league
+Alan Browne,Sunderland AFC,https://www.transfermarkt.com/alan-browne/profil/spieler/277697,,,,,,,,premier_league
+Leo Hjelde,Sunderland AFC,https://www.transfermarkt.com/leo-hjelde/profil/spieler/661208,,,,,,,,premier_league
+#17 Reinildo Mandava,Sunderland AFC,https://www.transfermarkt.com/reinildo-mandava/profil/spieler/240692,,,,,,,,premier_league
+#11 Chris Rigg,Sunderland AFC,https://www.transfermarkt.com/chris-rigg/profil/spieler/947411,,,,,,,,premier_league
+#18 Wilson Isidor,Sunderland AFC,https://www.transfermarkt.com/wilson-isidor/profil/spieler/494237,,,,,,,,premier_league
+#7 Chemsdine Talbi,Sunderland AFC,https://www.transfermarkt.com/chemsdine-talbi/profil/spieler/743384,,,,,,,,premier_league
+Timothée Pembélé,Sunderland AFC,https://www.transfermarkt.com/timothee-pembele/profil/spieler/538998,,,,,,,,premier_league
+Simon Adingra,Sunderland AFC,https://www.transfermarkt.com/simon-adingra/profil/spieler/658536,,,,,,,,premier_league
+#21 Simon Moore,Sunderland AFC,https://www.transfermarkt.com/simon-moore/profil/spieler/123536,,,,,,,,premier_league
+Anthony Patterson,Sunderland AFC,https://www.transfermarkt.com/anthony-patterson/profil/spieler/475946,,,,,,,,premier_league
+#27 Noah Sadiki,Sunderland AFC,https://www.transfermarkt.com/noah-sadiki/profil/spieler/727089,,,,,,,,premier_league
+#14 Romaine Mundle,Sunderland AFC,https://www.transfermarkt.com/romaine-mundle/profil/spieler/696181,,,,,,,,premier_league
+#32 Trai Hume,Sunderland AFC,https://www.transfermarkt.com/trai-hume/profil/spieler/515544,,,,,,,,premier_league
+#15 Omar Alderete,Sunderland AFC,https://www.transfermarkt.com/omar-alderete/profil/spieler/353032,,,,,,,,premier_league
+Arthur Masuaku,Sunderland AFC,https://www.transfermarkt.com/arthur-masuaku/profil/spieler/181380,,,,,,,,premier_league
+#29 Ahmed Abdullahi,Sunderland AFC,https://www.transfermarkt.com/ahmed-abdullahi/profil/spieler/1015619,,,,,,,,premier_league
+#37 Jocelin Ta Bi,Sunderland AFC,https://www.transfermarkt.com/jocelin-ta-bi/profil/spieler/1322090,,,,,,,,premier_league
+Luís Semedo,Sunderland AFC,https://www.transfermarkt.com/luis-semedo/profil/spieler/840687,,,,,,,,premier_league
+#28 Enzo Le Fée,Sunderland AFC,https://www.transfermarkt.com/enzo-le-fee/profil/spieler/633992,,,,,,,,premier_league
+#34 Granit Xhaka,Sunderland AFC,https://www.transfermarkt.com/granit-xhaka/profil/spieler/111455,,,,,,,,premier_league
+#22 Robin Roefs,Sunderland AFC,https://www.transfermarkt.com/robin-roefs/profil/spieler/646991,,,,,,,,premier_league
+#20 Nordi Mukiele,Sunderland AFC,https://www.transfermarkt.com/nordi-mukiele/profil/spieler/348026,,,,,,,,premier_league
+#19 Habib Diarra,Sunderland AFC,https://www.transfermarkt.com/habib-diarra/profil/spieler/876631,,,,,,,,premier_league
+#12 Eliezer Mayenda,Sunderland AFC,https://www.transfermarkt.com/eliezer-mayenda/profil/spieler/967346,,,,,,,,premier_league
+#1 Lucas Perri,Leeds United,https://www.transfermarkt.com/lucas-perri/profil/spieler/352041,,,,,,,,premier_league
+Maximilian Wöber,Leeds United,https://www.transfermarkt.com/maximilian-wober/profil/spieler/263361,,,,,,,,premier_league
+#10 Joël Piroe,Leeds United,https://www.transfermarkt.com/joel-piroe/profil/spieler/369962,,,,,,,,premier_league
+#3 Gabriel Gudmundsson,Leeds United,https://www.transfermarkt.com/gabriel-gudmundsson/profil/spieler/362108,,,,,,,,premier_league
+#6 Joe Rodon,Leeds United,https://www.transfermarkt.com/joe-rodon/profil/spieler/297212,,,,,,,,premier_league
+#9 Dominic Calvert-Lewin,Leeds United,https://www.transfermarkt.com/dominic-calvert-lewin/profil/spieler/306024,,,,,,,,premier_league
+Isaac Schmidt,Leeds United,https://www.transfermarkt.com/isaac-schmidt/profil/spieler/449597,,,,,,,,premier_league
+Mateo Joseph,Leeds United,https://www.transfermarkt.com/mateo-joseph/profil/spieler/834742,,,,,,,,premier_league
+#8 Sean Longstaff,Leeds United,https://www.transfermarkt.com/sean-longstaff/profil/spieler/346707,,,,,,,,premier_league
+#21 Alex Cairns,Leeds United,https://www.transfermarkt.com/alex-cairns/profil/spieler/194386,,,,,,,,premier_league
+Joe Gelhardt,Leeds United,https://www.transfermarkt.com/joe-gelhardt/profil/spieler/503980,,,,,,,,premier_league
+#7 Daniel James,Leeds United,https://www.transfermarkt.com/daniel-james/profil/spieler/319301,,,,,,,,premier_league
+#44 Ilia Gruev,Leeds United,https://www.transfermarkt.com/ilia-gruev/profil/spieler/381753,,,,,,,,premier_league
+#25 Sam Byram,Leeds United,https://www.transfermarkt.com/sam-byram/profil/spieler/236953,,,,,,,,premier_league
+#50 Charlie Crew,Leeds United,https://www.transfermarkt.com/charlie-crew/profil/spieler/883539,,,,,,,,premier_league
+Jack Harrison,Leeds United,https://www.transfermarkt.com/jack-harrison/profil/spieler/417346,,,,,,,,premier_league
+#24 James Justin,Leeds United,https://www.transfermarkt.com/james-justin/profil/spieler/413220,,,,,,,,premier_league
+#11 Brenden Aaronson,Leeds United,https://www.transfermarkt.com/brenden-aaronson/profil/spieler/393323,,,,,,,,premier_league
+Largie Ramazani,Leeds United,https://www.transfermarkt.com/largie-ramazani/profil/spieler/518644,,,,,,,,premier_league
+#2 Jayden Bogle,Leeds United,https://www.transfermarkt.com/jayden-bogle/profil/spieler/465717,,,,,,,,premier_league
+#19 Noah Okafor,Leeds United,https://www.transfermarkt.com/noah-okafor/profil/spieler/346890,,,,,,,,premier_league
+#29 Wilfried Gnonto,Leeds United,https://www.transfermarkt.com/wilfried-gnonto/profil/spieler/627626,,,,,,,,premier_league
+#14 Lukas Nmecha,Leeds United,https://www.transfermarkt.com/lukas-nmecha/profil/spieler/314288,,,,,,,,premier_league
+#15 Jaka Bijol,Leeds United,https://www.transfermarkt.com/jaka-bijol/profil/spieler/371851,,,,,,,,premier_league
+#23 Sebastiaan Bornauw,Leeds United,https://www.transfermarkt.com/sebastiaan-bornauw/profil/spieler/338629,,,,,,,,premier_league
+#22 Ao Tanaka,Leeds United,https://www.transfermarkt.com/ao-tanaka/profil/spieler/489359,,,,,,,,premier_league
+#18 Anton Stach,Leeds United,https://www.transfermarkt.com/anton-stach/profil/spieler/344069,,,,,,,,premier_league
+#4 Ethan Ampadu,Leeds United,https://www.transfermarkt.com/ethan-ampadu/profil/spieler/392771,,,,,,,,premier_league
+#31 Issa Diop,Fulham FC,https://www.transfermarkt.com/issa-diop/profil/spieler/272622,,,,,,,,premier_league
+#16 Sander Berge,Fulham FC,https://www.transfermarkt.com/sander-berge/profil/spieler/333014,,,,,,,,premier_league
+#14 Oscar Bobb,Fulham FC,https://www.transfermarkt.com/oscar-bobb/profil/spieler/661207,,,,,,,,premier_league
+#33 Antonee Robinson,Fulham FC,https://www.transfermarkt.com/antonee-robinson/profil/spieler/349701,,,,,,,,premier_league
+#20 Saša Lukić,Fulham FC,https://www.transfermarkt.com/sasa-lukic/profil/spieler/245056,,,,,,,,premier_league
+Luke Harris,Fulham FC,https://www.transfermarkt.com/luke-harris/profil/spieler/817612,,,,,,,,premier_league
+#10 Tom Cairney,Fulham FC,https://www.transfermarkt.com/tom-cairney/profil/spieler/123275,,,,,,,,premier_league
+#5 Joachim Andersen,Fulham FC,https://www.transfermarkt.com/joachim-andersen/profil/spieler/260827,,,,,,,,premier_league
+#15 Jorge Cuenca,Fulham FC,https://www.transfermarkt.com/jorge-cuenca/profil/spieler/494880,,,,,,,,premier_league
+#24 Josh King,Fulham FC,https://www.transfermarkt.com/josh-king/profil/spieler/1011131,,,,,,,,premier_league
+#17 Alex Iwobi,Fulham FC,https://www.transfermarkt.com/alex-iwobi/profil/spieler/242631,,,,,,,,premier_league
+#2 Kenny Tete,Fulham FC,https://www.transfermarkt.com/kenny-tete/profil/spieler/206746,,,,,,,,premier_league
+#9 Rodrigo Muniz,Fulham FC,https://www.transfermarkt.com/rodrigo-muniz/profil/spieler/735571,,,,,,,,premier_league
+#21 Timothy Castagne,Fulham FC,https://www.transfermarkt.com/timothy-castagne/profil/spieler/262226,,,,,,,,premier_league
+#3 Calvin Bassey,Fulham FC,https://www.transfermarkt.com/calvin-bassey/profil/spieler/461883,,,,,,,,premier_league
+#18 Jonah Kusi-Asare,Fulham FC,https://www.transfermarkt.com/jonah-kusi-asare/profil/spieler/1069512,,,,,,,,premier_league
+#30 Ryan Sessegnon,Fulham FC,https://www.transfermarkt.com/ryan-sessegnon/profil/spieler/392775,,,,,,,,premier_league
+#22 Kevin,Fulham FC,https://www.transfermarkt.com/kevin/profil/spieler/900195,,,,,,,,premier_league
+#32 Emile Smith Rowe,Fulham FC,https://www.transfermarkt.com/emile-smith-rowe/profil/spieler/392765,,,,,,,,premier_league
+#6 Harrison Reed,Fulham FC,https://www.transfermarkt.com/harrison-reed/profil/spieler/226973,,,,,,,,premier_league
+#1 Bernd Leno,Fulham FC,https://www.transfermarkt.com/bernd-leno/profil/spieler/72476,,,,,,,,premier_league
+#23 Benjamin Lecomte,Fulham FC,https://www.transfermarkt.com/benjamin-lecomte/profil/spieler/127181,,,,,,,,premier_league
+#3 Leif Davis,Ipswich Town,https://www.transfermarkt.com/leif-davis/profil/spieler/596446,,,,,,,,premier_league
+#14 Jack Taylor,Ipswich Town,https://www.transfermarkt.com/jack-taylor/profil/spieler/458178,,,,,,,,premier_league
+#1 Alex Palmer,Ipswich Town,https://www.transfermarkt.com/alex-palmer/profil/spieler/245625,,,,,,,,premier_league
+#7 Wes Burns,Ipswich Town,https://www.transfermarkt.com/wes-burns/profil/spieler/255731,,,,,,,,premier_league
+Harry Clarke,Ipswich Town,https://www.transfermarkt.com/harry-clarke/profil/spieler/528892,,,,,,,,premier_league
+#5 Azor Matusiwa,Ipswich Town,https://www.transfermarkt.com/azor-matusiwa/profil/spieler/315145,,,,,,,,premier_league
+#26 Dara O'Shea,Ipswich Town,https://www.transfermarkt.com/dara-oshea/profil/spieler/401320,,,,,,,,premier_league
+Cieran Slicker,Ipswich Town,https://www.transfermarkt.com/cieran-slicker/profil/spieler/621997,,,,,,,,premier_league
+#20 Kasey McAteer,Ipswich Town,https://www.transfermarkt.com/kasey-mcateer/profil/spieler/621193,,,,,,,,premier_league
+#24 Jacob Greaves,Ipswich Town,https://www.transfermarkt.com/jacob-greaves/profil/spieler/693095,,,,,,,,premier_league
+#28 Christian Walton,Ipswich Town,https://www.transfermarkt.com/christian-walton/profil/spieler/208379,,,,,,,,premier_league
+#8 Sindre Walle Egeli,Ipswich Town,https://www.transfermarkt.com/sindre-walle-egeli/profil/spieler/923504,,,,,,,,premier_league
+Sammie Szmodics,Ipswich Town,https://www.transfermarkt.com/sammie-szmodics/profil/spieler/292139,,,,,,,,premier_league
+Cédric Kipré,Ipswich Town,https://www.transfermarkt.com/cedric-kipre/profil/spieler/364827,,,,,,,,premier_league
+#19 Darnell Furlong,Ipswich Town,https://www.transfermarkt.com/darnell-furlong/profil/spieler/351755,,,,,,,,premier_league
+Chuba Akpom,Ipswich Town,https://www.transfermarkt.com/chuba-akpom/profil/spieler/197642,,,,,,,,premier_league
+#32 Marcelino Núñez,Ipswich Town,https://www.transfermarkt.com/marcelino-nunez/profil/spieler/715558,,,,,,,,premier_league
+#25 Elkan Baggott,Ipswich Town,https://www.transfermarkt.com/elkan-baggott/profil/spieler/758030,,,,,,,,premier_league
+Cameron Humphreys,Ipswich Town,https://www.transfermarkt.com/cameron-humphreys/profil/spieler/871335,,,,,,,,premier_league
+#33 Anis Mehmeti,Ipswich Town,https://www.transfermarkt.com/anis-mehmeti/profil/spieler/530813,,,,,,,,premier_league
+#18 Ben Johnson,Ipswich Town,https://www.transfermarkt.com/ben-johnson/profil/spieler/468002,,,,,,,,premier_league
+Chiedozie Ogbene,Ipswich Town,https://www.transfermarkt.com/chiedozie-ogbene/profil/spieler/392591,,,,,,,,premier_league
+#27 David Button,Ipswich Town,https://www.transfermarkt.com/david-button/profil/spieler/61814,,,,,,,,premier_league
+#11 Jaden Philogene,Ipswich Town,https://www.transfermarkt.com/jaden-philogene/profil/spieler/665390,,,,,,,,premier_league
+#9 George Hirst,Ipswich Town,https://www.transfermarkt.com/george-hirst/profil/spieler/420808,,,,,,,,premier_league
+Ali Al-Hamadi,Ipswich Town,https://www.transfermarkt.com/ali-al-hamadi/profil/spieler/610581,,,,,,,,premier_league
+#47 Jack Clarke,Ipswich Town,https://www.transfermarkt.com/jack-clarke/profil/spieler/559794,,,,,,,,premier_league
+Kai Andrews,Coventry City,https://www.transfermarkt.com/kai-andrews/profil/spieler/965924,,,,,,,,premier_league
+#3 Jay Dasilva,Coventry City,https://www.transfermarkt.com/jay-dasilva/profil/spieler/258915,,,,,,,,premier_league
+#15 Liam Kitching,Coventry City,https://www.transfermarkt.com/liam-kitching/profil/spieler/534701,,,,,,,,premier_league
+#4 Bobby Thomas,Coventry City,https://www.transfermarkt.com/bobby-thomas/profil/spieler/788283,,,,,,,,premier_league
+#11 Haji Wright,Coventry City,https://www.transfermarkt.com/haji-wright/profil/spieler/315291,,,,,,,,premier_league
+Frank Onyeka,Coventry City,https://www.transfermarkt.com/frank-onyeka/profil/spieler/421637,,,,,,,,premier_league
+#20 Kaine Kesler-Hayden,Coventry City,https://www.transfermarkt.com/kaine-kesler-hayden/profil/spieler/626888,,,,,,,,premier_league
+#26 Luke Woolfenden,Coventry City,https://www.transfermarkt.com/luke-woolfenden/profil/spieler/527425,,,,,,,,premier_league
+Raphael Borges Rodrigues,Coventry City,https://www.transfermarkt.com/raphael-borges-rodrigues/profil/spieler/704398,,,,,,,,premier_league
+#5 Jack Rudoni,Coventry City,https://www.transfermarkt.com/jack-rudoni/profil/spieler/662476,,,,,,,,premier_league
+#1 Oliver Dovin,Coventry City,https://www.transfermarkt.com/oliver-dovin/profil/spieler/527329,,,,,,,,premier_league
+#24 Jahnoah Markelo,Coventry City,https://www.transfermarkt.com/jahnoah-markelo/profil/spieler/677382,,,,,,,,premier_league
+Norman Bassette,Coventry City,https://www.transfermarkt.com/norman-bassette/profil/spieler/802997,,,,,,,,premier_league
+#13 Ben Wilson,Coventry City,https://www.transfermarkt.com/ben-wilson/profil/spieler/121352,,,,,,,,premier_league
+#22 Joel Latibeaudiere,Coventry City,https://www.transfermarkt.com/joel-latibeaudiere/profil/spieler/412823,,,,,,,,premier_league
+#28 Josh Eccles,Coventry City,https://www.transfermarkt.com/josh-eccles/profil/spieler/618903,,,,,,,,premier_league
+#23 Brandon Thomas-Asante,Coventry City,https://www.transfermarkt.com/brandon-thomas-asante/profil/spieler/451747,,,,,,,,premier_league
+#29 Victor Torp,Coventry City,https://www.transfermarkt.com/victor-torp/profil/spieler/403692,,,,,,,,premier_league
+#27 Milan van Ewijk,Coventry City,https://www.transfermarkt.com/milan-van-ewijk/profil/spieler/587335,,,,,,,,premier_league
+#7 Tatsuhiro Sakamoto,Coventry City,https://www.transfermarkt.com/tatsuhiro-sakamoto/profil/spieler/617408,,,,,,,,premier_league
+#21 Jake Bidwell,Coventry City,https://www.transfermarkt.com/jake-bidwell/profil/spieler/121250,,,,,,,,premier_league
+#9 Ellis Simms,Coventry City,https://www.transfermarkt.com/ellis-simms/profil/spieler/511550,,,,,,,,premier_league
+#33 Miguel Ángel Brau,Coventry City,https://www.transfermarkt.com/miguel-angel-brau/profil/spieler/713649,,,,,,,,premier_league
+#6 Matt Grimes,Coventry City,https://www.transfermarkt.com/matt-grimes/profil/spieler/265471,,,,,,,,premier_league
+#10 Ephron Mason-Clark,Coventry City,https://www.transfermarkt.com/ephron-mason-clark/profil/spieler/466637,,,,,,,,premier_league
+#16 Matty Jacob,Hull City,https://www.transfermarkt.com/matty-jacob/profil/spieler/729940,,,,,,,,premier_league
+#27 Regan Slater,Hull City,https://www.transfermarkt.com/regan-slater/profil/spieler/473080,,,,,,,,premier_league
+#24 Darko Gyabi,Hull City,https://www.transfermarkt.com/darko-gyabi/profil/spieler/663264,,,,,,,,premier_league
+#37 Paddy McNair,Hull City,https://www.transfermarkt.com/paddy-mcnair/profil/spieler/167268,,,,,,,,premier_league
+#3 Ryan Giles,Hull City,https://www.transfermarkt.com/ryan-giles/profil/spieler/504581,,,,,,,,premier_league
+#6 Semi Ajayi,Hull City,https://www.transfermarkt.com/semi-ajayi/profil/spieler/251912,,,,,,,,premier_league
+#7 Liam Millar,Hull City,https://www.transfermarkt.com/liam-millar/profil/spieler/487417,,,,,,,,premier_league
+#2 Lewie Coyle,Hull City,https://www.transfermarkt.com/lewie-coyle/profil/spieler/413402,,,,,,,,premier_league
+#25 Matt Crooks,Hull City,https://www.transfermarkt.com/matt-crooks/profil/spieler/169416,,,,,,,,premier_league
+Abdülkadir Ömür,Hull City,https://www.transfermarkt.com/abdulkadir-omur/profil/spieler/271495,,,,,,,,premier_league
+#15 John Egan,Hull City,https://www.transfermarkt.com/john-egan/profil/spieler/121324,,,,,,,,premier_league
+#8 Eliot Matazo,Hull City,https://www.transfermarkt.com/eliot-matazo/profil/spieler/535834,,,,,,,,premier_league
+#12 Dillon Phillips,Hull City,https://www.transfermarkt.com/dillon-phillips/profil/spieler/308431,,,,,,,,premier_league
+#9 Oli McBurnie,Hull City,https://www.transfermarkt.com/oli-mcburnie/profil/spieler/298477,,,,,,,,premier_league
+#22 Kyle Joseph,Hull City,https://www.transfermarkt.com/kyle-joseph/profil/spieler/647395,,,,,,,,premier_league
+Mason Burstow,Hull City,https://www.transfermarkt.com/mason-burstow/profil/spieler/874080,,,,,,,,premier_league
+Jack Butland,Hull City,https://www.transfermarkt.com/jack-butland/profil/spieler/128899,,,,,,,,premier_league
+#26 Kieran Dowell,Hull City,https://www.transfermarkt.com/kieran-dowell/profil/spieler/258916,,,,,,,,premier_league
+Thimothée Lo-Tutala,Hull City,https://www.transfermarkt.com/thimothee-lo-tutala/profil/spieler/655877,,,,,,,,premier_league
+#10 Mohamed Belloumi,Hull City,https://www.transfermarkt.com/mohamed-belloumi/profil/spieler/857079,,,,,,,,premier_league
+#18 Cody Drameh,Hull City,https://www.transfermarkt.com/cody-drameh/profil/spieler/531957,,,,,,,,premier_league
+#11 David Akintola,Hull City,https://www.transfermarkt.com/david-akintola/profil/spieler/353775,,,,,,,,premier_league
+Abu Kamara,Hull City,https://www.transfermarkt.com/abu-kamara/profil/spieler/696764,,,,,,,,premier_league
+Enis Destan,Hull City,https://www.transfermarkt.com/enis-destan/profil/spieler/699980,,,,,,,,premier_league
+#4 Charlie Hughes,Hull City,https://www.transfermarkt.com/charlie-hughes/profil/spieler/746357,,,,,,,,premier_league
+Harvey Cartwright,Hull City,https://www.transfermarkt.com/harvey-cartwright/profil/spieler/712592,,,,,,,,premier_league

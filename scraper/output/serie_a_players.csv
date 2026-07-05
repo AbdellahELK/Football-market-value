@@ -1,0 +1,642 @@
+name,club,url,age,nationality,height,position,preferred_foot,contract_until,market_value,league
+#16 Davide Frattesi,Inter Milan,https://www.transfermarkt.com/davide-frattesi/profil/spieler/394300,,,,,,,,serie_a
+#9 Marcus Thuram,Inter Milan,https://www.transfermarkt.com/marcus-thuram/profil/spieler/318528,,,,,,,,serie_a
+Ebenezer Akinsanmiro,Inter Milan,https://www.transfermarkt.com/ebenezer-akinsanmiro/profil/spieler/969192,,,,,,,,serie_a
+#11 Luis Henrique,Inter Milan,https://www.transfermarkt.com/luis-henrique/profil/spieler/691316,,,,,,,,serie_a
+#7 Piotr Zielinski,Inter Milan,https://www.transfermarkt.com/piotr-zielinski/profil/spieler/181136,,,,,,,,serie_a
+#12 Raffaele Di Gennaro,Inter Milan,https://www.transfermarkt.com/raffaele-di-gennaro/profil/spieler/70580,,,,,,,,serie_a
+#10 Lautaro Martínez,Inter Milan,https://www.transfermarkt.com/lautaro-martinez/profil/spieler/406625,,,,,,,,serie_a
+#17 Andy Diouf,Inter Milan,https://www.transfermarkt.com/andy-diouf/profil/spieler/711976,,,,,,,,serie_a
+#31 Yann Bisseck,Inter Milan,https://www.transfermarkt.com/yann-bisseck/profil/spieler/441986,,,,,,,,serie_a
+#94 Pio Esposito,Inter Milan,https://www.transfermarkt.com/pio-esposito/profil/spieler/930781,,,,,,,,serie_a
+#23 Nicolò Barella,Inter Milan,https://www.transfermarkt.com/nicolo-barella/profil/spieler/255942,,,,,,,,serie_a
+#20 Hakan Çalhanoğlu,Inter Milan,https://www.transfermarkt.com/hakan-calhanoglu/profil/spieler/126414,,,,,,,,serie_a
+#95 Alessandro Bastoni,Inter Milan,https://www.transfermarkt.com/alessandro-bastoni/profil/spieler/315853,,,,,,,,serie_a
+Aleksandar Stanković,Inter Milan,https://www.transfermarkt.com/aleksandar-stankovic/profil/spieler/780136,,,,,,,,serie_a
+Kristjan Asllani,Inter Milan,https://www.transfermarkt.com/kristjan-asllani/profil/spieler/543771,,,,,,,,serie_a
+#32 Federico Dimarco,Inter Milan,https://www.transfermarkt.com/federico-dimarco/profil/spieler/198116,,,,,,,,serie_a
+Manuel Akanji,Inter Milan,https://www.transfermarkt.com/manuel-akanji/profil/spieler/284730,,,,,,,,serie_a
+#22 Henrikh Mkhitaryan,Inter Milan,https://www.transfermarkt.com/henrikh-mkhitaryan/profil/spieler/55735,,,,,,,,serie_a
+#13 Josep Martínez,Inter Milan,https://www.transfermarkt.com/josep-martinez/profil/spieler/388516,,,,,,,,serie_a
+#30 Carlos Augusto,Inter Milan,https://www.transfermarkt.com/carlos-augusto/profil/spieler/585982,,,,,,,,serie_a
+Yanis Massolin,Inter Milan,https://www.transfermarkt.com/yanis-massolin/profil/spieler/915849,,,,,,,,serie_a
+#14 Ange-Yoan Bonny,Inter Milan,https://www.transfermarkt.com/ange-yoan-bonny/profil/spieler/827734,,,,,,,,serie_a
+#8 Petar Sučić,Inter Milan,https://www.transfermarkt.com/petar-sucic/profil/spieler/668207,,,,,,,,serie_a
+Benjamin Pavard,Inter Milan,https://www.transfermarkt.com/benjamin-pavard/profil/spieler/353366,,,,,,,,serie_a
+#12 Adrien Rabiot,AC Milan,https://www.transfermarkt.com/adrien-rabiot/profil/spieler/182913,,,,,,,,serie_a
+#23 Fikayo Tomori,AC Milan,https://www.transfermarkt.com/fikayo-tomori/profil/spieler/303254,,,,,,,,serie_a
+#10 Rafael Leão,AC Milan,https://www.transfermarkt.com/rafael-leao/profil/spieler/357164,,,,,,,,serie_a
+#2 Pervis Estupiñán,AC Milan,https://www.transfermarkt.com/pervis-estupinan/profil/spieler/349599,,,,,,,,serie_a
+#24 Zachary Athekame,AC Milan,https://www.transfermarkt.com/zachary-athekame/profil/spieler/990637,,,,,,,,serie_a
+#8 Ruben Loftus-Cheek,AC Milan,https://www.transfermarkt.com/ruben-loftus-cheek/profil/spieler/202886,,,,,,,,serie_a
+Ismaël Bennacer,AC Milan,https://www.transfermarkt.com/ismael-bennacer/profil/spieler/351816,,,,,,,,serie_a
+#96 Lorenzo Torriani,AC Milan,https://www.transfermarkt.com/lorenzo-torriani/profil/spieler/939745,,,,,,,,serie_a
+#31 Strahinja Pavlović,AC Milan,https://www.transfermarkt.com/strahinja-pavlovic/profil/spieler/574671,,,,,,,,serie_a
+#11 Christian Pulisic,AC Milan,https://www.transfermarkt.com/christian-pulisic/profil/spieler/315779,,,,,,,,serie_a
+Filippo Terracciano,AC Milan,https://www.transfermarkt.com/filippo-terracciano/profil/spieler/631007,,,,,,,,serie_a
+#7 Santiago Gimenez,AC Milan,https://www.transfermarkt.com/santiago-gimenez/profil/spieler/552955,,,,,,,,serie_a
+#19 Youssouf Fofana,AC Milan,https://www.transfermarkt.com/youssouf-fofana/profil/spieler/569598,,,,,,,,serie_a
+Samuel Chukwueze,AC Milan,https://www.transfermarkt.com/samuel-chukwueze/profil/spieler/401922,,,,,,,,serie_a
+Christian Comotto,AC Milan,https://www.transfermarkt.com/christian-comotto/profil/spieler/1058363,,,,,,,,serie_a
+#1 Pietro Terracciano,AC Milan,https://www.transfermarkt.com/pietro-terracciano/profil/spieler/96254,,,,,,,,serie_a
+#4 Samuele Ricci,AC Milan,https://www.transfermarkt.com/samuele-ricci/profil/spieler/467992,,,,,,,,serie_a
+#5 Koni De Winter,AC Milan,https://www.transfermarkt.com/koni-de-winter/profil/spieler/490384,,,,,,,,serie_a
+Yunus Musah,AC Milan,https://www.transfermarkt.com/yunus-musah/profil/spieler/503991,,,,,,,,serie_a
+#9 Gonçalo Ramos,AC Milan,https://www.transfermarkt.com/goncalo-ramos/profil/spieler/550550,,,,,,,,serie_a
+#30 Ardon Jashari,AC Milan,https://www.transfermarkt.com/ardon-jashari/profil/spieler/608172,,,,,,,,serie_a
+Warren Bondo,AC Milan,https://www.transfermarkt.com/warren-bondo/profil/spieler/659516,,,,,,,,serie_a
+Kevin Zeroli,AC Milan,https://www.transfermarkt.com/kevin-zeroli/profil/spieler/883349,,,,,,,,serie_a
+#46 Matteo Gabbia,AC Milan,https://www.transfermarkt.com/matteo-gabbia/profil/spieler/323167,,,,,,,,serie_a
+#18 Christopher Nkunku,AC Milan,https://www.transfermarkt.com/christopher-nkunku/profil/spieler/344381,,,,,,,,serie_a
+#56 Alexis Saelemaekers,AC Milan,https://www.transfermarkt.com/alexis-saelemaekers/profil/spieler/381950,,,,,,,,serie_a
+#33 Davide Bartesaghi,AC Milan,https://www.transfermarkt.com/davide-bartesaghi/profil/spieler/887638,,,,,,,,serie_a
+Alphadjo Cissè,AC Milan,https://www.transfermarkt.com/alphadjo-cisse/profil/spieler/964087,,,,,,,,serie_a
+#16 Mike Maignan,AC Milan,https://www.transfermarkt.com/mike-maignan/profil/spieler/182906,,,,,,,,serie_a
+#27 David Odogu,AC Milan,https://www.transfermarkt.com/david-odogu/profil/spieler/897423,,,,,,,,serie_a
+Francesco Camarda,AC Milan,https://www.transfermarkt.com/francesco-camarda/profil/spieler/1058368,,,,,,,,serie_a
+#7 Francisco Conceição,Juventus FC,https://www.transfermarkt.com/francisco-conceicao/profil/spieler/487474,,,,,,,,serie_a
+#3 Bremer,Juventus FC,https://www.transfermarkt.com/bremer/profil/spieler/516716,,,,,,,,serie_a
+#8 Teun Koopmeiners,Juventus FC,https://www.transfermarkt.com/teun-koopmeiners/profil/spieler/360518,,,,,,,,serie_a
+Daniele Rugani,Juventus FC,https://www.transfermarkt.com/daniele-rugani/profil/spieler/162959,,,,,,,,serie_a
+#17 Vasilije Adžić,Juventus FC,https://www.transfermarkt.com/vasilije-adzic/profil/spieler/944570,,,,,,,,serie_a
+#20 Loïs Openda,Juventus FC,https://www.transfermarkt.com/lois-openda/profil/spieler/368887,,,,,,,,serie_a
+#15 Pierre Kalulu,Juventus FC,https://www.transfermarkt.com/pierre-kalulu/profil/spieler/585949,,,,,,,,serie_a
+Jeff Ekhator,Juventus FC,https://www.transfermarkt.com/jeff-ekhator/profil/spieler/934878,,,,,,,,serie_a
+#16 Michele Di Gregorio,Juventus FC,https://www.transfermarkt.com/michele-di-gregorio/profil/spieler/301238,,,,,,,,serie_a
+#4 Federico Gatti,Juventus FC,https://www.transfermarkt.com/federico-gatti/profil/spieler/509022,,,,,,,,serie_a
+#27 Andrea Cambiaso,Juventus FC,https://www.transfermarkt.com/andrea-cambiaso/profil/spieler/459658,,,,,,,,serie_a
+#14 Arkadiusz Milik,Juventus FC,https://www.transfermarkt.com/arkadiusz-milik/profil/spieler/191891,,,,,,,,serie_a
+#5 Manuel Locatelli,Juventus FC,https://www.transfermarkt.com/manuel-locatelli/profil/spieler/265088,,,,,,,,serie_a
+Douglas Luiz,Juventus FC,https://www.transfermarkt.com/douglas-luiz/profil/spieler/447661,,,,,,,,serie_a
+#1 Mattia Perin,Juventus FC,https://www.transfermarkt.com/mattia-perin/profil/spieler/110923,,,,,,,,serie_a
+Arthur Melo,Juventus FC,https://www.transfermarkt.com/arthur-melo/profil/spieler/362842,,,,,,,,serie_a
+#21 Fabio Miretti,Juventus FC,https://www.transfermarkt.com/fabio-miretti/profil/spieler/571607,,,,,,,,serie_a
+#13 Jérémie Boga,Juventus FC,https://www.transfermarkt.com/jeremie-boga/profil/spieler/216569,,,,,,,,serie_a
+#19 Khéphren Thuram,Juventus FC,https://www.transfermarkt.com/khephren-thuram/profil/spieler/463618,,,,,,,,serie_a
+João Mário,Juventus FC,https://www.transfermarkt.com/joao-mario/profil/spieler/537602,,,,,,,,serie_a
+#30 Jonathan David,Juventus FC,https://www.transfermarkt.com/jonathan-david/profil/spieler/533738,,,,,,,,serie_a
+Jonas Rouhi,Juventus FC,https://www.transfermarkt.com/jonas-rouhi/profil/spieler/741090,,,,,,,,serie_a
+#11 Edon Zhegrova,Juventus FC,https://www.transfermarkt.com/edon-zhegrova/profil/spieler/496857,,,,,,,,serie_a
+#23 Carlo Pinsoglio,Juventus FC,https://www.transfermarkt.com/carlo-pinsoglio/profil/spieler/75411,,,,,,,,serie_a
+#6 Lloyd Kelly,Juventus FC,https://www.transfermarkt.com/lloyd-kelly/profil/spieler/480116,,,,,,,,serie_a
+Nico González,Juventus FC,https://www.transfermarkt.com/nico-gonzalez/profil/spieler/486031,,,,,,,,serie_a
+#32 Juan Cabal,Juventus FC,https://www.transfermarkt.com/juan-cabal/profil/spieler/686965,,,,,,,,serie_a
+#22 Weston McKennie,Juventus FC,https://www.transfermarkt.com/weston-mckennie/profil/spieler/332697,,,,,,,,serie_a
+#10 Kenan Yıldız,Juventus FC,https://www.transfermarkt.com/kenan-yildiz/profil/spieler/845654,,,,,,,,serie_a
+#3 Miguel Gutiérrez,SSC Napoli,https://www.transfermarkt.com/miguel-gutierrez/profil/spieler/525299,,,,,,,,serie_a
+Giuseppe Ambrosino,SSC Napoli,https://www.transfermarkt.com/giuseppe-ambrosino/profil/spieler/707295,,,,,,,,serie_a
+Alessio Zerbin,SSC Napoli,https://www.transfermarkt.com/alessio-zerbin/profil/spieler/433584,,,,,,,,serie_a
+#19 Rasmus Højlund,SSC Napoli,https://www.transfermarkt.com/rasmus-hojlund/profil/spieler/610442,,,,,,,,serie_a
+#99 Frank Anguissa,SSC Napoli,https://www.transfermarkt.com/frank-anguissa/profil/spieler/354361,,,,,,,,serie_a
+#9 Romelu Lukaku,SSC Napoli,https://www.transfermarkt.com/romelu-lukaku/profil/spieler/96341,,,,,,,,serie_a
+#8 Scott McTominay,SSC Napoli,https://www.transfermarkt.com/scott-mctominay/profil/spieler/315969,,,,,,,,serie_a
+#21 Matteo Politano,SSC Napoli,https://www.transfermarkt.com/matteo-politano/profil/spieler/165895,,,,,,,,serie_a
+Michael Folorunsho,SSC Napoli,https://www.transfermarkt.com/michael-folorunsho/profil/spieler/377042,,,,,,,,serie_a
+Coli Saco,SSC Napoli,https://www.transfermarkt.com/coli-saco/profil/spieler/820633,,,,,,,,serie_a
+Emanuele Rao,SSC Napoli,https://www.transfermarkt.com/emanuele-rao/profil/spieler/936229,,,,,,,,serie_a
+Lorenzo Sgarbi,SSC Napoli,https://www.transfermarkt.com/lorenzo-sgarbi/profil/spieler/535797,,,,,,,,serie_a
+#4 Alessandro Buongiorno,SSC Napoli,https://www.transfermarkt.com/alessandro-buongiorno/profil/spieler/386446,,,,,,,,serie_a
+#32 Vanja Milinković-Savić,SSC Napoli,https://www.transfermarkt.com/vanja-milinkovic-savic/profil/spieler/257474,,,,,,,,serie_a
+#13 Amir Rrahmani,SSC Napoli,https://www.transfermarkt.com/amir-rrahmani/profil/spieler/257732,,,,,,,,serie_a
+#14 Nikita Contini,SSC Napoli,https://www.transfermarkt.com/nikita-contini/profil/spieler/250683,,,,,,,,serie_a
+#27 Alisson Santos,SSC Napoli,https://www.transfermarkt.com/alisson-santos/profil/spieler/830365,,,,,,,,serie_a
+Jens Cajuste,SSC Napoli,https://www.transfermarkt.com/jens-cajuste/profil/spieler/468066,,,,,,,,serie_a
+Noa Lang,SSC Napoli,https://www.transfermarkt.com/noa-lang/profil/spieler/339332,,,,,,,,serie_a
+#17 Mathías Olivera,SSC Napoli,https://www.transfermarkt.com/mathias-olivera/profil/spieler/376514,,,,,,,,serie_a
+#26 Antonio Vergara,SSC Napoli,https://www.transfermarkt.com/antonio-vergara/profil/spieler/703245,,,,,,,,serie_a
+Luigi D'Avino,SSC Napoli,https://www.transfermarkt.com/luigi-davino/profil/spieler/885235,,,,,,,,serie_a
+#31 Sam Beukema,SSC Napoli,https://www.transfermarkt.com/sam-beukema/profil/spieler/433984,,,,,,,,serie_a
+Luis Hasa,SSC Napoli,https://www.transfermarkt.com/luis-hasa/profil/spieler/724178,,,,,,,,serie_a
+Nosa Edward Obaretin,SSC Napoli,https://www.transfermarkt.com/nosa-edward-obaretin/profil/spieler/704456,,,,,,,,serie_a
+#37 Leonardo Spinazzola,SSC Napoli,https://www.transfermarkt.com/leonardo-spinazzola/profil/spieler/118689,,,,,,,,serie_a
+Rafa Marín,SSC Napoli,https://www.transfermarkt.com/rafa-marin/profil/spieler/662261,,,,,,,,serie_a
+#11 Kevin De Bruyne,SSC Napoli,https://www.transfermarkt.com/kevin-de-bruyne/profil/spieler/88755,,,,,,,,serie_a
+Jesper Lindstrøm,SSC Napoli,https://www.transfermarkt.com/jesper-lindstrom/profil/spieler/513245,,,,,,,,serie_a
+#23 Giovane,SSC Napoli,https://www.transfermarkt.com/giovane/profil/spieler/1005165,,,,,,,,serie_a
+#6 Billy Gilmour,SSC Napoli,https://www.transfermarkt.com/billy-gilmour/profil/spieler/423744,,,,,,,,serie_a
+#7 David Neres,SSC Napoli,https://www.transfermarkt.com/david-neres/profil/spieler/469822,,,,,,,,serie_a
+Lorenzo Lucca,SSC Napoli,https://www.transfermarkt.com/lorenzo-lucca/profil/spieler/572265,,,,,,,,serie_a
+#22 Giovanni Di Lorenzo,SSC Napoli,https://www.transfermarkt.com/giovanni-di-lorenzo/profil/spieler/169880,,,,,,,,serie_a
+#68 Stanislav Lobotka,SSC Napoli,https://www.transfermarkt.com/stanislav-lobotka/profil/spieler/192735,,,,,,,,serie_a
+#25 Mathias Ferrante,SSC Napoli,https://www.transfermarkt.com/mathias-ferrante/profil/spieler/1195798,,,,,,,,serie_a
+Cyril Ngonge,SSC Napoli,https://www.transfermarkt.com/cyril-ngonge/profil/spieler/358032,,,,,,,,serie_a
+Walid Cheddira,SSC Napoli,https://www.transfermarkt.com/walid-cheddira/profil/spieler/521407,,,,,,,,serie_a
+Luca Marianucci,SSC Napoli,https://www.transfermarkt.com/luca-marianucci/profil/spieler/814446,,,,,,,,serie_a
+#30 Pasquale Mazzocchi,SSC Napoli,https://www.transfermarkt.com/pasquale-mazzocchi/profil/spieler/250153,,,,,,,,serie_a
+#1 Alex Meret,SSC Napoli,https://www.transfermarkt.com/alex-meret/profil/spieler/240414,,,,,,,,serie_a
+Andréa Le Borgne,Como 1907,https://www.transfermarkt.com/andrea-le-borgne/profil/spieler/1204163,,,,,,,,serie_a
+Marlon Mustapha,Como 1907,https://www.transfermarkt.com/marlon-mustapha/profil/spieler/532495,,,,,,,,serie_a
+Luca Mazzitelli,Como 1907,https://www.transfermarkt.com/luca-mazzitelli/profil/spieler/226025,,,,,,,,serie_a
+Alessandro Gabrielloni,Como 1907,https://www.transfermarkt.com/alessandro-gabrielloni/profil/spieler/311333,,,,,,,,serie_a
+#19 Nicolas Kühn,Como 1907,https://www.transfermarkt.com/nicolas-kuhn/profil/spieler/336012,,,,,,,,serie_a
+#10 Nico Paz,Como 1907,https://www.transfermarkt.com/nico-paz/profil/spieler/948294,,,,,,,,serie_a
+Alieu Fadera,Como 1907,https://www.transfermarkt.com/alieu-fadera/profil/spieler/749552,,,,,,,,serie_a
+#17 Jesús Rodríguez,Como 1907,https://www.transfermarkt.com/jesus-rodriguez/profil/spieler/1190411,,,,,,,,serie_a
+Ali Jasim,Como 1907,https://www.transfermarkt.com/ali-jasim/profil/spieler/877672,,,,,,,,serie_a
+Iván Azón,Como 1907,https://www.transfermarkt.com/ivan-azon/profil/spieler/633306,,,,,,,,serie_a
+Luis Milla,Como 1907,https://www.transfermarkt.com/luis-milla/profil/spieler/281989,,,,,,,,serie_a
+Matthias Braunöder,Como 1907,https://www.transfermarkt.com/matthias-braunoder/profil/spieler/488052,,,,,,,,serie_a
+#11 Anastasios Douvikas,Como 1907,https://www.transfermarkt.com/anastasios-douvikas/profil/spieler/523318,,,,,,,,serie_a
+#5 Edoardo Goldaniga,Como 1907,https://www.transfermarkt.com/edoardo-goldaniga/profil/spieler/242940,,,,,,,,serie_a
+#1 Jean Butez,Como 1907,https://www.transfermarkt.com/jean-butez/profil/spieler/290537,,,,,,,,serie_a
+#28 Ivan Smolcic,Como 1907,https://www.transfermarkt.com/ivan-smolcic/profil/spieler/571271,,,,,,,,serie_a
+#15 Adrian Lahdo,Como 1907,https://www.transfermarkt.com/adrian-lahdo/profil/spieler/1231993,,,,,,,,serie_a
+Alberto Dossena,Como 1907,https://www.transfermarkt.com/alberto-dossena/profil/spieler/385394,,,,,,,,serie_a
+#31 Mërgim Vojvoda,Como 1907,https://www.transfermarkt.com/mergim-vojvoda/profil/spieler/336125,,,,,,,,serie_a
+Emil Audero,Como 1907,https://www.transfermarkt.com/emil-audero/profil/spieler/256339,,,,,,,,serie_a
+Stefan Posch,Como 1907,https://www.transfermarkt.com/stefan-posch/profil/spieler/223974,,,,,,,,serie_a
+#21 Noel Törnqvist,Como 1907,https://www.transfermarkt.com/noel-tornqvist/profil/spieler/730531,,,,,,,,serie_a
+#23 Máximo Perrone,Como 1907,https://www.transfermarkt.com/maximo-perrone/profil/spieler/668547,,,,,,,,serie_a
+#38 Assane Diao,Como 1907,https://www.transfermarkt.com/assane-diao/profil/spieler/1061282,,,,,,,,serie_a
+Álvaro Morata,Como 1907,https://www.transfermarkt.com/alvaro-morata/profil/spieler/128223,,,,,,,,serie_a
+#14 Jacobo Ramón,Como 1907,https://www.transfermarkt.com/jacobo-ramon/profil/spieler/948278,,,,,,,,serie_a
+Tommaso Fumagalli,Como 1907,https://www.transfermarkt.com/tommaso-fumagalli/profil/spieler/691678,,,,,,,,serie_a
+Andrés Cuenca,Como 1907,https://www.transfermarkt.com/andres-cuenca/profil/spieler/962111,,,,,,,,serie_a
+#6 Maxence Caqueret,Como 1907,https://www.transfermarkt.com/maxence-caqueret/profil/spieler/395237,,,,,,,,serie_a
+#2 Marc Oliver Kempf,Como 1907,https://www.transfermarkt.com/marc-oliver-kempf/profil/spieler/160938,,,,,,,,serie_a
+#77 Ignace Van der Brempt,Como 1907,https://www.transfermarkt.com/ignace-van-der-brempt/profil/spieler/490423,,,,,,,,serie_a
+#20 Martin Baturina,Como 1907,https://www.transfermarkt.com/martin-baturina/profil/spieler/580451,,,,,,,,serie_a
+Yannik Engelhardt,Como 1907,https://www.transfermarkt.com/yannik-engelhardt/profil/spieler/405670,,,,,,,,serie_a
+Kaiki,Como 1907,https://www.transfermarkt.com/kaiki/profil/spieler/879217,,,,,,,,serie_a
+Fellipe Jack,Como 1907,https://www.transfermarkt.com/fellipe-jack/profil/spieler/1004723,,,,,,,,serie_a
+Fabio Rispoli,Como 1907,https://www.transfermarkt.com/fabio-rispoli/profil/spieler/981136,,,,,,,,serie_a
+#3 Álex Valle,Como 1907,https://www.transfermarkt.com/alex-valle/profil/spieler/709957,,,,,,,,serie_a
+#33 Lucas Da Cunha,Como 1907,https://www.transfermarkt.com/lucas-da-cunha/profil/spieler/495667,,,,,,,,serie_a
+#42 Jayden Addai,Como 1907,https://www.transfermarkt.com/jayden-addai/profil/spieler/747720,,,,,,,,serie_a
+#15 Marten de Roon,Atalanta BC,https://www.transfermarkt.com/marten-de-roon/profil/spieler/133179,,,,,,,,serie_a
+#57 Marco Sportiello,Atalanta BC,https://www.transfermarkt.com/marco-sportiello/profil/spieler/199976,,,,,,,,serie_a
+Daniel Maldini,Atalanta BC,https://www.transfermarkt.com/daniel-maldini/profil/spieler/539134,,,,,,,,serie_a
+#31 Francesco Rossi,Atalanta BC,https://www.transfermarkt.com/francesco-rossi/profil/spieler/126634,,,,,,,,serie_a
+#17 Charles De Ketelaere,Atalanta BC,https://www.transfermarkt.com/charles-de-ketelaere/profil/spieler/435772,,,,,,,,serie_a
+#42 Giorgio Scalvini,Atalanta BC,https://www.transfermarkt.com/giorgio-scalvini/profil/spieler/571604,,,,,,,,serie_a
+#13 Éderson,Atalanta BC,https://www.transfermarkt.com/ederson/profil/spieler/607854,,,,,,,,serie_a
+#90 Nikola Krstović,Atalanta BC,https://www.transfermarkt.com/nikola-krstovic/profil/spieler/434433,,,,,,,,serie_a
+#10 Lazar Samardžić,Atalanta BC,https://www.transfermarkt.com/lazar-samardzic/profil/spieler/528833,,,,,,,,serie_a
+#7 Kamaldeen Sulemana,Atalanta BC,https://www.transfermarkt.com/kamaldeen-sulemana/profil/spieler/746695,,,,,,,,serie_a
+#59 Nicola Zalewski,Atalanta BC,https://www.transfermarkt.com/nicola-zalewski/profil/spieler/550108,,,,,,,,serie_a
+#29 Marco Carnesecchi,Atalanta BC,https://www.transfermarkt.com/marco-carnesecchi/profil/spieler/459763,,,,,,,,serie_a
+Giovanni Bonfanti,Atalanta BC,https://www.transfermarkt.com/giovanni-bonfanti/profil/spieler/663900,,,,,,,,serie_a
+#16 Raoul Bellanova,Atalanta BC,https://www.transfermarkt.com/raoul-bellanova/profil/spieler/357992,,,,,,,,serie_a
+#3 Odilon Kossounou,Atalanta BC,https://www.transfermarkt.com/odilon-kossounou/profil/spieler/644771,,,,,,,,serie_a
+#9 Gianluca Scamacca,Atalanta BC,https://www.transfermarkt.com/gianluca-scamacca/profil/spieler/315867,,,,,,,,serie_a
+Ibrahim Sulemana,Atalanta BC,https://www.transfermarkt.com/ibrahim-sulemana/profil/spieler/982267,,,,,,,,serie_a
+#23 Sead Kolasinac,Atalanta BC,https://www.transfermarkt.com/sead-kolasinac/profil/spieler/94005,,,,,,,,serie_a
+#77 Davide Zappacosta,Atalanta BC,https://www.transfermarkt.com/davide-zappacosta/profil/spieler/173859,,,,,,,,serie_a
+El Bilal Touré,Atalanta BC,https://www.transfermarkt.com/el-bilal-toure/profil/spieler/649016,,,,,,,,serie_a
+#69 Honest Ahanor,Atalanta BC,https://www.transfermarkt.com/honest-ahanor/profil/spieler/1077175,,,,,,,,serie_a
+#8 Mario Pašalić,Atalanta BC,https://www.transfermarkt.com/mario-pasalic/profil/spieler/205938,,,,,,,,serie_a
+#19 Berat Djimsiti,Atalanta BC,https://www.transfermarkt.com/berat-djimsiti/profil/spieler/165513,,,,,,,,serie_a
+#18 Giacomo Raspadori,Atalanta BC,https://www.transfermarkt.com/giacomo-raspadori/profil/spieler/405885,,,,,,,,serie_a
+#4 Isak Hien,Atalanta BC,https://www.transfermarkt.com/isak-hien/profil/spieler/503075,,,,,,,,serie_a
+#5 Mitchel Bakker,Atalanta BC,https://www.transfermarkt.com/mitchel-bakker/profil/spieler/361065,,,,,,,,serie_a
+#47 Lorenzo Bernasconi,Atalanta BC,https://www.transfermarkt.com/lorenzo-bernasconi/profil/spieler/708635,,,,,,,,serie_a
+Mattia Mannini,AS Roma,https://www.transfermarkt.com/mattia-mannini/profil/spieler/803005,,,,,,,,serie_a
+Anass Salah-Eddine,AS Roma,https://www.transfermarkt.com/anass-salah-eddine/profil/spieler/485584,,,,,,,,serie_a
+#87 Daniele Ghilardi,AS Roma,https://www.transfermarkt.com/daniele-ghilardi/profil/spieler/701819,,,,,,,,serie_a
+#23 Gianluca Mancini,AS Roma,https://www.transfermarkt.com/gianluca-mancini/profil/spieler/256448,,,,,,,,serie_a
+#18 Matías Soulé,AS Roma,https://www.transfermarkt.com/matias-soule/profil/spieler/668951,,,,,,,,serie_a
+#4 Bryan Cristante,AS Roma,https://www.transfermarkt.com/bryan-cristante/profil/spieler/199248,,,,,,,,serie_a
+Riccardo Pagano,AS Roma,https://www.transfermarkt.com/riccardo-pagano/profil/spieler/659415,,,,,,,,serie_a
+#61 Niccolò Pisilli,AS Roma,https://www.transfermarkt.com/niccolo-pisilli/profil/spieler/813137,,,,,,,,serie_a
+#22 Mario Hermoso,AS Roma,https://www.transfermarkt.com/mario-hermoso/profil/spieler/281769,,,,,,,,serie_a
+#8 Neil El Aynaoui,AS Roma,https://www.transfermarkt.com/neil-el-aynaoui/profil/spieler/901019,,,,,,,,serie_a
+Luigi Cherubini,AS Roma,https://www.transfermarkt.com/luigi-cherubini/profil/spieler/721227,,,,,,,,serie_a
+#14 Donyell Malen,AS Roma,https://www.transfermarkt.com/donyell-malen/profil/spieler/326029,,,,,,,,serie_a
+Devis Vásquez,AS Roma,https://www.transfermarkt.com/devis-vasquez/profil/spieler/495722,,,,,,,,serie_a
+#43 Wesley,AS Roma,https://www.transfermarkt.com/wesley/profil/spieler/964580,,,,,,,,serie_a
+#24 Jan Ziolkowski,AS Roma,https://www.transfermarkt.com/jan-ziolkowski/profil/spieler/1046867,,,,,,,,serie_a
+#99 Mile Svilar,AS Roma,https://www.transfermarkt.com/mile-svilar/profil/spieler/338670,,,,,,,,serie_a
+#2 Devyne Rensch,AS Roma,https://www.transfermarkt.com/devyne-rensch/profil/spieler/557407,,,,,,,,serie_a
+#3 Angeliño,AS Roma,https://www.transfermarkt.com/angelino/profil/spieler/277179,,,,,,,,serie_a
+#91 Radoslaw Zelezny,AS Roma,https://www.transfermarkt.com/radoslaw-zelezny/profil/spieler/1073023,,,,,,,,serie_a
+#9 Artem Dovbyk,AS Roma,https://www.transfermarkt.com/artem-dovbyk/profil/spieler/343537,,,,,,,,serie_a
+Filippo Reale,AS Roma,https://www.transfermarkt.com/filippo-reale/profil/spieler/1053217,,,,,,,,serie_a
+#5 Evan Ndicka,AS Roma,https://www.transfermarkt.com/evan-ndicka/profil/spieler/371149,,,,,,,,serie_a
+#95 Pierluigi Gollini,AS Roma,https://www.transfermarkt.com/pierluigi-gollini/profil/spieler/244192,,,,,,,,serie_a
+#78 Robinio Vaz,AS Roma,https://www.transfermarkt.com/robinio-vaz/profil/spieler/1131161,,,,,,,,serie_a
+Marash Kumbulla,AS Roma,https://www.transfermarkt.com/marash-kumbulla/profil/spieler/371371,,,,,,,,serie_a
+#17 Manu Koné,AS Roma,https://www.transfermarkt.com/manu-kone/profil/spieler/624690,,,,,,,,serie_a
+#29 Niccolò Fortini,ACF Fiorentina,https://www.transfermarkt.com/niccolo-fortini/profil/spieler/984964,,,,,,,,serie_a
+Amir Richardson,ACF Fiorentina,https://www.transfermarkt.com/amir-richardson/profil/spieler/893675,,,,,,,,serie_a
+#1 Luca Lezzerini,ACF Fiorentina,https://www.transfermarkt.com/luca-lezzerini/profil/spieler/135747,,,,,,,,serie_a
+Tommaso Rubino,ACF Fiorentina,https://www.transfermarkt.com/tommaso-rubino/profil/spieler/866247,,,,,,,,serie_a
+Alessandro Bianco,ACF Fiorentina,https://www.transfermarkt.com/alessandro-bianco/profil/spieler/602124,,,,,,,,serie_a
+#91 Roberto Piccoli,ACF Fiorentina,https://www.transfermarkt.com/roberto-piccoli/profil/spieler/432092,,,,,,,,serie_a
+#23 Eman Košpo,ACF Fiorentina,https://www.transfermarkt.com/eman-kospo/profil/spieler/1015822,,,,,,,,serie_a
+#53 Oliver Christensen,ACF Fiorentina,https://www.transfermarkt.com/oliver-christensen/profil/spieler/471936,,,,,,,,serie_a
+#62 Luis Balbo,ACF Fiorentina,https://www.transfermarkt.com/luis-balbo/profil/spieler/1012731,,,,,,,,serie_a
+#22 Jacopo Fazzini,ACF Fiorentina,https://www.transfermarkt.com/jacopo-fazzini/profil/spieler/691482,,,,,,,,serie_a
+#44 Nicolò Fagioli,ACF Fiorentina,https://www.transfermarkt.com/nicolo-fagioli/profil/spieler/432090,,,,,,,,serie_a
+Matías Moreno,ACF Fiorentina,https://www.transfermarkt.com/matias-moreno/profil/spieler/1144700,,,,,,,,serie_a
+#65 Fabiano Parisi,ACF Fiorentina,https://www.transfermarkt.com/fabiano-parisi/profil/spieler/547985,,,,,,,,serie_a
+Giovanni Fabbian,ACF Fiorentina,https://www.transfermarkt.com/giovanni-fabbian/profil/spieler/633668,,,,,,,,serie_a
+#6 Luca Ranieri,ACF Fiorentina,https://www.transfermarkt.com/luca-ranieri/profil/spieler/346561,,,,,,,,serie_a
+Simon Sohm,ACF Fiorentina,https://www.transfermarkt.com/simon-sohm/profil/spieler/507486,,,,,,,,serie_a
+#61 Riccardo Braschi,ACF Fiorentina,https://www.transfermarkt.com/riccardo-braschi/profil/spieler/934514,,,,,,,,serie_a
+#15 Pietro Comuzzo,ACF Fiorentina,https://www.transfermarkt.com/pietro-comuzzo/profil/spieler/746712,,,,,,,,serie_a
+#4 Marco Brescianini,ACF Fiorentina,https://www.transfermarkt.com/marco-brescianini/profil/spieler/459128,,,,,,,,serie_a
+Tommaso Martinelli,ACF Fiorentina,https://www.transfermarkt.com/tommaso-martinelli/profil/spieler/934159,,,,,,,,serie_a
+Maat Daniel Caprini,ACF Fiorentina,https://www.transfermarkt.com/maat-daniel-caprini/profil/spieler/996453,,,,,,,,serie_a
+Antonín Barák,ACF Fiorentina,https://www.transfermarkt.com/antonin-barak/profil/spieler/272261,,,,,,,,serie_a
+Filippo Distefano,ACF Fiorentina,https://www.transfermarkt.com/filippo-distefano/profil/spieler/669915,,,,,,,,serie_a
+Nicolás Valentini,ACF Fiorentina,https://www.transfermarkt.com/nicolas-valentini/profil/spieler/860992,,,,,,,,serie_a
+Riccardo Sottil,ACF Fiorentina,https://www.transfermarkt.com/riccardo-sottil/profil/spieler/386455,,,,,,,,serie_a
+#27 Cher Ndour,ACF Fiorentina,https://www.transfermarkt.com/cher-ndour/profil/spieler/651005,,,,,,,,serie_a
+Tommaso Vannucchi,ACF Fiorentina,https://www.transfermarkt.com/tommaso-vannucchi/profil/spieler/988977,,,,,,,,serie_a
+Lorenzo Romani,ACF Fiorentina,https://www.transfermarkt.com/lorenzo-romani/profil/spieler/899542,,,,,,,,serie_a
+Viery,ACF Fiorentina,https://www.transfermarkt.com/viery/profil/spieler/950393,,,,,,,,serie_a
+#43 David de Gea,ACF Fiorentina,https://www.transfermarkt.com/david-de-gea/profil/spieler/59377,,,,,,,,serie_a
+M'Bala Nzola,ACF Fiorentina,https://www.transfermarkt.com/mbala-nzola/profil/spieler/354814,,,,,,,,serie_a
+#60 Eddy Kouadio,ACF Fiorentina,https://www.transfermarkt.com/eddy-kouadio/profil/spieler/957822,,,,,,,,serie_a
+#10 Albert Gudmundsson,ACF Fiorentina,https://www.transfermarkt.com/albert-gudmundsson/profil/spieler/305947,,,,,,,,serie_a
+#2 Dodô,ACF Fiorentina,https://www.transfermarkt.com/dodo/profil/spieler/401529,,,,,,,,serie_a
+#8 Rolando Mandragora,ACF Fiorentina,https://www.transfermarkt.com/rolando-mandragora/profil/spieler/308279,,,,,,,,serie_a
+#20 Moise Kean,ACF Fiorentina,https://www.transfermarkt.com/moise-kean/profil/spieler/364135,,,,,,,,serie_a
+#21 Robin Gosens,ACF Fiorentina,https://www.transfermarkt.com/robin-gosens/profil/spieler/273132,,,,,,,,serie_a
+Lorenzo Amatucci,ACF Fiorentina,https://www.transfermarkt.com/lorenzo-amatucci/profil/spieler/707450,,,,,,,,serie_a
+#5 Marin Pongracic,ACF Fiorentina,https://www.transfermarkt.com/marin-pongracic/profil/spieler/282144,,,,,,,,serie_a
+Jonas Harder,ACF Fiorentina,https://www.transfermarkt.com/jonas-harder/profil/spieler/932740,,,,,,,,serie_a
+#24 Thijs Dallinga,Bologna FC 1909,https://www.transfermarkt.com/thijs-dallinga/profil/spieler/538964,,,,,,,,serie_a
+#41 Martin Vitík,Bologna FC 1909,https://www.transfermarkt.com/martin-vitik/profil/spieler/652054,,,,,,,,serie_a
+#2 Emil Holm,Bologna FC 1909,https://www.transfermarkt.com/emil-holm/profil/spieler/496745,,,,,,,,serie_a
+#7 Riccardo Orsolini,Bologna FC 1909,https://www.transfermarkt.com/riccardo-orsolini/profil/spieler/368482,,,,,,,,serie_a
+#19 Lewis Ferguson,Bologna FC 1909,https://www.transfermarkt.com/lewis-ferguson/profil/spieler/428563,,,,,,,,serie_a
+Jesper Karlsson,Bologna FC 1909,https://www.transfermarkt.com/jesper-karlsson/profil/spieler/367992,,,,,,,,serie_a
+Wisdom Amey,Bologna FC 1909,https://www.transfermarkt.com/wisdom-amey/profil/spieler/818878,,,,,,,,serie_a
+Oussama El Azzouzi,Bologna FC 1909,https://www.transfermarkt.com/oussama-el-azzouzi/profil/spieler/531065,,,,,,,,serie_a
+#25 Massimo Pessina,Bologna FC 1909,https://www.transfermarkt.com/massimo-pessina/profil/spieler/992569,,,,,,,,serie_a
+#10 Federico Bernardeschi,Bologna FC 1909,https://www.transfermarkt.com/federico-bernardeschi/profil/spieler/197300,,,,,,,,serie_a
+#1 Lukasz Skorupski,Bologna FC 1909,https://www.transfermarkt.com/lukasz-skorupski/profil/spieler/80894,,,,,,,,serie_a
+#6 Nikola Moro,Bologna FC 1909,https://www.transfermarkt.com/nikola-moro/profil/spieler/316934,,,,,,,,serie_a
+#16 Nicolò Casale,Bologna FC 1909,https://www.transfermarkt.com/nicolo-casale/profil/spieler/389837,,,,,,,,serie_a
+Antonio Raimondo,Bologna FC 1909,https://www.transfermarkt.com/antonio-raimondo/profil/spieler/818888,,,,,,,,serie_a
+#5 Eivind Helland,Bologna FC 1909,https://www.transfermarkt.com/eivind-helland/profil/spieler/1129198,,,,,,,,serie_a
+#9 Santiago Castro,Bologna FC 1909,https://www.transfermarkt.com/santiago-castro/profil/spieler/849520,,,,,,,,serie_a
+#14 Torbjørn Heggem,Bologna FC 1909,https://www.transfermarkt.com/torbjorn-heggem/profil/spieler/464469,,,,,,,,serie_a
+#20 Nadir Zortea,Bologna FC 1909,https://www.transfermarkt.com/nadir-zortea/profil/spieler/392966,,,,,,,,serie_a
+#21 Jens Odgaard,Bologna FC 1909,https://www.transfermarkt.com/jens-odgaard/profil/spieler/345590,,,,,,,,serie_a
+#30 Benja Domínguez,Bologna FC 1909,https://www.transfermarkt.com/benja-dominguez/profil/spieler/961022,,,,,,,,serie_a
+Luigi Caccavo,Bologna FC 1909,https://www.transfermarkt.com/luigi-caccavo/profil/spieler/815787,,,,,,,,serie_a
+#33 Juan Miranda,Bologna FC 1909,https://www.transfermarkt.com/juan-miranda/profil/spieler/341227,,,,,,,,serie_a
+#11 Jonathan Rowe,Bologna FC 1909,https://www.transfermarkt.com/jonathan-rowe/profil/spieler/672381,,,,,,,,serie_a
+#13 Federico Ravaglia,Bologna FC 1909,https://www.transfermarkt.com/federico-ravaglia/profil/spieler/390304,,,,,,,,serie_a
+#28 Nicolò Cambiaghi,Bologna FC 1909,https://www.transfermarkt.com/nicolo-cambiaghi/profil/spieler/459151,,,,,,,,serie_a
+Mihajlo Ilić,Bologna FC 1909,https://www.transfermarkt.com/mihajlo-ilic/profil/spieler/845566,,,,,,,,serie_a
+#26 Jhon Lucumí,Bologna FC 1909,https://www.transfermarkt.com/jhon-lucumi/profil/spieler/413565,,,,,,,,serie_a
+#4 Tommaso Pobega,Bologna FC 1909,https://www.transfermarkt.com/tommaso-pobega/profil/spieler/392538,,,,,,,,serie_a
+Niklas Pyyhtiä,Bologna FC 1909,https://www.transfermarkt.com/niklas-pyyhtia/profil/spieler/679754,,,,,,,,serie_a
+Mohamed Fares,SS Lazio,https://www.transfermarkt.com/mohamed-fares/profil/spieler/287700,,,,,,,,serie_a
+#55 Alessio Furlanetto,SS Lazio,https://www.transfermarkt.com/alessio-furlanetto/profil/spieler/538079,,,,,,,,serie_a
+#22 Matteo Cancellieri,SS Lazio,https://www.transfermarkt.com/matteo-cancellieri/profil/spieler/550106,,,,,,,,serie_a
+#25 Oliver Provstgaard,SS Lazio,https://www.transfermarkt.com/oliver-provstgaard/profil/spieler/644408,,,,,,,,serie_a
+#13 Alessio Romagnoli,SS Lazio,https://www.transfermarkt.com/alessio-romagnoli/profil/spieler/197747,,,,,,,,serie_a
+Romano Floriani Mussolini,SS Lazio,https://www.transfermarkt.com/romano-floriani-mussolini/profil/spieler/708086,,,,,,,,serie_a
+#77 Adam Marusic,SS Lazio,https://www.transfermarkt.com/adam-marusic/profil/spieler/239802,,,,,,,,serie_a
+#17 Nuno Tavares,SS Lazio,https://www.transfermarkt.com/nuno-tavares/profil/spieler/535955,,,,,,,,serie_a
+#29 Manuel Lazzari,SS Lazio,https://www.transfermarkt.com/manuel-lazzari/profil/spieler/331401,,,,,,,,serie_a
+#19 Boulaye Dia,SS Lazio,https://www.transfermarkt.com/boulaye-dia/profil/spieler/626913,,,,,,,,serie_a
+#40 Edoardo Motta,SS Lazio,https://www.transfermarkt.com/edoardo-motta/profil/spieler/916430,,,,,,,,serie_a
+#20 Petar Ratkov,SS Lazio,https://www.transfermarkt.com/petar-ratkov/profil/spieler/846254,,,,,,,,serie_a
+#18 Gustav Isaksen,SS Lazio,https://www.transfermarkt.com/gustav-isaksen/profil/spieler/462823,,,,,,,,serie_a
+#24 Kenneth Taylor,SS Lazio,https://www.transfermarkt.com/kenneth-taylor/profil/spieler/470394,,,,,,,,serie_a
+Alfonso Pedraza,SS Lazio,https://www.transfermarkt.com/alfonso-pedraza/profil/spieler/356197,,,,,,,,serie_a
+#14 Tijjani Noslin,SS Lazio,https://www.transfermarkt.com/tijjani-noslin/profil/spieler/457736,,,,,,,,serie_a
+Gabriele Artistico,SS Lazio,https://www.transfermarkt.com/gabriele-artistico/profil/spieler/604239,,,,,,,,serie_a
+Davide Renzetti,SS Lazio,https://www.transfermarkt.com/davide-renzetti/profil/spieler/918957,,,,,,,,serie_a
+#6 Nicolò Rovella,SS Lazio,https://www.transfermarkt.com/nicolo-rovella/profil/spieler/525704,,,,,,,,serie_a
+#21 Reda Belahyane,SS Lazio,https://www.transfermarkt.com/reda-belahyane/profil/spieler/982855,,,,,,,,serie_a
+#32 Danilo Cataldi,SS Lazio,https://www.transfermarkt.com/danilo-cataldi/profil/spieler/199733,,,,,,,,serie_a
+Christos Mandas,SS Lazio,https://www.transfermarkt.com/christos-mandas/profil/spieler/481675,,,,,,,,serie_a
+Alessandro Milani,SS Lazio,https://www.transfermarkt.com/alessandro-milani/profil/spieler/883058,,,,,,,,serie_a
+#34 Mario Gila,SS Lazio,https://www.transfermarkt.com/mario-gila/profil/spieler/618341,,,,,,,,serie_a
+#94 Ivan Provedel,SS Lazio,https://www.transfermarkt.com/ivan-provedel/profil/spieler/197929,,,,,,,,serie_a
+#28 Adrian Przyborek,SS Lazio,https://www.transfermarkt.com/adrian-przyborek/profil/spieler/1018395,,,,,,,,serie_a
+#2 Samuel Gigot,SS Lazio,https://www.transfermarkt.com/samuel-gigot/profil/spieler/276896,,,,,,,,serie_a
+#10 Mattia Zaccagni,SS Lazio,https://www.transfermarkt.com/mattia-zaccagni/profil/spieler/283735,,,,,,,,serie_a
+#4 Patric,SS Lazio,https://www.transfermarkt.com/patric/profil/spieler/126729,,,,,,,,serie_a
+Filipe Bordon,SS Lazio,https://www.transfermarkt.com/filipe-bordon/profil/spieler/1110645,,,,,,,,serie_a
+#7 Fisayo Dele-Bashiru,SS Lazio,https://www.transfermarkt.com/fisayo-dele-bashiru/profil/spieler/530742,,,,,,,,serie_a
+#3 Luca Pellegrini,SS Lazio,https://www.transfermarkt.com/luca-pellegrini/profil/spieler/346567,,,,,,,,serie_a
+Edoardo Piana,Udinese Calcio,https://www.transfermarkt.com/edoardo-piana/profil/spieler/612059,,,,,,,,serie_a
+David Pejičić,Udinese Calcio,https://www.transfermarkt.com/david-pejicic/profil/spieler/1009633,,,,,,,,serie_a
+#24 Jakub Piotrowski,Udinese Calcio,https://www.transfermarkt.com/jakub-piotrowski/profil/spieler/377243,,,,,,,,serie_a
+#31 Thomas Kristensen,Udinese Calcio,https://www.transfermarkt.com/thomas-kristensen/profil/spieler/698259,,,,,,,,serie_a
+#22 Branimir Mlacic,Udinese Calcio,https://www.transfermarkt.com/branimir-mlacic/profil/spieler/1300966,,,,,,,,serie_a
+Rui Modesto,Udinese Calcio,https://www.transfermarkt.com/rui-modesto/profil/spieler/671799,,,,,,,,serie_a
+Sandi Lovrić,Udinese Calcio,https://www.transfermarkt.com/sandi-lovric/profil/spieler/268429,,,,,,,,serie_a
+Idrissa Gueye,Udinese Calcio,https://www.transfermarkt.com/idrissa-gueye/profil/spieler/1178488,,,,,,,,serie_a
+#14 Arthur Atta,Udinese Calcio,https://www.transfermarkt.com/arthur-atta/profil/spieler/855308,,,,,,,,serie_a
+Alessandro Zanoli,Udinese Calcio,https://www.transfermarkt.com/alessandro-zanoli/profil/spieler/397225,,,,,,,,serie_a
+#38 Lennon Miller,Udinese Calcio,https://www.transfermarkt.com/lennon-miller/profil/spieler/924857,,,,,,,,serie_a
+#40 Maduka Okoye,Udinese Calcio,https://www.transfermarkt.com/maduka-okoye/profil/spieler/340353,,,,,,,,serie_a
+James Abankwah,Udinese Calcio,https://www.transfermarkt.com/james-abankwah/profil/spieler/648032,,,,,,,,serie_a
+Leonardo Buta,Udinese Calcio,https://www.transfermarkt.com/leonardo-buta/profil/spieler/653415,,,,,,,,serie_a
+#8 Jesper Karlström,Udinese Calcio,https://www.transfermarkt.com/jesper-karlstrom/profil/spieler/222855,,,,,,,,serie_a
+#33 Jordan Zemura,Udinese Calcio,https://www.transfermarkt.com/jordan-zemura/profil/spieler/633530,,,,,,,,serie_a
+Luca Kjerrumgaard,Udinese Calcio,https://www.transfermarkt.com/luca-kjerrumgaard/profil/spieler/668950,,,,,,,,serie_a
+#15 Vakoun Bayo,Udinese Calcio,https://www.transfermarkt.com/vakoun-bayo/profil/spieler/375877,,,,,,,,serie_a
+#27 Christian Kabasele,Udinese Calcio,https://www.transfermarkt.com/christian-kabasele/profil/spieler/81512,,,,,,,,serie_a
+Matteo Palma,Udinese Calcio,https://www.transfermarkt.com/matteo-palma/profil/spieler/1058354,,,,,,,,serie_a
+#13 Nicolò Bertola,Udinese Calcio,https://www.transfermarkt.com/nicolo-bertola/profil/spieler/632831,,,,,,,,serie_a
+#93 Daniele Padelli,Udinese Calcio,https://www.transfermarkt.com/daniele-padelli/profil/spieler/27807,,,,,,,,serie_a
+#9 Keinan Davis,Udinese Calcio,https://www.transfermarkt.com/keinan-davis/profil/spieler/412660,,,,,,,,serie_a
+Iker Bravo,Udinese Calcio,https://www.transfermarkt.com/iker-bravo/profil/spieler/741292,,,,,,,,serie_a
+Martín Payero,Udinese Calcio,https://www.transfermarkt.com/martin-payero/profil/spieler/555820,,,,,,,,serie_a
+#6 Oier Zarraga,Udinese Calcio,https://www.transfermarkt.com/oier-zarraga/profil/spieler/524010,,,,,,,,serie_a
+Enzo Ebosse,Udinese Calcio,https://www.transfermarkt.com/enzo-ebosse/profil/spieler/342877,,,,,,,,serie_a
+#32 Jurgen Ekkelenkamp,Udinese Calcio,https://www.transfermarkt.com/jurgen-ekkelenkamp/profil/spieler/361068,,,,,,,,serie_a
+Saba Goglichidze,Udinese Calcio,https://www.transfermarkt.com/saba-goglichidze/profil/spieler/906160,,,,,,,,serie_a
+#10 Nicolò Zaniolo,Udinese Calcio,https://www.transfermarkt.com/nicolo-zaniolo/profil/spieler/392085,,,,,,,,serie_a
+#29 Abdoulaye Camara,Udinese Calcio,https://www.transfermarkt.com/abdoulaye-camara/profil/spieler/1210116,,,,,,,,serie_a
+Simone Pafundi,Udinese Calcio,https://www.transfermarkt.com/simone-pafundi/profil/spieler/876400,,,,,,,,serie_a
+#11 Hassane Kamara,Udinese Calcio,https://www.transfermarkt.com/hassane-kamara/profil/spieler/290017,,,,,,,,serie_a
+#28 Oumar Solet,Udinese Calcio,https://www.transfermarkt.com/oumar-solet/profil/spieler/463665,,,,,,,,serie_a
+#18 Adam Buksa,Udinese Calcio,https://www.transfermarkt.com/adam-buksa/profil/spieler/267160,,,,,,,,serie_a
+#20 Juan Arizala,Udinese Calcio,https://www.transfermarkt.com/juan-arizala/profil/spieler/1118347,,,,,,,,serie_a
+Andrea Ghion,US Sassuolo,https://www.transfermarkt.com/andrea-ghion/profil/spieler/390163,,,,,,,,serie_a
+#10 Domenico Berardi,US Sassuolo,https://www.transfermarkt.com/domenico-berardi/profil/spieler/177843,,,,,,,,serie_a
+Yeferson Paz,US Sassuolo,https://www.transfermarkt.com/yeferson-paz/profil/spieler/655525,,,,,,,,serie_a
+#7 Cristian Volpato,US Sassuolo,https://www.transfermarkt.com/cristian-volpato/profil/spieler/746891,,,,,,,,serie_a
+#44 Edoardo Iannoni,US Sassuolo,https://www.transfermarkt.com/edoardo-iannoni/profil/spieler/700053,,,,,,,,serie_a
+Borna Knezovic,US Sassuolo,https://www.transfermarkt.com/borna-knezovic/profil/spieler/1028399,,,,,,,,serie_a
+Fabrizio Caligara,US Sassuolo,https://www.transfermarkt.com/fabrizio-caligara/profil/spieler/386574,,,,,,,,serie_a
+#3 Josh Doig,US Sassuolo,https://www.transfermarkt.com/josh-doig/profil/spieler/567129,,,,,,,,serie_a
+Justin Kumi,US Sassuolo,https://www.transfermarkt.com/justin-kumi/profil/spieler/808559,,,,,,,,serie_a
+#5 Fali Candé,US Sassuolo,https://www.transfermarkt.com/fali-cande/profil/spieler/520530,,,,,,,,serie_a
+Nicholas Pierini,US Sassuolo,https://www.transfermarkt.com/nicholas-pierini/profil/spieler/372720,,,,,,,,serie_a
+Samuele Mulattieri,US Sassuolo,https://www.transfermarkt.com/samuele-mulattieri/profil/spieler/457422,,,,,,,,serie_a
+#45 Armand Laurienté,US Sassuolo,https://www.transfermarkt.com/armand-lauriente/profil/spieler/579930,,,,,,,,serie_a
+Flavio Russo,US Sassuolo,https://www.transfermarkt.com/flavio-russo/profil/spieler/908788,,,,,,,,serie_a
+Simone Cinquegrano,US Sassuolo,https://www.transfermarkt.com/simone-cinquegrano/profil/spieler/919669,,,,,,,,serie_a
+#6 Sebastian Walukiewicz,US Sassuolo,https://www.transfermarkt.com/sebastian-walukiewicz/profil/spieler/345458,,,,,,,,serie_a
+Luca D'Andrea,US Sassuolo,https://www.transfermarkt.com/luca-dandrea/profil/spieler/725242,,,,,,,,serie_a
+#35 Luca Lipani,US Sassuolo,https://www.transfermarkt.com/luca-lipani/profil/spieler/724106,,,,,,,,serie_a
+#50 Darryl Bakola,US Sassuolo,https://www.transfermarkt.com/darryl-bakola/profil/spieler/1170286,,,,,,,,serie_a
+#80 Tarik Muharemović,US Sassuolo,https://www.transfermarkt.com/tarik-muharemovic/profil/spieler/679423,,,,,,,,serie_a
+Laurs Skjellerup,US Sassuolo,https://www.transfermarkt.com/laurs-skjellerup/profil/spieler/655207,,,,,,,,serie_a
+Patrick Nuamah,US Sassuolo,https://www.transfermarkt.com/patrick-nuamah/profil/spieler/813961,,,,,,,,serie_a
+#11 Daniel Boloca,US Sassuolo,https://www.transfermarkt.com/daniel-boloca/profil/spieler/441515,,,,,,,,serie_a
+#18 Nemanja Matić,US Sassuolo,https://www.transfermarkt.com/nemanja-matic/profil/spieler/74683,,,,,,,,serie_a
+#90 Ismaël Koné,US Sassuolo,https://www.transfermarkt.com/ismael-kone/profil/spieler/921655,,,,,,,,serie_a
+Riccardo Ciervo,US Sassuolo,https://www.transfermarkt.com/riccardo-ciervo/profil/spieler/628558,,,,,,,,serie_a
+#42 Kristian Thorstvedt,US Sassuolo,https://www.transfermarkt.com/kristian-thorstvedt/profil/spieler/564785,,,,,,,,serie_a
+#16 Gioele Zacchi,US Sassuolo,https://www.transfermarkt.com/gioele-zacchi/profil/spieler/659648,,,,,,,,serie_a
+Cas Odenthal,US Sassuolo,https://www.transfermarkt.com/cas-odenthal/profil/spieler/406632,,,,,,,,serie_a
+#15 Edoardo Pieragnolo,US Sassuolo,https://www.transfermarkt.com/edoardo-pieragnolo/profil/spieler/691825,,,,,,,,serie_a
+Filippo Missori,US Sassuolo,https://www.transfermarkt.com/filippo-missori/profil/spieler/650993,,,,,,,,serie_a
+Kevin Bruno,US Sassuolo,https://www.transfermarkt.com/kevin-bruno/profil/spieler/883051,,,,,,,,serie_a
+Janis Antiste,US Sassuolo,https://www.transfermarkt.com/janis-antiste/profil/spieler/538974,,,,,,,,serie_a
+#13 Stefano Turati,US Sassuolo,https://www.transfermarkt.com/stefano-turati/profil/spieler/543666,,,,,,,,serie_a
+#24 Luca Moro,US Sassuolo,https://www.transfermarkt.com/luca-moro/profil/spieler/600936,,,,,,,,serie_a
+#99 Andrea Pinamonti,US Sassuolo,https://www.transfermarkt.com/andrea-pinamonti/profil/spieler/315865,,,,,,,,serie_a
+#21 Jay Idzes,US Sassuolo,https://www.transfermarkt.com/jay-idzes/profil/spieler/546926,,,,,,,,serie_a
+Kevin Leone,US Sassuolo,https://www.transfermarkt.com/kevin-leone/profil/spieler/724068,,,,,,,,serie_a
+Agustín Álvarez,US Sassuolo,https://www.transfermarkt.com/agustin-alvarez/profil/spieler/812625,,,,,,,,serie_a
+#49 Arijanet Murić,US Sassuolo,https://www.transfermarkt.com/arijanet-muric/profil/spieler/371021,,,,,,,,serie_a
+#31 Zion Suzuki,Parma Calcio 1913,https://www.transfermarkt.com/zion-suzuki/profil/spieler/432298,,,,,,,,serie_a
+#5 Lautaro Valenti,Parma Calcio 1913,https://www.transfermarkt.com/lautaro-valenti/profil/spieler/625202,,,,,,,,serie_a
+#22 Oliver Sørensen,Parma Calcio 1913,https://www.transfermarkt.com/oliver-sorensen/profil/spieler/514888,,,,,,,,serie_a
+#16 Mandela Keita,Parma Calcio 1913,https://www.transfermarkt.com/mandela-keita/profil/spieler/707844,,,,,,,,serie_a
+Nicolas Trabucchi,Parma Calcio 1913,https://www.transfermarkt.com/nicolas-trabucchi/profil/spieler/1119655,,,,,,,,serie_a
+Anthony Partipilo,Parma Calcio 1913,https://www.transfermarkt.com/anthony-partipilo/profil/spieler/182517,,,,,,,,serie_a
+Adrian Benedyczak,Parma Calcio 1913,https://www.transfermarkt.com/adrian-benedyczak/profil/spieler/454386,,,,,,,,serie_a
+#11 Pontus Almqvist,Parma Calcio 1913,https://www.transfermarkt.com/pontus-almqvist/profil/spieler/300532,,,,,,,,serie_a
+Peter Amoran,Parma Calcio 1913,https://www.transfermarkt.com/peter-amoran/profil/spieler/858677,,,,,,,,serie_a
+Rachid Kouda,Parma Calcio 1913,https://www.transfermarkt.com/rachid-kouda/profil/spieler/702324,,,,,,,,serie_a
+#24 Christian Ordóñez,Parma Calcio 1913,https://www.transfermarkt.com/christian-ordonez/profil/spieler/1043646,,,,,,,,serie_a
+#14 Emanuele Valeri,Parma Calcio 1913,https://www.transfermarkt.com/emanuele-valeri/profil/spieler/445126,,,,,,,,serie_a
+Antoine Joujou,Parma Calcio 1913,https://www.transfermarkt.com/antoine-joujou/profil/spieler/1028162,,,,,,,,serie_a
+Botond Balogh,Parma Calcio 1913,https://www.transfermarkt.com/botond-balogh/profil/spieler/543727,,,,,,,,serie_a
+#41 Hans Nicolussi Caviglia,Parma Calcio 1913,https://www.transfermarkt.com/hans-nicolussi-caviglia/profil/spieler/430280,,,,,,,,serie_a
+#40 Edoardo Corvi,Parma Calcio 1913,https://www.transfermarkt.com/edoardo-corvi/profil/spieler/528181,,,,,,,,serie_a
+#20 Matija Frigan,Parma Calcio 1913,https://www.transfermarkt.com/matija-frigan/profil/spieler/840149,,,,,,,,serie_a
+#66 Filippo Rinaldi,Parma Calcio 1913,https://www.transfermarkt.com/filippo-rinaldi/profil/spieler/604207,,,,,,,,serie_a
+#3 Abdoulaye Ndiaye,Parma Calcio 1913,https://www.transfermarkt.com/abdoulaye-ndiaye/profil/spieler/673514,,,,,,,,serie_a
+#15 Enrico Delprato,Parma Calcio 1913,https://www.transfermarkt.com/enrico-delprato/profil/spieler/392956,,,,,,,,serie_a
+#10 Adrián Bernabé,Parma Calcio 1913,https://www.transfermarkt.com/adrian-bernabe/profil/spieler/466802,,,,,,,,serie_a
+Giovanni Daffara,Parma Calcio 1913,https://www.transfermarkt.com/giovanni-daffara/profil/spieler/814473,,,,,,,,serie_a
+Franco Carboni,Parma Calcio 1913,https://www.transfermarkt.com/franco-carboni/profil/spieler/731491,,,,,,,,serie_a
+#37 Mariano Troilo,Parma Calcio 1913,https://www.transfermarkt.com/mariano-troilo/profil/spieler/1159864,,,,,,,,serie_a
+#27 Sascha Britschgi,Parma Calcio 1913,https://www.transfermarkt.com/sascha-britschgi/profil/spieler/932187,,,,,,,,serie_a
+#25 Benja Cremaschi,Parma Calcio 1913,https://www.transfermarkt.com/benja-cremaschi/profil/spieler/999127,,,,,,,,serie_a
+#9 Mateo Pellegrino,Parma Calcio 1913,https://www.transfermarkt.com/mateo-pellegrino/profil/spieler/856530,,,,,,,,serie_a
+#17 Jacob Ondrejka,Parma Calcio 1913,https://www.transfermarkt.com/jacob-ondrejka/profil/spieler/663237,,,,,,,,serie_a
+#23 Nesta Elphege,Parma Calcio 1913,https://www.transfermarkt.com/nesta-elphege/profil/spieler/862606,,,,,,,,serie_a
+#39 Alessandro Circati,Parma Calcio 1913,https://www.transfermarkt.com/alessandro-circati/profil/spieler/867137,,,,,,,,serie_a
+#22 Johan Vásquez,Genoa CFC,https://www.transfermarkt.com/johan-vasquez/profil/spieler/532937,,,,,,,,serie_a
+Franz-Ethan Meichtry,Genoa CFC,https://www.transfermarkt.com/franz-ethan-meichtry/profil/spieler/1172166,,,,,,,,serie_a
+Alan Matturro,Genoa CFC,https://www.transfermarkt.com/alan-matturro/profil/spieler/861981,,,,,,,,serie_a
+#34 Sebastian Otoa,Genoa CFC,https://www.transfermarkt.com/sebastian-otoa/profil/spieler/890385,,,,,,,,serie_a
+Franz Stolz,Genoa CFC,https://www.transfermarkt.com/franz-stolz/profil/spieler/462699,,,,,,,,serie_a
+#32 Morten Frendrup,Genoa CFC,https://www.transfermarkt.com/morten-frendrup/profil/spieler/503871,,,,,,,,serie_a
+Seydou Fini,Genoa CFC,https://www.transfermarkt.com/seydou-fini/profil/spieler/866250,,,,,,,,serie_a
+Gabriele Calvani,Genoa CFC,https://www.transfermarkt.com/gabriele-calvani/profil/spieler/745778,,,,,,,,serie_a
+#27 Alessandro Marcandalli,Genoa CFC,https://www.transfermarkt.com/alessandro-marcandalli/profil/spieler/818448,,,,,,,,serie_a
+#73 Patrizio Masini,Genoa CFC,https://www.transfermarkt.com/patrizio-masini/profil/spieler/459665,,,,,,,,serie_a
+Alessandro Vogliacco,Genoa CFC,https://www.transfermarkt.com/alessandro-vogliacco/profil/spieler/330208,,,,,,,,serie_a
+Alessandro Debenedetti,Genoa CFC,https://www.transfermarkt.com/alessandro-debenedetti/profil/spieler/1044794,,,,,,,,serie_a
+Hugo Cuenca,Genoa CFC,https://www.transfermarkt.com/hugo-cuenca/profil/spieler/906315,,,,,,,,serie_a
+#9 Vitinha,Genoa CFC,https://www.transfermarkt.com/vitinha/profil/spieler/586853,,,,,,,,serie_a
+#15 Brooke Norton-Cuffy,Genoa CFC,https://www.transfermarkt.com/brooke-norton-cuffy/profil/spieler/728733,,,,,,,,serie_a
+#8 Tommaso Baldanzi,Genoa CFC,https://www.transfermarkt.com/tommaso-baldanzi/profil/spieler/641537,,,,,,,,serie_a
+David Puczka,Genoa CFC,https://www.transfermarkt.com/david-puczka/profil/spieler/715894,,,,,,,,serie_a
+#77 Mikael Egill Ellertsson,Genoa CFC,https://www.transfermarkt.com/mikael-egill-ellertsson/profil/spieler/566615,,,,,,,,serie_a
+Lorenzo Venturino,Genoa CFC,https://www.transfermarkt.com/lorenzo-venturino/profil/spieler/1061820,,,,,,,,serie_a
+#16 Justin Bijlow,Genoa CFC,https://www.transfermarkt.com/justin-bijlow/profil/spieler/315121,,,,,,,,serie_a
+Samuel Wiafe,Genoa CFC,https://www.transfermarkt.com/samuel-wiafe/profil/spieler/1295778,,,,,,,,serie_a
+#3 Aarón Martín,Genoa CFC,https://www.transfermarkt.com/aaron-martin/profil/spieler/251878,,,,,,,,serie_a
+#29 Lorenzo Colombo,Genoa CFC,https://www.transfermarkt.com/lorenzo-colombo/profil/spieler/487843,,,,,,,,serie_a
+#20 Stefano Sabelli,Genoa CFC,https://www.transfermarkt.com/stefano-sabelli/profil/spieler/167491,,,,,,,,serie_a
+#35 Ernestas Lysionok,Genoa CFC,https://www.transfermarkt.com/ernestas-lysionok/profil/spieler/874967,,,,,,,,serie_a
+#5 Leo Østigård,Genoa CFC,https://www.transfermarkt.com/leo-ostigard/profil/spieler/367284,,,,,,,,serie_a
+#10 Junior Messias,Genoa CFC,https://www.transfermarkt.com/junior-messias/profil/spieler/449151,,,,,,,,serie_a
+#3 Marcelo Vaz,Genoa CFC,https://www.transfermarkt.com/marcelo-vaz/profil/spieler/1438038,,,,,,,,serie_a
+#4 Amorim,Genoa CFC,https://www.transfermarkt.com/amorim/profil/spieler/1082774,,,,,,,,serie_a
+Nicolò Cavuoti,Cagliari Calcio,https://www.transfermarkt.com/nicolo-cavuoti/profil/spieler/701842,,,,,,,,serie_a
+#32 Zé Pedro,Cagliari Calcio,https://www.transfermarkt.com/ze-pedro/profil/spieler/406151,,,,,,,,serie_a
+#18 Othniël Raterink,Cagliari Calcio,https://www.transfermarkt.com/othniel-raterink/profil/spieler/997478,,,,,,,,serie_a
+#33 Adam Obert,Cagliari Calcio,https://www.transfermarkt.com/adam-obert/profil/spieler/568333,,,,,,,,serie_a
+Matteo Prati,Cagliari Calcio,https://www.transfermarkt.com/matteo-prati/profil/spieler/876298,,,,,,,,serie_a
+Boris Radunović,Cagliari Calcio,https://www.transfermarkt.com/boris-radunovic/profil/spieler/258482,,,,,,,,serie_a
+Mateusz Wieteska,Cagliari Calcio,https://www.transfermarkt.com/mateusz-wieteska/profil/spieler/208172,,,,,,,,serie_a
+Nicola Pintus,Cagliari Calcio,https://www.transfermarkt.com/nicola-pintus/profil/spieler/885230,,,,,,,,serie_a
+#3 Riyad Idrissi,Cagliari Calcio,https://www.transfermarkt.com/riyad-idrissi/profil/spieler/885226,,,,,,,,serie_a
+#20 Agustín Albarracín,Cagliari Calcio,https://www.transfermarkt.com/agustin-albarracin/profil/spieler/1104206,,,,,,,,serie_a
+Francesco Gallea,Cagliari Calcio,https://www.transfermarkt.com/francesco-gallea/profil/spieler/887650,,,,,,,,serie_a
+#29 Gennaro Borrelli,Cagliari Calcio,https://www.transfermarkt.com/gennaro-borrelli/profil/spieler/459988,,,,,,,,serie_a
+#37 Yael Trepy,Cagliari Calcio,https://www.transfermarkt.com/yael-trepy/profil/spieler/1099924,,,,,,,,serie_a
+#14 Alessandro Deiola,Cagliari Calcio,https://www.transfermarkt.com/alessandro-deiola/profil/spieler/235931,,,,,,,,serie_a
+#31 Paul Mendy,Cagliari Calcio,https://www.transfermarkt.com/paul-mendy/profil/spieler/1371793,,,,,,,,serie_a
+Kingstone Mutandwa,Cagliari Calcio,https://www.transfermarkt.com/kingstone-mutandwa/profil/spieler/1111663,,,,,,,,serie_a
+#27 Joseph Liteta,Cagliari Calcio,https://www.transfermarkt.com/joseph-liteta/profil/spieler/1134304,,,,,,,,serie_a
+Zito Luvumbo,Cagliari Calcio,https://www.transfermarkt.com/zito-luvumbo/profil/spieler/666547,,,,,,,,serie_a
+#10 Gianluca Gaetano,Cagliari Calcio,https://www.transfermarkt.com/gianluca-gaetano/profil/spieler/358008,,,,,,,,serie_a
+Velizar-Iliya Iliev,Cagliari Calcio,https://www.transfermarkt.com/velizar-iliya-iliev/profil/spieler/927933,,,,,,,,serie_a
+Sebastiano Di Paolo,Cagliari Calcio,https://www.transfermarkt.com/sebastiano-di-paolo/profil/spieler/967814,,,,,,,,serie_a
+Alessandro Vinciguerra,Cagliari Calcio,https://www.transfermarkt.com/alessandro-vinciguerra/profil/spieler/885228,,,,,,,,serie_a
+#97 Sebastiano Esposito,Cagliari Calcio,https://www.transfermarkt.com/sebastiano-esposito/profil/spieler/538918,,,,,,,,serie_a
+#12 Alen Sherri,Cagliari Calcio,https://www.transfermarkt.com/alen-sherri/profil/spieler/304144,,,,,,,,serie_a
+Alessandro Romano,Cagliari Calcio,https://www.transfermarkt.com/alessandro-romano/profil/spieler/911224,,,,,,,,serie_a
+#1 Elia Caprile,Cagliari Calcio,https://www.transfermarkt.com/elia-caprile/profil/spieler/421873,,,,,,,,serie_a
+#24 Giuseppe Ciocci,Cagliari Calcio,https://www.transfermarkt.com/giuseppe-ciocci/profil/spieler/535740,,,,,,,,serie_a
+#26 Yerry Mina,Cagliari Calcio,https://www.transfermarkt.com/yerry-mina/profil/spieler/289446,,,,,,,,serie_a
+#28 Gabriele Zappa,Cagliari Calcio,https://www.transfermarkt.com/gabriele-zappa/profil/spieler/392569,,,,,,,,serie_a
+Demi Akarakiri,Cagliari Calcio,https://www.transfermarkt.com/demi-akarakiri/profil/spieler/1078164,,,,,,,,serie_a
+#17 Mattia Felici,Cagliari Calcio,https://www.transfermarkt.com/mattia-felici/profil/spieler/600041,,,,,,,,serie_a
+#15 Juan Rodríguez,Cagliari Calcio,https://www.transfermarkt.com/juan-rodriguez/profil/spieler/1228231,,,,,,,,serie_a
+Davide Veroli,Cagliari Calcio,https://www.transfermarkt.com/davide-veroli/profil/spieler/705097,,,,,,,,serie_a
+#8 Michel Adopo,Cagliari Calcio,https://www.transfermarkt.com/michel-adopo/profil/spieler/564305,,,,,,,,serie_a
+#91 Duván Zapata,Torino FC,https://www.transfermarkt.com/duvan-zapata/profil/spieler/73794,,,,,,,,serie_a
+Pietro Pellegri,Torino FC,https://www.transfermarkt.com/pietro-pellegri/profil/spieler/364133,,,,,,,,serie_a
+#7 Zakaria Aboukhlal,Torino FC,https://www.transfermarkt.com/zakaria-aboukhlal/profil/spieler/393238,,,,,,,,serie_a
+#1 Alberto Paleari,Torino FC,https://www.transfermarkt.com/alberto-paleari/profil/spieler/163048,,,,,,,,serie_a
+#83 Sergiu Perciun,Torino FC,https://www.transfermarkt.com/sergiu-perciun/profil/spieler/980632,,,,,,,,serie_a
+#81 Franco Israel,Torino FC,https://www.transfermarkt.com/franco-israel/profil/spieler/492319,,,,,,,,serie_a
+#6 Emirhan İlkhan,Torino FC,https://www.transfermarkt.com/emirhan-ilkhan/profil/spieler/743091,,,,,,,,serie_a
+Alessandro Dellavalle,Torino FC,https://www.transfermarkt.com/alessandro-dellavalle/profil/spieler/704825,,,,,,,,serie_a
+Alessio Cacciamani,Torino FC,https://www.transfermarkt.com/alessio-cacciamani/profil/spieler/1188619,,,,,,,,serie_a
+#17 Sandro Kulenović,Torino FC,https://www.transfermarkt.com/sandro-kulenovic/profil/spieler/357778,,,,,,,,serie_a
+#16 Marcus Pedersen,Torino FC,https://www.transfermarkt.com/marcus-pedersen/profil/spieler/583404,,,,,,,,serie_a
+#10 Nikola Vlašić,Torino FC,https://www.transfermarkt.com/nikola-vlasic/profil/spieler/293200,,,,,,,,serie_a
+#8 Ivan Ilić,Torino FC,https://www.transfermarkt.com/ivan-ilic/profil/spieler/470794,,,,,,,,serie_a
+#34 Cristiano Biraghi,Torino FC,https://www.transfermarkt.com/cristiano-biraghi/profil/spieler/124555,,,,,,,,serie_a
+#66 Gvidas Gineitis,Torino FC,https://www.transfermarkt.com/gvidas-gineitis/profil/spieler/798929,,,,,,,,serie_a
+#44 Ardian Ismajli,Torino FC,https://www.transfermarkt.com/ardian-ismajli/profil/spieler/435228,,,,,,,,serie_a
+#92 Alieu Njie,Torino FC,https://www.transfermarkt.com/alieu-njie/profil/spieler/934527,,,,,,,,serie_a
+#23 Saúl Coco,Torino FC,https://www.transfermarkt.com/saul-coco/profil/spieler/588426,,,,,,,,serie_a
+#19 Ché Adams,Torino FC,https://www.transfermarkt.com/che-adams/profil/spieler/346779,,,,,,,,serie_a
+#14 Tino Anjorin,Torino FC,https://www.transfermarkt.com/tino-anjorin/profil/spieler/433181,,,,,,,,serie_a
+Ali Dembélé,Torino FC,https://www.transfermarkt.com/ali-dembele/profil/spieler/1004344,,,,,,,,serie_a
+Aaron Ciammaglichella,Torino FC,https://www.transfermarkt.com/aaron-ciammaglichella/profil/spieler/724108,,,,,,,,serie_a
+#99 Lapo Siviero,Torino FC,https://www.transfermarkt.com/lapo-siviero/profil/spieler/942103,,,,,,,,serie_a
+#18 Giovanni Simeone,Torino FC,https://www.transfermarkt.com/giovanni-simeone/profil/spieler/282388,,,,,,,,serie_a
+Marco Dalla Vecchia,Torino FC,https://www.transfermarkt.com/marco-dalla-vecchia/profil/spieler/879868,,,,,,,,serie_a
+#22 Cesare Casadei,Torino FC,https://www.transfermarkt.com/cesare-casadei/profil/spieler/622380,,,,,,,,serie_a
+#1 Filip Stanković,Venezia FC,https://www.transfermarkt.com/filip-stankovic/profil/spieler/552223,,,,,,,,serie_a
+#16 Michael Venturi,Venezia FC,https://www.transfermarkt.com/michael-venturi/profil/spieler/441611,,,,,,,,serie_a
+#23 Matteo Grandi,Venezia FC,https://www.transfermarkt.com/matteo-grandi/profil/spieler/155038,,,,,,,,serie_a
+Lorenzo Berardi,Venezia FC,https://www.transfermarkt.com/lorenzo-berardi/profil/spieler/1130743,,,,,,,,serie_a
+#11 Marko Farji,Venezia FC,https://www.transfermarkt.com/marko-farji/profil/spieler/663153,,,,,,,,serie_a
+#6 Gianluca Busio,Venezia FC,https://www.transfermarkt.com/gianluca-busio/profil/spieler/504209,,,,,,,,serie_a
+#4 Bartol Franjic,Venezia FC,https://www.transfermarkt.com/bartol-franjic/profil/spieler/370998,,,,,,,,serie_a
+#20 Richie Sagrado,Venezia FC,https://www.transfermarkt.com/richie-sagrado/profil/spieler/655009,,,,,,,,serie_a
+Mattia Compagnon,Venezia FC,https://www.transfermarkt.com/mattia-compagnon/profil/spieler/537509,,,,,,,,serie_a
+#28 Matteo Dagasso,Venezia FC,https://www.transfermarkt.com/matteo-dagasso/profil/spieler/744621,,,,,,,,serie_a
+#80 Antonio Casas,Venezia FC,https://www.transfermarkt.com/antonio-casas/profil/spieler/537767,,,,,,,,serie_a
+Lamine Fanne,Venezia FC,https://www.transfermarkt.com/lamine-fanne/profil/spieler/1126888,,,,,,,,serie_a
+#33 Marin Šverko,Venezia FC,https://www.transfermarkt.com/marin-sverko/profil/spieler/282169,,,,,,,,serie_a
+Armel Bella-Kotchap,Venezia FC,https://www.transfermarkt.com/armel-bella-kotchap/profil/spieler/467563,,,,,,,,serie_a
+#3 Joël Schingtienne,Venezia FC,https://www.transfermarkt.com/joel-schingtienne/profil/spieler/707809,,,,,,,,serie_a
+Thierry Correia,Venezia FC,https://www.transfermarkt.com/thierry-correia/profil/spieler/367466,,,,,,,,serie_a
+#5 Ridgeciano Haps,Venezia FC,https://www.transfermarkt.com/ridgeciano-haps/profil/spieler/228444,,,,,,,,serie_a
+Alvin Okoro,Venezia FC,https://www.transfermarkt.com/alvin-okoro/profil/spieler/816861,,,,,,,,serie_a
+Giovanni Di Renzo,Venezia FC,https://www.transfermarkt.com/giovanni-di-renzo/profil/spieler/731510,,,,,,,,serie_a
+Junior Ligue,Venezia FC,https://www.transfermarkt.com/junior-ligue/profil/spieler/862744,,,,,,,,serie_a
+#71 Kike Pérez,Venezia FC,https://www.transfermarkt.com/kike-perez/profil/spieler/527698,,,,,,,,serie_a
+#37 Emil Bohinen,Venezia FC,https://www.transfermarkt.com/emil-bohinen/profil/spieler/406806,,,,,,,,serie_a
+Cheick Condé,Venezia FC,https://www.transfermarkt.com/cheick-conde/profil/spieler/698560,,,,,,,,serie_a
+#22 Alessandro Plizzari,Venezia FC,https://www.transfermarkt.com/alessandro-plizzari/profil/spieler/357991,,,,,,,,serie_a
+Thórir Jóhann Helgason,Venezia FC,https://www.transfermarkt.com/thorir-johann-helgason/profil/spieler/488996,,,,,,,,serie_a
+#32 Alfred Duncan,Venezia FC,https://www.transfermarkt.com/alfred-duncan/profil/spieler/184894,,,,,,,,serie_a
+Giorgio Altare,Venezia FC,https://www.transfermarkt.com/giorgio-altare/profil/spieler/354909,,,,,,,,serie_a
+#18 Antoine Hainaut,Venezia FC,https://www.transfermarkt.com/antoine-hainaut/profil/spieler/917375,,,,,,,,serie_a
+Saad El Haddad,Venezia FC,https://www.transfermarkt.com/saad-el-haddad/profil/spieler/936684,,,,,,,,serie_a
+#19 Bjarki Bjarkason,Venezia FC,https://www.transfermarkt.com/bjarki-bjarkason/profil/spieler/566613,,,,,,,,serie_a
+#2 Seid Korac,Venezia FC,https://www.transfermarkt.com/seid-korac/profil/spieler/490573,,,,,,,,serie_a
+Toma Bašić,Venezia FC,https://www.transfermarkt.com/toma-basic/profil/spieler/334835,,,,,,,,serie_a
+#48 Ahmed Sidibé,Venezia FC,https://www.transfermarkt.com/ahmed-sidibe/profil/spieler/808477,,,,,,,,serie_a
+#9 Andrea Adorante,Venezia FC,https://www.transfermarkt.com/andrea-adorante/profil/spieler/364206,,,,,,,,serie_a
+Kevin Cannavò,Venezia FC,https://www.transfermarkt.com/kevin-cannavo/profil/spieler/458816,,,,,,,,serie_a
+Edoardo Mariani,Venezia FC,https://www.transfermarkt.com/edoardo-mariani/profil/spieler/1370789,,,,,,,,serie_a
+#10 John Yeboah,Venezia FC,https://www.transfermarkt.com/john-yeboah/profil/spieler/439914,,,,,,,,serie_a
+Simone Panada,Venezia FC,https://www.transfermarkt.com/simone-panada/profil/spieler/487836,,,,,,,,serie_a
+#29 Lion Lauberbach,Venezia FC,https://www.transfermarkt.com/lion-lauberbach/profil/spieler/307800,,,,,,,,serie_a
+Gaetano Oristanio,Venezia FC,https://www.transfermarkt.com/gaetano-oristanio/profil/spieler/613393,,,,,,,,serie_a
+#24 Nunzio Lella,Venezia FC,https://www.transfermarkt.com/nunzio-lella/profil/spieler/459945,,,,,,,,serie_a
+Daniel Fila,Venezia FC,https://www.transfermarkt.com/daniel-fila/profil/spieler/666268,,,,,,,,serie_a
+Kornel Lisman,Venezia FC,https://www.transfermarkt.com/kornel-lisman/profil/spieler/1148082,,,,,,,,serie_a
+#18 Gaby Jean,US Lecce,https://www.transfermarkt.com/gaby-jean/profil/spieler/805886,,,,,,,,serie_a
+#30 Wladimiro Falcone,US Lecce,https://www.transfermarkt.com/wladimiro-falcone/profil/spieler/238537,,,,,,,,serie_a
+#8 Sadik Fofana,US Lecce,https://www.transfermarkt.com/sadik-fofana/profil/spieler/644613,,,,,,,,serie_a
+#9 Nikola Stulic,US Lecce,https://www.transfermarkt.com/nikola-stulic/profil/spieler/595650,,,,,,,,serie_a
+Marco Delle Monache,US Lecce,https://www.transfermarkt.com/marco-delle-monache/profil/spieler/899543,,,,,,,,serie_a
+Olaf Gorter,US Lecce,https://www.transfermarkt.com/olaf-gorter/profil/spieler/748679,,,,,,,,serie_a
+Youssef Maleh,US Lecce,https://www.transfermarkt.com/youssef-maleh/profil/spieler/324377,,,,,,,,serie_a
+#25 Antonino Gallo,US Lecce,https://www.transfermarkt.com/antonino-gallo/profil/spieler/392516,,,,,,,,serie_a
+Niko Kovač,US Lecce,https://www.transfermarkt.com/niko-kovac/profil/spieler/866607,,,,,,,,serie_a
+Milos Jovic,US Lecce,https://www.transfermarkt.com/milos-jovic/profil/spieler/943473,,,,,,,,serie_a
+#3 Corrie Ndaba,US Lecce,https://www.transfermarkt.com/corrie-ndaba/profil/spieler/433329,,,,,,,,serie_a
+#16 Omri Gandelman,US Lecce,https://www.transfermarkt.com/omri-gandelman/profil/spieler/780548,,,,,,,,serie_a
+Christ-Owen Kouassi,US Lecce,https://www.transfermarkt.com/christ-owen-kouassi/profil/spieler/1057563,,,,,,,,serie_a
+#10 Medon Berisha,US Lecce,https://www.transfermarkt.com/medon-berisha/profil/spieler/583046,,,,,,,,serie_a
+Rareș Burnete,US Lecce,https://www.transfermarkt.com/rares-burnete/profil/spieler/731525,,,,,,,,serie_a
+#29 Lassana Coulibaly,US Lecce,https://www.transfermarkt.com/lassana-coulibaly/profil/spieler/386552,,,,,,,,serie_a
+Marlon Ubani,US Lecce,https://www.transfermarkt.com/marlon-ubani/profil/spieler/745595,,,,,,,,serie_a
+Sebastian Esposito,US Lecce,https://www.transfermarkt.com/sebastian-esposito/profil/spieler/1118086,,,,,,,,serie_a
+Mohamed Kaba,US Lecce,https://www.transfermarkt.com/mohamed-kaba/profil/spieler/911328,,,,,,,,serie_a
+#50 Santiago Pierotti,US Lecce,https://www.transfermarkt.com/santiago-pierotti/profil/spieler/674806,,,,,,,,serie_a
+#5 Jamil Siebert,US Lecce,https://www.transfermarkt.com/jamil-siebert/profil/spieler/604113,,,,,,,,serie_a
+#11 Konan N’Dri,US Lecce,https://www.transfermarkt.com/konan-ndri/profil/spieler/649490,,,,,,,,serie_a
+#32 Jasper Samooja,US Lecce,https://www.transfermarkt.com/jasper-samooja/profil/spieler/712911,,,,,,,,serie_a
+#6 Álex Sala,US Lecce,https://www.transfermarkt.com/alex-sala/profil/spieler/582664,,,,,,,,serie_a
+#36 Filip Marchwinski,US Lecce,https://www.transfermarkt.com/filip-marchwinski/profil/spieler/555106,,,,,,,,serie_a
+#17 Danilo Veiga,US Lecce,https://www.transfermarkt.com/danilo-veiga/profil/spieler/728485,,,,,,,,serie_a
+#13 Matías Pérez,US Lecce,https://www.transfermarkt.com/matias-perez/profil/spieler/1175410,,,,,,,,serie_a
+#1 Christian Früchtl,US Lecce,https://www.transfermarkt.com/christian-fruchtl/profil/spieler/336307,,,,,,,,serie_a
+Vernon Addo,US Lecce,https://www.transfermarkt.com/vernon-addo/profil/spieler/1017950,,,,,,,,serie_a
+Alexandru Borbei,US Lecce,https://www.transfermarkt.com/alexandru-borbei/profil/spieler/667640,,,,,,,,serie_a
+#19 Lameck Banda,US Lecce,https://www.transfermarkt.com/lameck-banda/profil/spieler/545538,,,,,,,,serie_a
+#44 Tiago Gabriel,US Lecce,https://www.transfermarkt.com/tiago-gabriel/profil/spieler/1112449,,,,,,,,serie_a
+#4 Gaspar,US Lecce,https://www.transfermarkt.com/gaspar/profil/spieler/836441,,,,,,,,serie_a
+Ed McJannet,US Lecce,https://www.transfermarkt.com/ed-mcjannet/profil/spieler/802243,,,,,,,,serie_a
+#79 Oumar Ngom,US Lecce,https://www.transfermarkt.com/oumar-ngom/profil/spieler/980575,,,,,,,,serie_a
+#20 Ylber Ramadani,US Lecce,https://www.transfermarkt.com/ylber-ramadani/profil/spieler/442703,,,,,,,,serie_a
+#32 Matteo Pessina,AC Monza,https://www.transfermarkt.com/matteo-pessina/profil/spieler/332179,,,,,,,,serie_a
+#47 Dany Mota,AC Monza,https://www.transfermarkt.com/dany-mota/profil/spieler/347253,,,,,,,,serie_a
+#17 Keita Baldé,AC Monza,https://www.transfermarkt.com/keita-balde/profil/spieler/238752,,,,,,,,serie_a
+#27 Samuele Capolupo,AC Monza,https://www.transfermarkt.com/samuele-capolupo/profil/spieler/1049862,,,,,,,,serie_a
+#6 Valentin Antov,AC Monza,https://www.transfermarkt.com/valentin-antov/profil/spieler/227347,,,,,,,,serie_a
+#13 Luca Ravanelli,AC Monza,https://www.transfermarkt.com/luca-ravanelli/profil/spieler/312341,,,,,,,,serie_a
+#14 Pedro Obiang,AC Monza,https://www.transfermarkt.com/pedro-obiang/profil/spieler/101213,,,,,,,,serie_a
+#20 Demba Thiam,AC Monza,https://www.transfermarkt.com/demba-thiam/profil/spieler/435406,,,,,,,,serie_a
+#21 Leonardo Colombo,AC Monza,https://www.transfermarkt.com/leonardo-colombo/profil/spieler/891869,,,,,,,,serie_a
+#8 Hernani,AC Monza,https://www.transfermarkt.com/hernani/profil/spieler/181768,,,,,,,,serie_a
+#43 Aljaz Strajnar,AC Monza,https://www.transfermarkt.com/aljaz-strajnar/profil/spieler/1009618,,,,,,,,serie_a
+#2 Arvid Brorsson,AC Monza,https://www.transfermarkt.com/arvid-brorsson/profil/spieler/381706,,,,,,,,serie_a
+Lorenzo Lucchesi,AC Monza,https://www.transfermarkt.com/lorenzo-lucchesi/profil/spieler/567454,,,,,,,,serie_a
+#1 Semuel Pizzignacco,AC Monza,https://www.transfermarkt.com/semuel-pizzignacco/profil/spieler/537171,,,,,,,,serie_a
+#11 Omari Forson,AC Monza,https://www.transfermarkt.com/omari-forson/profil/spieler/670845,,,,,,,,serie_a
+Kevin Martins,AC Monza,https://www.transfermarkt.com/kevin-martins/profil/spieler/724069,,,,,,,,serie_a
+#37 Andrea Petagna,AC Monza,https://www.transfermarkt.com/andrea-petagna/profil/spieler/199258,,,,,,,,serie_a
+#23 Nicolas Galazzi,AC Monza,https://www.transfermarkt.com/nicolas-galazzi/profil/spieler/524428,,,,,,,,serie_a
+#19 Samuele Birindelli,AC Monza,https://www.transfermarkt.com/samuele-birindelli/profil/spieler/461019,,,,,,,,serie_a
+Patrick Cutrone,AC Monza,https://www.transfermarkt.com/patrick-cutrone/profil/spieler/265078,,,,,,,,serie_a
+Tommaso Ciardi,AC Monza,https://www.transfermarkt.com/tommaso-ciardi/profil/spieler/1032778,,,,,,,,serie_a
+Alessandro Berretta,AC Monza,https://www.transfermarkt.com/alessandro-berretta/profil/spieler/898356,,,,,,,,serie_a
+#15 Filippo Delli Carri,AC Monza,https://www.transfermarkt.com/filippo-delli-carri/profil/spieler/393904,,,,,,,,serie_a
+Solomon Loubao,AC Monza,https://www.transfermarkt.com/solomon-loubao/profil/spieler/1144614,,,,,,,,serie_a
+Foe Ondoa,AC Monza,https://www.transfermarkt.com/foe-ondoa/profil/spieler/1143375,,,,,,,,serie_a
+#7 Paulo Azzi,AC Monza,https://www.transfermarkt.com/paulo-azzi/profil/spieler/310527,,,,,,,,serie_a
+#44 Andrea Carboni,AC Monza,https://www.transfermarkt.com/andrea-carboni/profil/spieler/481834,,,,,,,,serie_a
+#24 Adam Bakoune,AC Monza,https://www.transfermarkt.com/adam-bakoune/profil/spieler/1010150,,,,,,,,serie_a
+#26 Patrick Ciurria,AC Monza,https://www.transfermarkt.com/patrick-ciurria/profil/spieler/255838,,,,,,,,serie_a
+#28 Andrea Colpani,AC Monza,https://www.transfermarkt.com/andrea-colpani/profil/spieler/392959,,,,,,,,serie_a
+#21 Jérémy Oyono,Frosinone Calcio,https://www.transfermarkt.com/jeremy-oyono/profil/spieler/917376,,,,,,,,serie_a
+#20 Anthony Oyono,Frosinone Calcio,https://www.transfermarkt.com/anthony-oyono/profil/spieler/804812,,,,,,,,serie_a
+#6 Jacopo Gelli,Frosinone Calcio,https://www.transfermarkt.com/jacopo-gelli/profil/spieler/534081,,,,,,,,serie_a
+#22 Lorenzo Palmisani,Frosinone Calcio,https://www.transfermarkt.com/lorenzo-palmisani/profil/spieler/705355,,,,,,,,serie_a
+#19 Niccolò Corrado,Frosinone Calcio,https://www.transfermarkt.com/niccolo-corrado/profil/spieler/444662,,,,,,,,serie_a
+#18 Filippo Grosso,Frosinone Calcio,https://www.transfermarkt.com/filippo-grosso/profil/spieler/1049596,,,,,,,,serie_a
+#11 Lorenzo Gori,Frosinone Calcio,https://www.transfermarkt.com/lorenzo-gori/profil/spieler/820636,,,,,,,,serie_a
+#99 Kevin Barcella,Frosinone Calcio,https://www.transfermarkt.com/kevin-barcella/profil/spieler/1051737,,,,,,,,serie_a
+#24 Abdoulie Ndow,Frosinone Calcio,https://www.transfermarkt.com/abdoulie-ndow/profil/spieler/1225943,,,,,,,,serie_a
+Ben Lhassine Kone,Frosinone Calcio,https://www.transfermarkt.com/ben-lhassine-kone/profil/spieler/522681,,,,,,,,serie_a
+#79 Gabriele Bracaglia,Frosinone Calcio,https://www.transfermarkt.com/gabriele-bracaglia/profil/spieler/571600,,,,,,,,serie_a
+#10 Francesco Gelli,Frosinone Calcio,https://www.transfermarkt.com/francesco-gelli/profil/spieler/337811,,,,,,,,serie_a
+#8 Ilias Koutsoupias,Frosinone Calcio,https://www.transfermarkt.com/ilias-koutsoupias/profil/spieler/534161,,,,,,,,serie_a
+#16 Matteo Cichella,Frosinone Calcio,https://www.transfermarkt.com/matteo-cichella/profil/spieler/927905,,,,,,,,serie_a
+#7 Farès Ghedjemis,Frosinone Calcio,https://www.transfermarkt.com/fares-ghedjemis/profil/spieler/888738,,,,,,,,serie_a
+#30 Ilario Monterisi,Frosinone Calcio,https://www.transfermarkt.com/ilario-monterisi/profil/spieler/550116,,,,,,,,serie_a
+Giacomo Calò,Frosinone Calcio,https://www.transfermarkt.com/giacomo-calo/profil/spieler/301235,,,,,,,,serie_a
+#12 Eldin Lolic,Frosinone Calcio,https://www.transfermarkt.com/eldin-lolic/profil/spieler/740517,,,,,,,,serie_a
+#17 Giorgi Kvernadze,Frosinone Calcio,https://www.transfermarkt.com/giorgi-kvernadze/profil/spieler/412758,,,,,,,,serie_a

@@ -2,6 +2,7 @@ from playwright.sync_api import sync_playwright
 from urllib.parse import urljoin
 import pandas as pd
 import time
+import os
 
 BASE_URL = "https://www.transfermarkt.com"
 
@@ -97,46 +98,55 @@ def extract_players_from_club(page, club_name, club_url):
 
 
 def main():
-
-    clubs_df = pd.read_csv("scraper/output/clubs.csv")
-
-    all_players = []
+    # The same 4 leagues we defined earlier
+    LEAGUES = ["premier_league", "la_liga", "bundesliga", "serie_a"]
+    all_leagues_players = []
 
     with sync_playwright() as p:
-
         browser = p.chromium.launch(headless=False, slow_mo=50)
         page = browser.new_page()
 
-        for idx, row in clubs_df.iterrows():
+        # Loop through each league
+        for league_name in LEAGUES:
+            clubs_file = f"scraper/output/{league_name}_clubs.csv"
 
-            club_name = row["club"]
-            club_url = row["url"]
+            if not os.path.exists(clubs_file):
+                print(f"⚠️ {clubs_file} not found. Skipping {league_name}.")
+                continue
 
-            player_urls = extract_players_from_club(page, club_name, club_url)
+            print(f"\n🏟️ Starting league: {league_name}")
+            clubs_df = pd.read_csv(clubs_file)
+            league_players = []
 
-            for i, player_url in enumerate(player_urls):
+            for idx, row in clubs_df.iterrows():
+                club_name = row["club"]
+                club_url = row["url"]
 
-                print(f"   ➜ {club_name} | {i+1}/{len(player_urls)}")
+                player_urls = extract_players_from_club(page, club_name, club_url)
 
-                data = extract_player(page, player_url, club_name)
+                for i, player_url in enumerate(player_urls):
+                    print(f" ➜ {club_name} | {i + 1}/{len(player_urls)}")
+                    data = extract_player(page, player_url, club_name)
+                    if data:
+                        # Add a column so you know which league the player is from!
+                        data["league"] = league_name
+                        league_players.append(data)
+                    time.sleep(0.5)
 
-                if data:
-                    all_players.append(data)
+            # Save individual league file
+            df_league = pd.DataFrame(league_players)
+            df_league.to_csv(f"scraper/output/{league_name}_players.csv", index=False, encoding="utf-8")
+            print(f"✅ Saved {len(df_league)} players for {league_name}")
 
-                time.sleep(0.5)
+            # Add to our master list
+            all_leagues_players.extend(league_players)
 
         browser.close()
 
-    df = pd.DataFrame(all_players)
-
-    df.to_csv(
-        "scraper/output/premier_league_players.csv",
-        index=False,
-        encoding="utf-8"
-    )
-
-    print("\n🎉 DONE")
-    print(f"Total players scraped: {len(df)}")
+    # Save a combined file for all leagues
+    df_all = pd.DataFrame(all_leagues_players)
+    df_all.to_csv("scraper/output/all_leagues_players.csv", index=False, encoding="utf-8")
+    print(f"\n🎉 DONE! Total players scraped across all leagues: {len(df_all)}")
 
 
 if __name__ == "__main__":

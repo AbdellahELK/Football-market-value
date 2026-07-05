@@ -1,0 +1,519 @@
+name,club,url,age,nationality,height,position,preferred_foot,contract_until,market_value,league
+#10 Kylian Mbappé,Real Madrid,https://www.transfermarkt.com/kylian-mbappe/profil/spieler/342229,,,,,,,,la_liga
+#22 Antonio Rüdiger,Real Madrid,https://www.transfermarkt.com/antonio-rudiger/profil/spieler/86202,,,,,,,,la_liga
+#12 Trent Alexander-Arnold,Real Madrid,https://www.transfermarkt.com/trent-alexander-arnold/profil/spieler/314353,,,,,,,,la_liga
+#23 Ferland Mendy,Real Madrid,https://www.transfermarkt.com/ferland-mendy/profil/spieler/291417,,,,,,,,la_liga
+#6 Eduardo Camavinga,Real Madrid,https://www.transfermarkt.com/eduardo-camavinga/profil/spieler/640428,,,,,,,,la_liga
+#1 Fran González,Real Madrid,https://www.transfermarkt.com/fran-gonzalez/profil/spieler/1055220,,,,,,,,la_liga
+#18 Álvaro Carreras,Real Madrid,https://www.transfermarkt.com/alvaro-carreras/profil/spieler/811778,,,,,,,,la_liga
+#7 Vinicius Junior,Real Madrid,https://www.transfermarkt.com/vinicius-junior/profil/spieler/371998,,,,,,,,la_liga
+Bernardo Silva,Real Madrid,https://www.transfermarkt.com/bernardo-silva/profil/spieler/241641,,,,,,,,la_liga
+#5 Jude Bellingham,Real Madrid,https://www.transfermarkt.com/jude-bellingham/profil/spieler/581678,,,,,,,,la_liga
+#13 Andriy Lunin,Real Madrid,https://www.transfermarkt.com/andriy-lunin/profil/spieler/404839,,,,,,,,la_liga
+#15 Arda Güler,Real Madrid,https://www.transfermarkt.com/arda-guler/profil/spieler/861410,,,,,,,,la_liga
+#3 Éder Militão,Real Madrid,https://www.transfermarkt.com/eder-militao/profil/spieler/401530,,,,,,,,la_liga
+#8 Federico Valverde,Real Madrid,https://www.transfermarkt.com/federico-valverde/profil/spieler/369081,,,,,,,,la_liga
+#8 Manuel Ángel,Real Madrid,https://www.transfermarkt.com/manuel-angel/profil/spieler/646824,,,,,,,,la_liga
+#45 Thiago Pitarch,Real Madrid,https://www.transfermarkt.com/thiago-pitarch/profil/spieler/1375227,,,,,,,,la_liga
+#30 Franco Mastantuono,Real Madrid,https://www.transfermarkt.com/franco-mastantuono/profil/spieler/1057316,,,,,,,,la_liga
+Marc Cucurella,Real Madrid,https://www.transfermarkt.com/marc-cucurella/profil/spieler/284857,,,,,,,,la_liga
+#14 Jorge Cestero,Real Madrid,https://www.transfermarkt.com/jorge-cestero/profil/spieler/1186235,,,,,,,,la_liga
+#1 Thibaut Courtois,Real Madrid,https://www.transfermarkt.com/thibaut-courtois/profil/spieler/108390,,,,,,,,la_liga
+Endrick,Real Madrid,https://www.transfermarkt.com/endrick/profil/spieler/971570,,,,,,,,la_liga
+Ibrahima Konaté,Real Madrid,https://www.transfermarkt.com/ibrahima-konate/profil/spieler/357119,,,,,,,,la_liga
+#10 César Palacios,Real Madrid,https://www.transfermarkt.com/cesar-palacios/profil/spieler/948272,,,,,,,,la_liga
+#11 Rodrygo,Real Madrid,https://www.transfermarkt.com/rodrygo/profil/spieler/412363,,,,,,,,la_liga
+#16 Gonzalo García,Real Madrid,https://www.transfermarkt.com/gonzalo-garcia/profil/spieler/935230,,,,,,,,la_liga
+#24 Dean Huijsen,Real Madrid,https://www.transfermarkt.com/dean-huijsen/profil/spieler/890290,,,,,,,,la_liga
+#17 Raúl Asencio,Real Madrid,https://www.transfermarkt.com/raul-asencio/profil/spieler/935245,,,,,,,,la_liga
+#21 Brahim Díaz,Real Madrid,https://www.transfermarkt.com/brahim-diaz/profil/spieler/314678,,,,,,,,la_liga
+#14 Aurélien Tchouaméni,Real Madrid,https://www.transfermarkt.com/aurelien-tchouameni/profil/spieler/413112,,,,,,,,la_liga
+#20 Fran García,Real Madrid,https://www.transfermarkt.com/fran-garcia/profil/spieler/341264,,,,,,,,la_liga
+Denzel Dumfries,Real Madrid,https://www.transfermarkt.com/denzel-dumfries/profil/spieler/321528,,,,,,,,la_liga
+#16 Fermín López,FC Barcelona,https://www.transfermarkt.com/fermin-lopez/profil/spieler/636703,,,,,,,,la_liga
+Áron Yaakobishvili,FC Barcelona,https://www.transfermarkt.com/aron-yaakobishvili/profil/spieler/938145,,,,,,,,la_liga
+#10 Lamine Yamal,FC Barcelona,https://www.transfermarkt.com/lamine-yamal/profil/spieler/937958,,,,,,,,la_liga
+#15 Andreas Christensen,FC Barcelona,https://www.transfermarkt.com/andreas-christensen/profil/spieler/196948,,,,,,,,la_liga
+Toni Fernández,FC Barcelona,https://www.transfermarkt.com/toni-fernandez/profil/spieler/1066206,,,,,,,,la_liga
+Marc-André ter Stegen,FC Barcelona,https://www.transfermarkt.com/marc-andre-ter-stegen/profil/spieler/74857,,,,,,,,la_liga
+#25 Wojciech Szczesny,FC Barcelona,https://www.transfermarkt.com/wojciech-szczesny/profil/spieler/44058,,,,,,,,la_liga
+#21 Frenkie de Jong,FC Barcelona,https://www.transfermarkt.com/frenkie-de-jong/profil/spieler/326330,,,,,,,,la_liga
+#4 Ronald Araujo,FC Barcelona,https://www.transfermarkt.com/ronald-araujo/profil/spieler/480267,,,,,,,,la_liga
+#19 Roony Bardghji,FC Barcelona,https://www.transfermarkt.com/roony-bardghji/profil/spieler/792331,,,,,,,,la_liga
+#18 Gerard Martín,FC Barcelona,https://www.transfermarkt.com/gerard-martin/profil/spieler/705395,,,,,,,,la_liga
+#20 Dani Olmo,FC Barcelona,https://www.transfermarkt.com/dani-olmo/profil/spieler/293385,,,,,,,,la_liga
+#5 Pau Cubarsí,FC Barcelona,https://www.transfermarkt.com/pau-cubarsi/profil/spieler/962110,,,,,,,,la_liga
+Anthony Gordon,FC Barcelona,https://www.transfermarkt.com/anthony-gordon/profil/spieler/503733,,,,,,,,la_liga
+#7 Ferran Torres,FC Barcelona,https://www.transfermarkt.com/ferran-torres/profil/spieler/398184,,,,,,,,la_liga
+Álvaro Cortés,FC Barcelona,https://www.transfermarkt.com/alvaro-cortes/profil/spieler/924610,,,,,,,,la_liga
+#6 Gavi,FC Barcelona,https://www.transfermarkt.com/gavi/profil/spieler/646740,,,,,,,,la_liga
+#3 Alejandro Balde,FC Barcelona,https://www.transfermarkt.com/alejandro-balde/profil/spieler/636688,,,,,,,,la_liga
+#22 Marc Bernal,FC Barcelona,https://www.transfermarkt.com/marc-bernal/profil/spieler/1018920,,,,,,,,la_liga
+Héctor Fort,FC Barcelona,https://www.transfermarkt.com/hector-fort/profil/spieler/937955,,,,,,,,la_liga
+#11 Raphinha,FC Barcelona,https://www.transfermarkt.com/raphinha/profil/spieler/411295,,,,,,,,la_liga
+Xavi Espart,FC Barcelona,https://www.transfermarkt.com/xavi-espart/profil/spieler/1018912,,,,,,,,la_liga
+#8 Pedri,FC Barcelona,https://www.transfermarkt.com/pedri/profil/spieler/683840,,,,,,,,la_liga
+#24 Eric García,FC Barcelona,https://www.transfermarkt.com/eric-garcia/profil/spieler/466794,,,,,,,,la_liga
+#17 Marc Casadó,FC Barcelona,https://www.transfermarkt.com/marc-casado/profil/spieler/636695,,,,,,,,la_liga
+Tommy Marqués,FC Barcelona,https://www.transfermarkt.com/tommy-marques/profil/spieler/938156,,,,,,,,la_liga
+#23 Jules Koundé,FC Barcelona,https://www.transfermarkt.com/jules-kounde/profil/spieler/411975,,,,,,,,la_liga
+#13 Joan García,FC Barcelona,https://www.transfermarkt.com/joan-garcia/profil/spieler/561613,,,,,,,,la_liga
+Carlos Martín,Atlético de Madrid,https://www.transfermarkt.com/carlos-martin/profil/spieler/618813,,,,,,,,la_liga
+#3 Matteo Ruggeri,Atlético de Madrid,https://www.transfermarkt.com/matteo-ruggeri/profil/spieler/616631,,,,,,,,la_liga
+#21 Obed Vargas,Atlético de Madrid,https://www.transfermarkt.com/obed-vargas/profil/spieler/889435,,,,,,,,la_liga
+#5 Johnny Cardoso,Atlético de Madrid,https://www.transfermarkt.com/johnny-cardoso/profil/spieler/689505,,,,,,,,la_liga
+#13 Jan Oblak,Atlético de Madrid,https://www.transfermarkt.com/jan-oblak/profil/spieler/121483,,,,,,,,la_liga
+#24 Robin Le Normand,Atlético de Madrid,https://www.transfermarkt.com/robin-le-normand/profil/spieler/351809,,,,,,,,la_liga
+#4 Rodrigo Mendoza,Atlético de Madrid,https://www.transfermarkt.com/rodrigo-mendoza/profil/spieler/961297,,,,,,,,la_liga
+#20 Giuliano Simeone,Atlético de Madrid,https://www.transfermarkt.com/giuliano-simeone/profil/spieler/742201,,,,,,,,la_liga
+#6 Koke,Atlético de Madrid,https://www.transfermarkt.com/koke/profil/spieler/74229,,,,,,,,la_liga
+#14 Marcos Llorente,Atlético de Madrid,https://www.transfermarkt.com/marcos-llorente/profil/spieler/282411,,,,,,,,la_liga
+#2 José María Giménez,Atlético de Madrid,https://www.transfermarkt.com/jose-maria-gimenez/profil/spieler/250845,,,,,,,,la_liga
+Alejandro Grimaldo,Atlético de Madrid,https://www.transfermarkt.com/alejandro-grimaldo/profil/spieler/193082,,,,,,,,la_liga
+#18 Marc Pubill,Atlético de Madrid,https://www.transfermarkt.com/marc-pubill/profil/spieler/844637,,,,,,,,la_liga
+#1 Juan Musso,Atlético de Madrid,https://www.transfermarkt.com/juan-musso/profil/spieler/242359,,,,,,,,la_liga
+#9 Alexander Sørloth,Atlético de Madrid,https://www.transfermarkt.com/alexander-sorloth/profil/spieler/238407,,,,,,,,la_liga
+#8 Pablo Barrios,Atlético de Madrid,https://www.transfermarkt.com/pablo-barrios/profil/spieler/775605,,,,,,,,la_liga
+#19 Julián Alvarez,Atlético de Madrid,https://www.transfermarkt.com/julian-alvarez/profil/spieler/576024,,,,,,,,la_liga
+#7 Antoine Griezmann,Atlético de Madrid,https://www.transfermarkt.com/antoine-griezmann/profil/spieler/125781,,,,,,,,la_liga
+#11 Thiago Almada,Atlético de Madrid,https://www.transfermarkt.com/thiago-almada/profil/spieler/576028,,,,,,,,la_liga
+#22 Ademola Lookman,Atlético de Madrid,https://www.transfermarkt.com/ademola-lookman/profil/spieler/406040,,,,,,,,la_liga
+#16 Nahuel Molina,Atlético de Madrid,https://www.transfermarkt.com/nahuel-molina/profil/spieler/424042,,,,,,,,la_liga
+#10 Álex Baena,Atlético de Madrid,https://www.transfermarkt.com/alex-baena/profil/spieler/548111,,,,,,,,la_liga
+Horațiu Moldovan,Atlético de Madrid,https://www.transfermarkt.com/horatiu-moldovan/profil/spieler/525438,,,,,,,,la_liga
+Thomas Lemar,Atlético de Madrid,https://www.transfermarkt.com/thomas-lemar/profil/spieler/205562,,,,,,,,la_liga
+#17 Dávid Hancko,Atlético de Madrid,https://www.transfermarkt.com/david-hancko/profil/spieler/404418,,,,,,,,la_liga
+#6 Pau Navarro,Villarreal CF,https://www.transfermarkt.com/pau-navarro/profil/spieler/1061336,,,,,,,,la_liga
+Álex Forés,Villarreal CF,https://www.transfermarkt.com/alex-fores/profil/spieler/709380,,,,,,,,la_liga
+#14 Santi Comesaña,Villarreal CF,https://www.transfermarkt.com/santi-comesana/profil/spieler/380598,,,,,,,,la_liga
+#23 Sergi Cardona,Villarreal CF,https://www.transfermarkt.com/sergi-cardona/profil/spieler/678406,,,,,,,,la_liga
+#13 Diego Conde,Villarreal CF,https://www.transfermarkt.com/diego-conde/profil/spieler/341713,,,,,,,,la_liga
+#11 Hugo López,Villarreal CF,https://www.transfermarkt.com/hugo-lopez/profil/spieler/1331450,,,,,,,,la_liga
+#28 Carlos Macià,Villarreal CF,https://www.transfermarkt.com/carlos-macia/profil/spieler/1453066,,,,,,,,la_liga
+#8 Juan Foyth,Villarreal CF,https://www.transfermarkt.com/juan-foyth/profil/spieler/480763,,,,,,,,la_liga
+Carlos Romero,Villarreal CF,https://www.transfermarkt.com/carlos-romero/profil/spieler/709372,,,,,,,,la_liga
+#15 Santiago Mouriño,Villarreal CF,https://www.transfermarkt.com/santiago-mourino/profil/spieler/953901,,,,,,,,la_liga
+#18 Pape Gueye,Villarreal CF,https://www.transfermarkt.com/pape-gueye/profil/spieler/485963,,,,,,,,la_liga
+Ramón Terrats,Villarreal CF,https://www.transfermarkt.com/ramon-terrats/profil/spieler/783396,,,,,,,,la_liga
+#20 Alberto Moleiro,Villarreal CF,https://www.transfermarkt.com/alberto-moleiro/profil/spieler/733576,,,,,,,,la_liga
+#12 Renato Veiga,Villarreal CF,https://www.transfermarkt.com/renato-veiga/profil/spieler/805714,,,,,,,,la_liga
+Thiago Fernández,Villarreal CF,https://www.transfermarkt.com/thiago-fernandez/profil/spieler/1127730,,,,,,,,la_liga
+#7 Gerard Moreno,Villarreal CF,https://www.transfermarkt.com/gerard-moreno/profil/spieler/177467,,,,,,,,la_liga
+#2 Logan Costa,Villarreal CF,https://www.transfermarkt.com/logan-costa/profil/spieler/484988,,,,,,,,la_liga
+#17 Tajon Buchanan,Villarreal CF,https://www.transfermarkt.com/tajon-buchanan/profil/spieler/638793,,,,,,,,la_liga
+#5 Willy Kambwala,Villarreal CF,https://www.transfermarkt.com/willy-kambwala/profil/spieler/780630,,,,,,,,la_liga
+#19 Nicolas Pépé,Villarreal CF,https://www.transfermarkt.com/nicolas-pepe/profil/spieler/343052,,,,,,,,la_liga
+Ilias Akhomach,Villarreal CF,https://www.transfermarkt.com/ilias-akhomach/profil/spieler/709969,,,,,,,,la_liga
+Dani Requena,Villarreal CF,https://www.transfermarkt.com/dani-requena/profil/spieler/945709,,,,,,,,la_liga
+#3 Alex Freeman,Villarreal CF,https://www.transfermarkt.com/alex-freeman/profil/spieler/985806,,,,,,,,la_liga
+#9 Georges Mikautadze,Villarreal CF,https://www.transfermarkt.com/georges-mikautadze/profil/spieler/729814,,,,,,,,la_liga
+#21 Tani Oluwaseyi,Villarreal CF,https://www.transfermarkt.com/tani-oluwaseyi/profil/spieler/972465,,,,,,,,la_liga
+#22 Ayoze Pérez,Villarreal CF,https://www.transfermarkt.com/ayoze-perez/profil/spieler/246968,,,,,,,,la_liga
+#25 Arnau Tenas,Villarreal CF,https://www.transfermarkt.com/arnau-tenas/profil/spieler/466783,,,,,,,,la_liga
+#1 Luiz Júnior,Villarreal CF,https://www.transfermarkt.com/luiz-junior/profil/spieler/712107,,,,,,,,la_liga
+#7 Ander Barrenetxea,Real Sociedad,https://www.transfermarkt.com/ander-barrenetxea/profil/spieler/616369,,,,,,,,la_liga
+Carlos Fernández,Real Sociedad,https://www.transfermarkt.com/carlos-fernandez/profil/spieler/216464,,,,,,,,la_liga
+#3 Aihen Muñoz,Real Sociedad,https://www.transfermarkt.com/aihen-munoz/profil/spieler/517842,,,,,,,,la_liga
+#12 Yangel Herrera,Real Sociedad,https://www.transfermarkt.com/yangel-herrera/profil/spieler/378293,,,,,,,,la_liga
+#24 Luka Sucic,Real Sociedad,https://www.transfermarkt.com/luka-sucic/profil/spieler/502722,,,,,,,,la_liga
+#9 Orri Óskarsson,Real Sociedad,https://www.transfermarkt.com/orri-oskarsson/profil/spieler/660438,,,,,,,,la_liga
+#2 Jon Aramburu,Real Sociedad,https://www.transfermarkt.com/jon-aramburu/profil/spieler/661145,,,,,,,,la_liga
+#5 Igor Zubeldia,Real Sociedad,https://www.transfermarkt.com/igor-zubeldia/profil/spieler/355628,,,,,,,,la_liga
+#10 Mikel Oyarzabal,Real Sociedad,https://www.transfermarkt.com/mikel-oyarzabal/profil/spieler/351478,,,,,,,,la_liga
+#13 Unai Marrero,Real Sociedad,https://www.transfermarkt.com/unai-marrero/profil/spieler/625657,,,,,,,,la_liga
+Javi López,Real Sociedad,https://www.transfermarkt.com/javi-lopez/profil/spieler/568158,,,,,,,,la_liga
+Jon Pacheco,Real Sociedad,https://www.transfermarkt.com/jon-pacheco/profil/spieler/580560,,,,,,,,la_liga
+#21 Arsen Zakharyan,Real Sociedad,https://www.transfermarkt.com/arsen-zakharyan/profil/spieler/555143,,,,,,,,la_liga
+Iñaki Rupérez,Real Sociedad,https://www.transfermarkt.com/inaki-ruperez/profil/spieler/1055860,,,,,,,,la_liga
+#19 Jon Karrikaburu,Real Sociedad,https://www.transfermarkt.com/jon-karrikaburu/profil/spieler/711382,,,,,,,,la_liga
+#1 Álex Remiro,Real Sociedad,https://www.transfermarkt.com/alex-remiro/profil/spieler/212862,,,,,,,,la_liga
+#18 Carlos Soler,Real Sociedad,https://www.transfermarkt.com/carlos-soler/profil/spieler/372246,,,,,,,,la_liga
+#23 Brais Méndez,Real Sociedad,https://www.transfermarkt.com/brais-mendez/profil/spieler/309110,,,,,,,,la_liga
+#15 Pablo Marín,Real Sociedad,https://www.transfermarkt.com/pablo-marin/profil/spieler/907813,,,,,,,,la_liga
+Mikel Goti,Real Sociedad,https://www.transfermarkt.com/mikel-goti/profil/spieler/709215,,,,,,,,la_liga
+#31 Jon Martín,Real Sociedad,https://www.transfermarkt.com/jon-martin/profil/spieler/1018938,,,,,,,,la_liga
+#14 Takefusa Kubo,Real Sociedad,https://www.transfermarkt.com/takefusa-kubo/profil/spieler/405398,,,,,,,,la_liga
+#20 Álvaro Odriozola,Real Sociedad,https://www.transfermarkt.com/alvaro-odriozola/profil/spieler/280730,,,,,,,,la_liga
+#4 Jon Gorrotxategi,Real Sociedad,https://www.transfermarkt.com/jon-gorrotxategi/profil/spieler/711374,,,,,,,,la_liga
+Kazunari Kita,Real Sociedad,https://www.transfermarkt.com/kazunari-kita/profil/spieler/915258,,,,,,,,la_liga
+#11 Gonçalo Guedes,Real Sociedad,https://www.transfermarkt.com/goncalo-guedes/profil/spieler/225122,,,,,,,,la_liga
+#17 Sergio Gómez,Real Sociedad,https://www.transfermarkt.com/sergio-gomez/profil/spieler/366930,,,,,,,,la_liga
+#8 Beñat Turrientes,Real Sociedad,https://www.transfermarkt.com/benat-turrientes/profil/spieler/634431,,,,,,,,la_liga
+#19 Adama Boiro,Athletic Bilbao,https://www.transfermarkt.com/adama-boiro/profil/spieler/710671,,,,,,,,la_liga
+#13 Unai Egiluz,Athletic Bilbao,https://www.transfermarkt.com/unai-egiluz/profil/spieler/834485,,,,,,,,la_liga
+#17 Yuri Berchiche,Athletic Bilbao,https://www.transfermarkt.com/yuri-berchiche/profil/spieler/61812,,,,,,,,la_liga
+#23 Robert Navarro,Athletic Bilbao,https://www.transfermarkt.com/robert-navarro/profil/spieler/563137,,,,,,,,la_liga
+#18 Mikel Jauregizar,Athletic Bilbao,https://www.transfermarkt.com/mikel-jauregizar/profil/spieler/938729,,,,,,,,la_liga
+#22 Nico Serrano,Athletic Bilbao,https://www.transfermarkt.com/nico-serrano/profil/spieler/668183,,,,,,,,la_liga
+Beñat Gerenabarrena,Athletic Bilbao,https://www.transfermarkt.com/benat-gerenabarrena/profil/spieler/709214,,,,,,,,la_liga
+#8 Oihan Sancet,Athletic Bilbao,https://www.transfermarkt.com/oihan-sancet/profil/spieler/571020,,,,,,,,la_liga
+#16 Iñigo Ruiz de Galarreta,Athletic Bilbao,https://www.transfermarkt.com/inigo-ruiz-de-galarreta/profil/spieler/126751,,,,,,,,la_liga
+#30 Alejandro Rego,Athletic Bilbao,https://www.transfermarkt.com/alejandro-rego/profil/spieler/834491,,,,,,,,la_liga
+#9 Iñaki Williams,Athletic Bilbao,https://www.transfermarkt.com/inaki-williams/profil/spieler/255508,,,,,,,,la_liga
+#27 Álex Padilla,Athletic Bilbao,https://www.transfermarkt.com/alex-padilla/profil/spieler/834483,,,,,,,,la_liga
+#20 Unai Gómez,Athletic Bilbao,https://www.transfermarkt.com/unai-gomez/profil/spieler/834752,,,,,,,,la_liga
+#12 Jesús Areso,Athletic Bilbao,https://www.transfermarkt.com/jesus-areso/profil/spieler/488626,,,,,,,,la_liga
+#6 Mikel Vesga,Athletic Bilbao,https://www.transfermarkt.com/mikel-vesga/profil/spieler/300168,,,,,,,,la_liga
+Peio Canales,Athletic Bilbao,https://www.transfermarkt.com/peio-canales/profil/spieler/1056966,,,,,,,,la_liga
+#10 Nico Williams,Athletic Bilbao,https://www.transfermarkt.com/nico-williams/profil/spieler/709187,,,,,,,,la_liga
+Álvaro Djaló,Athletic Bilbao,https://www.transfermarkt.com/alvaro-djalo/profil/spieler/671649,,,,,,,,la_liga
+#2 Andoni Gorosabel,Athletic Bilbao,https://www.transfermarkt.com/andoni-gorosabel/profil/spieler/289255,,,,,,,,la_liga
+#4 Aitor Paredes,Athletic Bilbao,https://www.transfermarkt.com/aitor-paredes/profil/spieler/591916,,,,,,,,la_liga
+#7 Álex Berenguer,Athletic Bilbao,https://www.transfermarkt.com/alex-berenguer/profil/spieler/338425,,,,,,,,la_liga
+#3 Dani Vivian,Athletic Bilbao,https://www.transfermarkt.com/dani-vivian/profil/spieler/524000,,,,,,,,la_liga
+#21 Maroan Sannadi,Athletic Bilbao,https://www.transfermarkt.com/maroan-sannadi/profil/spieler/1054934,,,,,,,,la_liga
+#24 Beñat Prados,Athletic Bilbao,https://www.transfermarkt.com/benat-prados/profil/spieler/625047,,,,,,,,la_liga
+#11 Gorka Guruzeta,Athletic Bilbao,https://www.transfermarkt.com/gorka-guruzeta/profil/spieler/340205,,,,,,,,la_liga
+Unai Vencedor,Athletic Bilbao,https://www.transfermarkt.com/unai-vencedor/profil/spieler/610083,,,,,,,,la_liga
+#14 Aymeric Laporte,Athletic Bilbao,https://www.transfermarkt.com/aymeric-laporte/profil/spieler/176553,,,,,,,,la_liga
+Hugo Rincón,Athletic Bilbao,https://www.transfermarkt.com/hugo-rincon/profil/spieler/834487,,,,,,,,la_liga
+#1 Unai Simón,Athletic Bilbao,https://www.transfermarkt.com/unai-simon/profil/spieler/262396,,,,,,,,la_liga
+#5 Yeray Álvarez,Athletic Bilbao,https://www.transfermarkt.com/yeray-alvarez/profil/spieler/255488,,,,,,,,la_liga
+#44 Selton Sánchez,Athletic Bilbao,https://www.transfermarkt.com/selton-sanchez/profil/spieler/1312698,,,,,,,,la_liga
+#25 Urko Izeta,Athletic Bilbao,https://www.transfermarkt.com/urko-izeta/profil/spieler/610622,,,,,,,,la_liga
+Julen Agirrezabala,Athletic Bilbao,https://www.transfermarkt.com/julen-agirrezabala/profil/spieler/625014,,,,,,,,la_liga
+#40 Ángel Ortiz,Real Betis Balompié,https://www.transfermarkt.com/angel-ortiz/profil/spieler/933908,,,,,,,,la_liga
+#1 Álvaro Valles,Real Betis Balompié,https://www.transfermarkt.com/alvaro-valles/profil/spieler/417913,,,,,,,,la_liga
+#15 Álvaro Fidalgo,Real Betis Balompié,https://www.transfermarkt.com/alvaro-fidalgo/profil/spieler/261503,,,,,,,,la_liga
+#18 Nelson Deossa,Real Betis Balompié,https://www.transfermarkt.com/nelson-deossa/profil/spieler/907559,,,,,,,,la_liga
+#7 Antony,Real Betis Balompié,https://www.transfermarkt.com/antony/profil/spieler/602105,,,,,,,,la_liga
+Gonzalo Petit,Real Betis Balompié,https://www.transfermarkt.com/gonzalo-petit/profil/spieler/997814,,,,,,,,la_liga
+#2 Héctor Bellerín,Real Betis Balompié,https://www.transfermarkt.com/hector-bellerin/profil/spieler/191217,,,,,,,,la_liga
+#25 Pau López,Real Betis Balompié,https://www.transfermarkt.com/pau-lopez/profil/spieler/286415,,,,,,,,la_liga
+#52 Pablo García,Real Betis Balompié,https://www.transfermarkt.com/pablo-garcia/profil/spieler/961087,,,,,,,,la_liga
+#22 Isco,Real Betis Balompié,https://www.transfermarkt.com/isco/profil/spieler/85288,,,,,,,,la_liga
+#10 Abde Ezzalzouli,Real Betis Balompié,https://www.transfermarkt.com/abde-ezzalzouli/profil/spieler/724520,,,,,,,,la_liga
+#8 Pablo Fornals,Real Betis Balompié,https://www.transfermarkt.com/pablo-fornals/profil/spieler/357885,,,,,,,,la_liga
+#4 Natan,Real Betis Balompié,https://www.transfermarkt.com/natan/profil/spieler/735568,,,,,,,,la_liga
+#20 Giovani Lo Celso,Real Betis Balompié,https://www.transfermarkt.com/giovani-lo-celso/profil/spieler/348795,,,,,,,,la_liga
+Iker Losada,Real Betis Balompié,https://www.transfermarkt.com/iker-losada/profil/spieler/632741,,,,,,,,la_liga
+#21 Marc Roca,Real Betis Balompié,https://www.transfermarkt.com/marc-roca/profil/spieler/336869,,,,,,,,la_liga
+#19 Cucho Hernández,Real Betis Balompié,https://www.transfermarkt.com/cucho-hernandez/profil/spieler/459463,,,,,,,,la_liga
+#16 Valentín Gómez,Real Betis Balompié,https://www.transfermarkt.com/valentin-gomez/profil/spieler/985383,,,,,,,,la_liga
+#3 Diego Llorente,Real Betis Balompié,https://www.transfermarkt.com/diego-llorente/profil/spieler/246291,,,,,,,,la_liga
+#24 Aitor Ruibal,Real Betis Balompié,https://www.transfermarkt.com/aitor-ruibal/profil/spieler/378139,,,,,,,,la_liga
+#5 Marc Bartra,Real Betis Balompié,https://www.transfermarkt.com/marc-bartra/profil/spieler/99922,,,,,,,,la_liga
+#23 Junior Firpo,Real Betis Balompié,https://www.transfermarkt.com/junior-firpo/profil/spieler/374139,,,,,,,,la_liga
+#17 Rodrigo Riquelme,Real Betis Balompié,https://www.transfermarkt.com/rodrigo-riquelme/profil/spieler/461617,,,,,,,,la_liga
+Guilherme Fernandes,Real Betis Balompié,https://www.transfermarkt.com/guilherme-fernandes/profil/spieler/567504,,,,,,,,la_liga
+#7 Borja Iglesias,Celta de Vigo,https://www.transfermarkt.com/borja-iglesias/profil/spieler/278359,,,,,,,,la_liga
+#20 Marcos Alonso,Celta de Vigo,https://www.transfermarkt.com/marcos-alonso/profil/spieler/112515,,,,,,,,la_liga
+#9 Ferran Jutglà,Celta de Vigo,https://www.transfermarkt.com/ferran-jutgla/profil/spieler/599231,,,,,,,,la_liga
+#32 Javi Rodríguez,Celta de Vigo,https://www.transfermarkt.com/javi-rodriguez/profil/spieler/1076815,,,,,,,,la_liga
+#13 Ionuț Radu,Celta de Vigo,https://www.transfermarkt.com/ionut-radu/profil/spieler/303657,,,,,,,,la_liga
+#5 Sergio Carreira,Celta de Vigo,https://www.transfermarkt.com/sergio-carreira/profil/spieler/545647,,,,,,,,la_liga
+Javi Galán,Celta de Vigo,https://www.transfermarkt.com/javi-galan/profil/spieler/448628,,,,,,,,la_liga
+#29 Yoel Lago,Celta de Vigo,https://www.transfermarkt.com/yoel-lago/profil/spieler/939374,,,,,,,,la_liga
+#22 Hugo Sotelo,Celta de Vigo,https://www.transfermarkt.com/hugo-sotelo/profil/spieler/892221,,,,,,,,la_liga
+#24 Carlos Domínguez,Celta de Vigo,https://www.transfermarkt.com/carlos-dominguez/profil/spieler/636093,,,,,,,,la_liga
+#6 Ilaix Moriba,Celta de Vigo,https://www.transfermarkt.com/ilaix-moriba/profil/spieler/617074,,,,,,,,la_liga
+#10 Iago Aspas,Celta de Vigo,https://www.transfermarkt.com/iago-aspas/profil/spieler/72047,,,,,,,,la_liga
+#12 Manu Fernández,Celta de Vigo,https://www.transfermarkt.com/manu-fernandez/profil/spieler/638124,,,,,,,,la_liga
+#2 Carl Starfelt,Celta de Vigo,https://www.transfermarkt.com/carl-starfelt/profil/spieler/258987,,,,,,,,la_liga
+Unai Núñez,Celta de Vigo,https://www.transfermarkt.com/unai-nunez/profil/spieler/338285,,,,,,,,la_liga
+#15 Matías Vecino,Celta de Vigo,https://www.transfermarkt.com/matias-vecino/profil/spieler/143812,,,,,,,,la_liga
+#1 Iván Villar,Celta de Vigo,https://www.transfermarkt.com/ivan-villar/profil/spieler/297194,,,,,,,,la_liga
+Aleix Febas,Celta de Vigo,https://www.transfermarkt.com/aleix-febas/profil/spieler/217144,,,,,,,,la_liga
+#17 Javi Rueda,Celta de Vigo,https://www.transfermarkt.com/javi-rueda/profil/spieler/652331,,,,,,,,la_liga
+#14 Álvaro Núñez,Celta de Vigo,https://www.transfermarkt.com/alvaro-nunez/profil/spieler/626953,,,,,,,,la_liga
+Carles Pérez,Celta de Vigo,https://www.transfermarkt.com/carles-perez/profil/spieler/282810,,,,,,,,la_liga
+#19 Williot Swedberg,Celta de Vigo,https://www.transfermarkt.com/williot-swedberg/profil/spieler/764859,,,,,,,,la_liga
+Manu Sánchez,Celta de Vigo,https://www.transfermarkt.com/manu-sanchez/profil/spieler/618809,,,,,,,,la_liga
+Damián Rodríguez,Celta de Vigo,https://www.transfermarkt.com/damian-rodriguez/profil/spieler/715628,,,,,,,,la_liga
+#39 Jones El-Abdellaoui,Celta de Vigo,https://www.transfermarkt.com/jones-el-abdellaoui/profil/spieler/960571,,,,,,,,la_liga
+#16 Miguel Román,Celta de Vigo,https://www.transfermarkt.com/miguel-roman/profil/spieler/892932,,,,,,,,la_liga
+#18 Pablo Durán,Celta de Vigo,https://www.transfermarkt.com/pablo-duran/profil/spieler/905997,,,,,,,,la_liga
+#23 Hugo Álvarez,Celta de Vigo,https://www.transfermarkt.com/hugo-alvarez/profil/spieler/892929,,,,,,,,la_liga
+Carlos Dotor,Celta de Vigo,https://www.transfermarkt.com/carlos-dotor/profil/spieler/623524,,,,,,,,la_liga
+#16 Juanlu Sánchez,Sevilla FC,https://www.transfermarkt.com/juanlu-sanchez/profil/spieler/676042,,,,,,,,la_liga
+#15 Fábio Cardoso,Sevilla FC,https://www.transfermarkt.com/fabio-cardoso/profil/spieler/155025,,,,,,,,la_liga
+#5 Tanguy Nianzou,Sevilla FC,https://www.transfermarkt.com/tanguy-nianzou/profil/spieler/538996,,,,,,,,la_liga
+#14 Peque Fernández,Sevilla FC,https://www.transfermarkt.com/peque-fernandez/profil/spieler/639733,,,,,,,,la_liga
+Arouna Sangante,Sevilla FC,https://www.transfermarkt.com/arouna-sangante/profil/spieler/768380,,,,,,,,la_liga
+#4 Kike Salas,Sevilla FC,https://www.transfermarkt.com/kike-salas/profil/spieler/766583,,,,,,,,la_liga
+#7 Isaac Romero,Sevilla FC,https://www.transfermarkt.com/isaac-romero/profil/spieler/687609,,,,,,,,la_liga
+#28 Manu Bueno,Sevilla FC,https://www.transfermarkt.com/manu-bueno/profil/spieler/766723,,,,,,,,la_liga
+#36 Oso,Sevilla FC,https://www.transfermarkt.com/osotm/profil/spieler/1032280,,,,,,,,la_liga
+#21 Chidera Ejuke,Sevilla FC,https://www.transfermarkt.com/chidera-ejuke/profil/spieler/500067,,,,,,,,la_liga
+#12 Gabriel Suazo,Sevilla FC,https://www.transfermarkt.com/gabriel-suazo/profil/spieler/385105,,,,,,,,la_liga
+Patrik Mercado,Sevilla FC,https://www.transfermarkt.com/patrik-mercado/profil/spieler/981674,,,,,,,,la_liga
+Adrià Pedrosa,Sevilla FC,https://www.transfermarkt.com/adria-pedrosa/profil/spieler/501418,,,,,,,,la_liga
+#23 Marcão,Sevilla FC,https://www.transfermarkt.com/marcao/profil/spieler/439022,,,,,,,,la_liga
+#9 Akor Adams,Sevilla FC,https://www.transfermarkt.com/akor-adams/profil/spieler/607034,,,,,,,,la_liga
+Alfon González,Sevilla FC,https://www.transfermarkt.com/alfon-gonzalez/profil/spieler/357628,,,,,,,,la_liga
+Juan Iglesias,Sevilla FC,https://www.transfermarkt.com/juan-iglesias/profil/spieler/390688,,,,,,,,la_liga
+Jon Guridi,Sevilla FC,https://www.transfermarkt.com/jon-guridi/profil/spieler/289257,,,,,,,,la_liga
+Rafa Mir,Sevilla FC,https://www.transfermarkt.com/rafa-mir/profil/spieler/361254,,,,,,,,la_liga
+#1 Odysseas Vlachodimos,Sevilla FC,https://www.transfermarkt.com/odysseas-vlachodimos/profil/spieler/124419,,,,,,,,la_liga
+#2 José Ángel Carmona,Sevilla FC,https://www.transfermarkt.com/jose-angel-carmona/profil/spieler/711625,,,,,,,,la_liga
+#22 Federico Gattoni,Sevilla FC,https://www.transfermarkt.com/federico-gattoni/profil/spieler/660735,,,,,,,,la_liga
+#18 Lucien Agoumé,Sevilla FC,https://www.transfermarkt.com/lucien-agoume/profil/spieler/569384,,,,,,,,la_liga
+#32 Andrés Castrín,Sevilla FC,https://www.transfermarkt.com/andres-castrin/profil/spieler/719999,,,,,,,,la_liga
+#20 Djibril Sow,Sevilla FC,https://www.transfermarkt.com/djibril-sow/profil/spieler/212723,,,,,,,,la_liga
+#11 Rubén Vargas,Sevilla FC,https://www.transfermarkt.com/ruben-vargas/profil/spieler/345886,,,,,,,,la_liga
+#8 Joan Jordán,Sevilla FC,https://www.transfermarkt.com/joan-jordan/profil/spieler/263727,,,,,,,,la_liga
+#2 Guido Rodríguez,Valencia CF,https://www.transfermarkt.com/guido-rodriguez/profil/spieler/342385,,,,,,,,la_liga
+#10 André Almeida,Valencia CF,https://www.transfermarkt.com/andre-almeida/profil/spieler/375382,,,,,,,,la_liga
+Iker Córdoba,Valencia CF,https://www.transfermarkt.com/iker-cordoba/profil/spieler/834463,,,,,,,,la_liga
+#1 Stole Dimitrievski,Valencia CF,https://www.transfermarkt.com/stole-dimitrievski/profil/spieler/165467,,,,,,,,la_liga
+#16 Diego López,Valencia CF,https://www.transfermarkt.com/diego-lopez/profil/spieler/617081,,,,,,,,la_liga
+#18 Pepelu,Valencia CF,https://www.transfermarkt.com/pepelu/profil/spieler/328480,,,,,,,,la_liga
+Justin de Haas,Valencia CF,https://www.transfermarkt.com/justin-de-haas/profil/spieler/420196,,,,,,,,la_liga
+Sergi Canós,Valencia CF,https://www.transfermarkt.com/sergi-canos/profil/spieler/251845,,,,,,,,la_liga
+#21 Jesús Vázquez,Valencia CF,https://www.transfermarkt.com/jesus-vazquez/profil/spieler/623024,,,,,,,,la_liga
+#11 Luis Rioja,Valencia CF,https://www.transfermarkt.com/luis-rioja/profil/spieler/278837,,,,,,,,la_liga
+Mouctar Diakhaby,Valencia CF,https://www.transfermarkt.com/mouctar-diakhaby/profil/spieler/346289,,,,,,,,la_liga
+#7 Arnaut Danjuma,Valencia CF,https://www.transfermarkt.com/arnaut-danjuma/profil/spieler/355861,,,,,,,,la_liga
+#23 Filip Ugrinic,Valencia CF,https://www.transfermarkt.com/filip-ugrinic/profil/spieler/394236,,,,,,,,la_liga
+Cenk Özkacar,Valencia CF,https://www.transfermarkt.com/cenk-ozkacar/profil/spieler/615350,,,,,,,,la_liga
+#3 José Copete,Valencia CF,https://www.transfermarkt.com/jose-copete/profil/spieler/520840,,,,,,,,la_liga
+#19 Dani Raba,Valencia CF,https://www.transfermarkt.com/dani-raba/profil/spieler/413262,,,,,,,,la_liga
+#14 José Gayà,Valencia CF,https://www.transfermarkt.com/jose-gaya/profil/spieler/221322,,,,,,,,la_liga
+Dimitri Foulquier,Valencia CF,https://www.transfermarkt.com/dimitri-foulquier/profil/spieler/170472,,,,,,,,la_liga
+#5 César Tárrega,Valencia CF,https://www.transfermarkt.com/cesar-tarrega/profil/spieler/707274,,,,,,,,la_liga
+#9 Hugo Duro,Valencia CF,https://www.transfermarkt.com/hugo-duro/profil/spieler/573775,,,,,,,,la_liga
+Alberto Marí,Valencia CF,https://www.transfermarkt.com/alberto-mari/profil/spieler/634105,,,,,,,,la_liga
+#6 Umar Sadiq,Valencia CF,https://www.transfermarkt.com/umar-sadiq/profil/spieler/337715,,,,,,,,la_liga
+#22 Baptiste Santamaria,Valencia CF,https://www.transfermarkt.com/baptiste-santamaria/profil/spieler/285323,,,,,,,,la_liga
+#13 Cristian Rivero,Valencia CF,https://www.transfermarkt.com/cristian-rivero/profil/spieler/398131,,,,,,,,la_liga
+#8 Javi Guerra,Valencia CF,https://www.transfermarkt.com/javi-guerra/profil/spieler/834764,,,,,,,,la_liga
+#8 Edu Expósito,RCD Espanyol Barcelona,https://www.transfermarkt.com/edu-exposito/profil/spieler/506248,,,,,,,,la_liga
+#11 Pere Milla,RCD Espanyol Barcelona,https://www.transfermarkt.com/pere-milla/profil/spieler/225593,,,,,,,,la_liga
+#24 Tyrhys Dolan,RCD Espanyol Barcelona,https://www.transfermarkt.com/tyrhys-dolan/profil/spieler/647435,,,,,,,,la_liga
+#1 Ángel Fortuño,RCD Espanyol Barcelona,https://www.transfermarkt.com/angel-fortuno/profil/spieler/628487,,,,,,,,la_liga
+#9 Roberto Fernández,RCD Espanyol Barcelona,https://www.transfermarkt.com/roberto-fernandez/profil/spieler/720518,,,,,,,,la_liga
+#10 Pol Lozano,RCD Espanyol Barcelona,https://www.transfermarkt.com/pol-lozano/profil/spieler/412045,,,,,,,,la_liga
+#20 Antoniu Roca,RCD Espanyol Barcelona,https://www.transfermarkt.com/antoniu-roca/profil/spieler/834744,,,,,,,,la_liga
+José Gragera,RCD Espanyol Barcelona,https://www.transfermarkt.com/jose-gragera/profil/spieler/557147,,,,,,,,la_liga
+#23 Omar El Hilali,RCD Espanyol Barcelona,https://www.transfermarkt.com/omar-el-hilali/profil/spieler/822331,,,,,,,,la_liga
+#6 Leandro Cabrera,RCD Espanyol Barcelona,https://www.transfermarkt.com/leandro-cabrera/profil/spieler/102423,,,,,,,,la_liga
+#12 José Salinas,RCD Espanyol Barcelona,https://www.transfermarkt.com/jose-salinas/profil/spieler/819590,,,,,,,,la_liga
+#15 Miguel Rubio,RCD Espanyol Barcelona,https://www.transfermarkt.com/miguel-rubio/profil/spieler/583510,,,,,,,,la_liga
+Javi Hernández,RCD Espanyol Barcelona,https://www.transfermarkt.com/javi-hernandez/profil/spieler/946279,,,,,,,,la_liga
+#2 Rubén Sánchez,RCD Espanyol Barcelona,https://www.transfermarkt.com/ruben-sanchez/profil/spieler/705813,,,,,,,,la_liga
+Álex Calatrava,RCD Espanyol Barcelona,https://www.transfermarkt.com/alex-calatrava/profil/spieler/633111,,,,,,,,la_liga
+Omar Sadik,RCD Espanyol Barcelona,https://www.transfermarkt.com/omar-sadik/profil/spieler/869458,,,,,,,,la_liga
+Justin Smith,RCD Espanyol Barcelona,https://www.transfermarkt.com/justin-smith/profil/spieler/904712,,,,,,,,la_liga
+Marcos Fernández,RCD Espanyol Barcelona,https://www.transfermarkt.com/marcos-fernandez/profil/spieler/961948,,,,,,,,la_liga
+#38 Clemens Riedel,RCD Espanyol Barcelona,https://www.transfermarkt.com/clemens-riedel/profil/spieler/692070,,,,,,,,la_liga
+#30 Pol Tristán,RCD Espanyol Barcelona,https://www.transfermarkt.com/pol-tristan/profil/spieler/605528,,,,,,,,la_liga
+#13 Marko Dmitrovic,RCD Espanyol Barcelona,https://www.transfermarkt.com/marko-dmitrovic/profil/spieler/94308,,,,,,,,la_liga
+Roger Hinojo,RCD Espanyol Barcelona,https://www.transfermarkt.com/roger-hinojo/profil/spieler/1204959,,,,,,,,la_liga
+#7 Javi Puado,RCD Espanyol Barcelona,https://www.transfermarkt.com/javi-puado/profil/spieler/408471,,,,,,,,la_liga
+#19 Kike García,RCD Espanyol Barcelona,https://www.transfermarkt.com/kike-garcia/profil/spieler/93936,,,,,,,,la_liga
+#17 Jofre Carreras,RCD Espanyol Barcelona,https://www.transfermarkt.com/jofre-carreras/profil/spieler/628498,,,,,,,,la_liga
+#4 Urko González de Zárate,RCD Espanyol Barcelona,https://www.transfermarkt.com/urko-gonzalez-de-zarate/profil/spieler/625651,,,,,,,,la_liga
+Pablo Ramón,RCD Espanyol Barcelona,https://www.transfermarkt.com/pablo-ramon/profil/spieler/629511,,,,,,,,la_liga
+Rafel Bauzà,RCD Espanyol Barcelona,https://www.transfermarkt.com/rafel-bauza/profil/spieler/1178721,,,,,,,,la_liga
+#7 Roger Brugué,Levante UD,https://www.transfermarkt.com/roger-brugue/profil/spieler/557057,,,,,,,,la_liga
+#55 Tay Abed,Levante UD,https://www.transfermarkt.com/tay-abed/profil/spieler/921345,,,,,,,,la_liga
+#27 Paco Cortés,Levante UD,https://www.transfermarkt.com/paco-cortes/profil/spieler/1232057,,,,,,,,la_liga
+#21 Karl Etta Eyong,Levante UD,https://www.transfermarkt.com/karl-etta-eyong/profil/spieler/1038950,,,,,,,,la_liga
+Nacho Pérez,Levante UD,https://www.transfermarkt.com/nacho-perez/profil/spieler/1371830,,,,,,,,la_liga
+#9 Iván Romero,Levante UD,https://www.transfermarkt.com/ivan-romero/profil/spieler/628886,,,,,,,,la_liga
+#4 Adrián Dela,Levante UD,https://www.transfermarkt.com/adrian-dela/profil/spieler/341263,,,,,,,,la_liga
+#5 Unai Elgezabal,Levante UD,https://www.transfermarkt.com/unai-elgezabal/profil/spieler/255495,,,,,,,,la_liga
+#17 Víctor García,Levante UD,https://www.transfermarkt.com/victor-garcia/profil/spieler/590690,,,,,,,,la_liga
+Enzo Bardeli,Levante UD,https://www.transfermarkt.com/enzo-bardeli/profil/spieler/707222,,,,,,,,la_liga
+Edgar Alcañiz,Levante UD,https://www.transfermarkt.com/edgar-alcaniz/profil/spieler/1063336,,,,,,,,la_liga
+#16 Kervin Arriaga,Levante UD,https://www.transfermarkt.com/kervin-arriaga/profil/spieler/526050,,,,,,,,la_liga
+#1 Pablo Campos,Levante UD,https://www.transfermarkt.com/pablo-campos/profil/spieler/617059,,,,,,,,la_liga
+Dani Martín,Levante UD,https://www.transfermarkt.com/dani-martin/profil/spieler/1099061,,,,,,,,la_liga
+Jorge Cabello,Levante UD,https://www.transfermarkt.com/jorge-cabello/profil/spieler/1063333,,,,,,,,la_liga
+#19 Carlos Espí,Levante UD,https://www.transfermarkt.com/carlos-espi/profil/spieler/1063338,,,,,,,,la_liga
+#22 Jeremy Toljan,Levante UD,https://www.transfermarkt.com/jeremy-toljan/profil/spieler/129674,,,,,,,,la_liga
+#20 Oriol Rey,Levante UD,https://www.transfermarkt.com/oriol-rey/profil/spieler/293388,,,,,,,,la_liga
+Xavi Grande,Levante UD,https://www.transfermarkt.com/xavi-grande/profil/spieler/947115,,,,,,,,la_liga
+#26 Kareem Tunde,Levante UD,https://www.transfermarkt.com/kareem-tunde/profil/spieler/1063340,,,,,,,,la_liga
+#24 Carlos Álvarez,Levante UD,https://www.transfermarkt.com/carlos-alvarez/profil/spieler/668179,,,,,,,,la_liga
+#8 Jon Ander Olasagasti,Levante UD,https://www.transfermarkt.com/jon-ander-olasagasti/profil/spieler/625660,,,,,,,,la_liga
+Pelayo Fernández,Rayo Vallecano,https://www.transfermarkt.com/pelayo-fernandez/profil/spieler/692208,,,,,,,,la_liga
+#13 Augusto Batalla,Rayo Vallecano,https://www.transfermarkt.com/augusto-batalla/profil/spieler/275218,,,,,,,,la_liga
+#10 Samu Becerra,Rayo Vallecano,https://www.transfermarkt.com/samu-becerra/profil/spieler/1384911,,,,,,,,la_liga
+#17 Unai López,Rayo Vallecano,https://www.transfermarkt.com/unai-lopez/profil/spieler/192009,,,,,,,,la_liga
+Jozhua Vertrouwd,Rayo Vallecano,https://www.transfermarkt.com/jozhua-vertrouwd/profil/spieler/765467,,,,,,,,la_liga
+#24 Florian Lejeune,Rayo Vallecano,https://www.transfermarkt.com/florian-lejeune/profil/spieler/127108,,,,,,,,la_liga
+Raúl de Tomás,Rayo Vallecano,https://www.transfermarkt.com/raul-de-tomas/profil/spieler/162038,,,,,,,,la_liga
+#19 Jorge de Frutos,Rayo Vallecano,https://www.transfermarkt.com/jorge-de-frutos/profil/spieler/455181,,,,,,,,la_liga
+Etienne Eto'o,Rayo Vallecano,https://www.transfermarkt.com/etienne-etoo/profil/spieler/707359,,,,,,,,la_liga
+#23 Óscar Valentín,Rayo Vallecano,https://www.transfermarkt.com/oscar-valentin/profil/spieler/517753,,,,,,,,la_liga
+#9 Alemão,Rayo Vallecano,https://www.transfermarkt.com/alemao/profil/spieler/560417,,,,,,,,la_liga
+#4 Pedro Díaz,Rayo Vallecano,https://www.transfermarkt.com/pedro-diaz/profil/spieler/363057,,,,,,,,la_liga
+#11 Randy Nteka,Rayo Vallecano,https://www.transfermarkt.com/randy-nteka/profil/spieler/560483,,,,,,,,la_liga
+#2 Andrei Rațiu,Rayo Vallecano,https://www.transfermarkt.com/andrei-ratiu/profil/spieler/527966,,,,,,,,la_liga
+#3 Pep Chavarría,Rayo Vallecano,https://www.transfermarkt.com/pep-chavarria/profil/spieler/596122,,,,,,,,la_liga
+#20 Iván Balliu,Rayo Vallecano,https://www.transfermarkt.com/ivan-balliu/profil/spieler/85295,,,,,,,,la_liga
+#18 Álvaro García,Rayo Vallecano,https://www.transfermarkt.com/alvaro-garcia/profil/spieler/257062,,,,,,,,la_liga
+#7 Isi Palazón,Rayo Vallecano,https://www.transfermarkt.com/isi-palazon/profil/spieler/362086,,,,,,,,la_liga
+#21 Fran Pérez,Rayo Vallecano,https://www.transfermarkt.com/fran-perez/profil/spieler/622988,,,,,,,,la_liga
+Nobel Mendy,Rayo Vallecano,https://www.transfermarkt.com/nobel-mendy/profil/spieler/1034853,,,,,,,,la_liga
+#6 Pathé Ciss,Rayo Vallecano,https://www.transfermarkt.com/pathe-ciss/profil/spieler/525578,,,,,,,,la_liga
+#1 Dani Cárdenas,Rayo Vallecano,https://www.transfermarkt.com/dani-cardenas/profil/spieler/397676,,,,,,,,la_liga
+#10 Sergio Camello,Rayo Vallecano,https://www.transfermarkt.com/sergio-camello/profil/spieler/505674,,,,,,,,la_liga
+#22 David Affengruber,Elche CF,https://www.transfermarkt.com/david-affengruber/profil/spieler/452483,,,,,,,,la_liga
+#18 John Donald,Elche CF,https://www.transfermarkt.com/john-donald/profil/spieler/627290,,,,,,,,la_liga
+#6 Pedro Bigas,Elche CF,https://www.transfermarkt.com/pedro-bigas/profil/spieler/203043,,,,,,,,la_liga
+#15 Tete Morente,Elche CF,https://www.transfermarkt.com/tete-morente/profil/spieler/339816,,,,,,,,la_liga
+Ali Houary,Elche CF,https://www.transfermarkt.com/ali-houary/profil/spieler/1064538,,,,,,,,la_liga
+#45 Alejandro Iturbe,Elche CF,https://www.transfermarkt.com/alejandro-iturbe/profil/spieler/618801,,,,,,,,la_liga
+Buba Sangaré,Elche CF,https://www.transfermarkt.com/buba-sangare/profil/spieler/962125,,,,,,,,la_liga
+#5 Federico Redondo,Elche CF,https://www.transfermarkt.com/federico-redondo/profil/spieler/909758,,,,,,,,la_liga
+#19 Grady Diangana,Elche CF,https://www.transfermarkt.com/grady-diangana/profil/spieler/342048,,,,,,,,la_liga
+Rafa Núñez,Elche CF,https://www.transfermarkt.com/rafa-nunez/profil/spieler/589456,,,,,,,,la_liga
+Bambo Diaby,Elche CF,https://www.transfermarkt.com/bambo-diaby/profil/spieler/435493,,,,,,,,la_liga
+Gonzalo Villar,Elche CF,https://www.transfermarkt.com/gonzalo-villar/profil/spieler/398163,,,,,,,,la_liga
+Matia Barzic,Elche CF,https://www.transfermarkt.com/matia-barzic/profil/spieler/1060456,,,,,,,,la_liga
+#8 Marc Aguado,Elche CF,https://www.transfermarkt.com/marc-aguado/profil/spieler/531404,,,,,,,,la_liga
+#11 Germán Valera,Elche CF,https://www.transfermarkt.com/german-valera/profil/spieler/548188,,,,,,,,la_liga
+Víctor Chust,Elche CF,https://www.transfermarkt.com/victor-chust/profil/spieler/495625,,,,,,,,la_liga
+Abiel Osorio,Elche CF,https://www.transfermarkt.com/abiel-osorio/profil/spieler/991773,,,,,,,,la_liga
+#17 Josan,Elche CF,https://www.transfermarkt.com/josan/profil/spieler/277533,,,,,,,,la_liga
+#32 Adam Boayar,Elche CF,https://www.transfermarkt.com/adam-boayar/profil/spieler/1064506,,,,,,,,la_liga
+#1 Matías Dituro,Elche CF,https://www.transfermarkt.com/matias-dituro/profil/spieler/144128,,,,,,,,la_liga
+#24 Lucas Cepeda,Elche CF,https://www.transfermarkt.com/lucas-cepeda/profil/spieler/912392,,,,,,,,la_liga
+#7 Yago Santiago,Elche CF,https://www.transfermarkt.com/yago-santiago/profil/spieler/706947,,,,,,,,la_liga
+#16 Martim Neto,Elche CF,https://www.transfermarkt.com/martim-neto/profil/spieler/549027,,,,,,,,la_liga
+#20 Álvaro Rodríguez,Elche CF,https://www.transfermarkt.com/alvaro-rodriguez/profil/spieler/948275,,,,,,,,la_liga
+Jesús Owono,Deportivo Alavés,https://www.transfermarkt.com/jesus-owono/profil/spieler/631693,,,,,,,,la_liga
+#7 Ángel Pérez,Deportivo Alavés,https://www.transfermarkt.com/angel-perez/profil/spieler/1124136,,,,,,,,la_liga
+Selu Diallo,Deportivo Alavés,https://www.transfermarkt.com/selu-diallo/profil/spieler/1054931,,,,,,,,la_liga
+#4 Denis Suárez,Deportivo Alavés,https://www.transfermarkt.com/denis-suarez/profil/spieler/165007,,,,,,,,la_liga
+Unai Ropero,Deportivo Alavés,https://www.transfermarkt.com/unai-ropero/profil/spieler/718029,,,,,,,,la_liga
+#10 Carles Aleñá,Deportivo Alavés,https://www.transfermarkt.com/carles-alena/profil/spieler/284854,,,,,,,,la_liga
+Moussa Diarra,Deportivo Alavés,https://www.transfermarkt.com/moussa-diarra/profil/spieler/694509,,,,,,,,la_liga
+#11 Toni Martínez,Deportivo Alavés,https://www.transfermarkt.com/toni-martinez/profil/spieler/302371,,,,,,,,la_liga
+Ville Koski,Deportivo Alavés,https://www.transfermarkt.com/ville-koski/profil/spieler/581326,,,,,,,,la_liga
+#19 Pablo Ibáñez,Deportivo Alavés,https://www.transfermarkt.com/pablo-ibanez/profil/spieler/785353,,,,,,,,la_liga
+#21 Abde Rebbach,Deportivo Alavés,https://www.transfermarkt.com/abde-rebbach/profil/spieler/718034,,,,,,,,la_liga
+Adrián Rodríguez,Deportivo Alavés,https://www.transfermarkt.com/adrian-rodriguez/profil/spieler/608382,,,,,,,,la_liga
+#17 Jonny Otto,Deportivo Alavés,https://www.transfermarkt.com/jonny-otto/profil/spieler/175446,,,,,,,,la_liga
+Gustavo Albarracín,Deportivo Alavés,https://www.transfermarkt.com/gustavo-albarracin/profil/spieler/1074967,,,,,,,,la_liga
+#3 Youssef Enríquez,Deportivo Alavés,https://www.transfermarkt.com/youssef-enriquez/profil/spieler/741289,,,,,,,,la_liga
+Nikola Maras,Deportivo Alavés,https://www.transfermarkt.com/nikola-maras/profil/spieler/258475,,,,,,,,la_liga
+#15 Lucas Boyé,Deportivo Alavés,https://www.transfermarkt.com/lucas-boye/profil/spieler/334222,,,,,,,,la_liga
+#14 Nahuel Tenaglia,Deportivo Alavés,https://www.transfermarkt.com/nahuel-tenaglia/profil/spieler/533568,,,,,,,,la_liga
+#24 Victor Parada,Deportivo Alavés,https://www.transfermarkt.com/victor-parada/profil/spieler/591957,,,,,,,,la_liga
+Tomás Mendes,Deportivo Alavés,https://www.transfermarkt.com/tomas-mendes/profil/spieler/646734,,,,,,,,la_liga
+#1 Antonio Sivera,Deportivo Alavés,https://www.transfermarkt.com/antonio-sivera/profil/spieler/298197,,,,,,,,la_liga
+#23 Carlos Protesoni,Deportivo Alavés,https://www.transfermarkt.com/carlos-protesoni/profil/spieler/431190,,,,,,,,la_liga
+#8 Antonio Blanco,Deportivo Alavés,https://www.transfermarkt.com/antonio-blanco/profil/spieler/495621,,,,,,,,la_liga
+Hugo Novoa,Deportivo Alavés,https://www.transfermarkt.com/hugo-novoa/profil/spieler/668276,,,,,,,,la_liga
+#6 Ander Guevara,Deportivo Alavés,https://www.transfermarkt.com/ander-guevara/profil/spieler/465967,,,,,,,,la_liga
+#2 Facundo Garcés,Deportivo Alavés,https://www.transfermarkt.com/facundo-garces/profil/spieler/533354,,,,,,,,la_liga
+#9 Mariano Díaz,Deportivo Alavés,https://www.transfermarkt.com/mariano-diaz/profil/spieler/225020,,,,,,,,la_liga
+Aitor Mañas,Deportivo Alavés,https://www.transfermarkt.com/aitor-manas/profil/spieler/935232,,,,,,,,la_liga
+Adrián Pica,Deportivo Alavés,https://www.transfermarkt.com/adrian-pica/profil/spieler/895458,,,,,,,,la_liga
+#21 Mario Soriano,Deportivo A Coruña,https://www.transfermarkt.com/mario-soriano/profil/spieler/568148,,,,,,,,la_liga
+Jairo Noriega,Deportivo A Coruña,https://www.transfermarkt.com/jairo-noriega/profil/spieler/891931,,,,,,,,la_liga
+#6 Charlie Patiño,Deportivo A Coruña,https://www.transfermarkt.com/charlie-patino/profil/spieler/581674,,,,,,,,la_liga
+#19 Luismi Cruz,Deportivo A Coruña,https://www.transfermarkt.com/luismi-cruz/profil/spieler/610461,,,,,,,,la_liga
+Luis Chacón,Deportivo A Coruña,https://www.transfermarkt.com/luis-chacon/profil/spieler/473402,,,,,,,,la_liga
+#20 José Ángel Jurado,Deportivo A Coruña,https://www.transfermarkt.com/jose-angel-jurado/profil/spieler/187673,,,,,,,,la_liga
+Álex Petxarroman,Deportivo A Coruña,https://www.transfermarkt.com/alex-petxarroman/profil/spieler/527838,,,,,,,,la_liga
+#10 Yeremay Hernández,Deportivo A Coruña,https://www.transfermarkt.com/yeremay-hernandez/profil/spieler/636385,,,,,,,,la_liga
+#23 Ximo Navarro,Deportivo A Coruña,https://www.transfermarkt.com/ximo-navarro/profil/spieler/184767,,,,,,,,la_liga
+#12 Giacomo Quagliata,Deportivo A Coruña,https://www.transfermarkt.com/giacomo-quagliata/profil/spieler/458777,,,,,,,,la_liga
+Rubén López,Deportivo A Coruña,https://www.transfermarkt.com/ruben-lopez/profil/spieler/941115,,,,,,,,la_liga
+#13 Eric Puerto,Deportivo A Coruña,https://www.transfermarkt.com/eric-puerto/profil/spieler/786130,,,,,,,,la_liga
+#1 Germán Parreño,Deportivo A Coruña,https://www.transfermarkt.com/german-parreno/profil/spieler/126746,,,,,,,,la_liga
+#11 David Mella,Deportivo A Coruña,https://www.transfermarkt.com/david-mella/profil/spieler/741256,,,,,,,,la_liga
+Kevin Sánchez,Deportivo A Coruña,https://www.transfermarkt.com/kevin-sanchez/profil/spieler/1064139,,,,,,,,la_liga
+#37 Noé Carrillo,Deportivo A Coruña,https://www.transfermarkt.com/noe-carrillo/profil/spieler/1309177,,,,,,,,la_liga
+#31 Bil Nsongo,Deportivo A Coruña,https://www.transfermarkt.com/bil-nsongo/profil/spieler/1299392,,,,,,,,la_liga
+#15 Miguel Loureiro,Deportivo A Coruña,https://www.transfermarkt.com/miguel-loureiro/profil/spieler/400104,,,,,,,,la_liga
+#25 Álvaro Ferllo,Deportivo A Coruña,https://www.transfermarkt.com/alvaro-ferllo/profil/spieler/453704,,,,,,,,la_liga
+Leo Román,Deportivo A Coruña,https://www.transfermarkt.com/leo-roman/profil/spieler/562742,,,,,,,,la_liga
+#3 Arnau Comas,Deportivo A Coruña,https://www.transfermarkt.com/arnau-comas/profil/spieler/388542,,,,,,,,la_liga
+#9 Zakaria Eddahchouri,Deportivo A Coruña,https://www.transfermarkt.com/zakaria-eddahchouri/profil/spieler/519651,,,,,,,,la_liga
+#4 Lucas Noubi,Deportivo A Coruña,https://www.transfermarkt.com/lucas-noubi/profil/spieler/743379,,,,,,,,la_liga
+#5 Dani Barcia,Deportivo A Coruña,https://www.transfermarkt.com/dani-barcia/profil/spieler/857949,,,,,,,,la_liga
+#8 Diego Villares,Deportivo A Coruña,https://www.transfermarkt.com/diego-villares/profil/spieler/590687,,,,,,,,la_liga
+Diego Gómez,Deportivo A Coruña,https://www.transfermarkt.com/diego-gomez/profil/spieler/941104,,,,,,,,la_liga
+#2 Adrià Altimira,Deportivo A Coruña,https://www.transfermarkt.com/adria-altimira/profil/spieler/466807,,,,,,,,la_liga
+#14 Riki Rodríguez,Deportivo A Coruña,https://www.transfermarkt.com/riki-rodriguez/profil/spieler/596899,,,,,,,,la_liga
+Mohamed Bouldini,Deportivo A Coruña,https://www.transfermarkt.com/mohamed-bouldini/profil/spieler/211628,,,,,,,,la_liga
+Teun Gijselhart,Deportivo A Coruña,https://www.transfermarkt.com/teun-gijselhart/profil/spieler/738477,,,,,,,,la_liga
+#41 Iñigo Arguibide,CA Osasuna,https://www.transfermarkt.com/inigo-arguibide/profil/spieler/1065442,,,,,,,,la_liga
+#6 Lucas Torró,CA Osasuna,https://www.transfermarkt.com/lucas-torro/profil/spieler/213670,,,,,,,,la_liga
+#10 Aimar Oroz,CA Osasuna,https://www.transfermarkt.com/aimar-oroz/profil/spieler/634131,,,,,,,,la_liga
+#2 Iker Benito,CA Osasuna,https://www.transfermarkt.com/iker-benito/profil/spieler/710679,,,,,,,,la_liga
+#24 Alejandro Catena,CA Osasuna,https://www.transfermarkt.com/alejandro-catena/profil/spieler/449796,,,,,,,,la_liga
+#19 Valentin Rosier,CA Osasuna,https://www.transfermarkt.com/valentin-rosier/profil/spieler/441170,,,,,,,,la_liga
+#15 Raúl Moro,CA Osasuna,https://www.transfermarkt.com/raul-moro/profil/spieler/624942,,,,,,,,la_liga
+#9 Raúl García,CA Osasuna,https://www.transfermarkt.com/raul-garcia/profil/spieler/631002,,,,,,,,la_liga
+#23 Abel Bretones,CA Osasuna,https://www.transfermarkt.com/abel-bretones/profil/spieler/658115,,,,,,,,la_liga
+#11 Kike Barja,CA Osasuna,https://www.transfermarkt.com/kike-barja/profil/spieler/298575,,,,,,,,la_liga
+#7 Jon Moncayola,CA Osasuna,https://www.transfermarkt.com/jon-moncayola/profil/spieler/552425,,,,,,,,la_liga
+#8 Iker Muñoz,CA Osasuna,https://www.transfermarkt.com/iker-munoz/profil/spieler/710677,,,,,,,,la_liga
+#13 Aitor Fernández,CA Osasuna,https://www.transfermarkt.com/aitor-fernandez/profil/spieler/118997,,,,,,,,la_liga
+#14 Rubén García,CA Osasuna,https://www.transfermarkt.com/ruben-garcia/profil/spieler/213260,,,,,,,,la_liga
+#1 Sergio Herrera,CA Osasuna,https://www.transfermarkt.com/sergio-herrera/profil/spieler/248738,,,,,,,,la_liga
+#5 Jorge Herrando,CA Osasuna,https://www.transfermarkt.com/jorge-herrando/profil/spieler/555500,,,,,,,,la_liga
+#29 Asier Osambela,CA Osasuna,https://www.transfermarkt.com/asier-osambela/profil/spieler/1038512,,,,,,,,la_liga
+#17 Ante Budimir,CA Osasuna,https://www.transfermarkt.com/ante-budimir/profil/spieler/46413,,,,,,,,la_liga
+#16 Moi Gómez,CA Osasuna,https://www.transfermarkt.com/moi-gomez/profil/spieler/175449,,,,,,,,la_liga
+#22 Enzo Boyomo,CA Osasuna,https://www.transfermarkt.com/enzo-boyomo/profil/spieler/541555,,,,,,,,la_liga
+#9 Juan Carlos Arana,Racing Santander,https://www.transfermarkt.com/juan-carlos-arana/profil/spieler/461631,,,,,,,,la_liga
+#14 Maguette Gueye,Racing Santander,https://www.transfermarkt.com/maguette-gueye/profil/spieler/933795,,,,,,,,la_liga
+#3 Mario García,Racing Santander,https://www.transfermarkt.com/mario-garcia/profil/spieler/889459,,,,,,,,la_liga
+#6 Íñigo Sainz-Maza,Racing Santander,https://www.transfermarkt.com/inigo-sainz-maza/profil/spieler/522730,,,,,,,,la_liga
+#13 Simon Eriksson,Racing Santander,https://www.transfermarkt.com/simon-eriksson/profil/spieler/1088712,,,,,,,,la_liga
+#19 Gustavo Puerta,Racing Santander,https://www.transfermarkt.com/gustavo-puerta/profil/spieler/936981,,,,,,,,la_liga
+Sergio Canales,Racing Santander,https://www.transfermarkt.com/sergio-canales/profil/spieler/66106,,,,,,,,la_liga
+Facundo González,Racing Santander,https://www.transfermarkt.com/facundo-gonzalez/profil/spieler/825199,,,,,,,,la_liga
+Asier Villalibre,Racing Santander,https://www.transfermarkt.com/asier-villalibre/profil/spieler/251897,,,,,,,,la_liga
+#2 Álvaro Mantilla,Racing Santander,https://www.transfermarkt.com/alvaro-mantilla/profil/spieler/636116,,,,,,,,la_liga
+Yeray Cabanzón,Racing Santander,https://www.transfermarkt.com/yeray-cabanzon/profil/spieler/848514,,,,,,,,la_liga
+#5 Javi Castro,Racing Santander,https://www.transfermarkt.com/javi-castro/profil/spieler/740253,,,,,,,,la_liga
+#4 Manu Hernando,Racing Santander,https://www.transfermarkt.com/manu-hernando/profil/spieler/396161,,,,,,,,la_liga
+#36 Sergio Martínez,Racing Santander,https://www.transfermarkt.com/sergio-martinez/profil/spieler/1393961,,,,,,,,la_liga
+#20 Suleiman Camara,Racing Santander,https://www.transfermarkt.com/suleiman-camara/profil/spieler/707568,,,,,,,,la_liga
+#10 Iñigo Vicente,Racing Santander,https://www.transfermarkt.com/inigo-vicente/profil/spieler/335216,,,,,,,,la_liga
+#1 Jokin Ezkieta,Racing Santander,https://www.transfermarkt.com/jokin-ezkieta/profil/spieler/379548,,,,,,,,la_liga
+Belal Ateya,Racing Santander,https://www.transfermarkt.com/belal-ateya/profil/spieler/1259086,,,,,,,,la_liga
+#7 Giorgi Guliashvili,Racing Santander,https://www.transfermarkt.com/giorgi-guliashvili/profil/spieler/502682,,,,,,,,la_liga
+#32 Jorge Salinas,Racing Santander,https://www.transfermarkt.com/jorge-salinas/profil/spieler/1262996,,,,,,,,la_liga
+#11 Andrés Martín,Racing Santander,https://www.transfermarkt.com/andres-martin/profil/spieler/531277,,,,,,,,la_liga
+#8 Aritz Aldasoro,Racing Santander,https://www.transfermarkt.com/aritz-aldasoro/profil/spieler/663258,,,,,,,,la_liga
+#2 Dakonam Djené,Getafe CF,https://www.transfermarkt.com/dakonam-djene/profil/spieler/221150,,,,,,,,la_liga
+Peter Federico,Getafe CF,https://www.transfermarkt.com/peter-federico/profil/spieler/710004,,,,,,,,la_liga
+#13 David Soria,Getafe CF,https://www.transfermarkt.com/david-soria/profil/spieler/226012,,,,,,,,la_liga
+Coba da Costa,Getafe CF,https://www.transfermarkt.com/coba-da-costa/profil/spieler/1033005,,,,,,,,la_liga
+#31 Ismael Bekhoucha,Getafe CF,https://www.transfermarkt.com/ismael-bekhoucha/profil/spieler/1164331,,,,,,,,la_liga
+#3 Abdel Abqar,Getafe CF,https://www.transfermarkt.com/abdel-abqar/profil/spieler/559979,,,,,,,,la_liga
+Christantus Uche,Getafe CF,https://www.transfermarkt.com/christantus-uche/profil/spieler/1124005,,,,,,,,la_liga
+Juan Berrocal,Getafe CF,https://www.transfermarkt.com/juan-berrocal/profil/spieler/461843,,,,,,,,la_liga
+#9 Borja Mayoral,Getafe CF,https://www.transfermarkt.com/borja-mayoral/profil/spieler/298976,,,,,,,,la_liga
+Sebastián Boselli,Getafe CF,https://www.transfermarkt.com/sebastian-boselli/profil/spieler/898352,,,,,,,,la_liga
+Mario Martín,Getafe CF,https://www.transfermarkt.com/mario-martin/profil/spieler/948273,,,,,,,,la_liga
+Martín Satriano,Getafe CF,https://www.transfermarkt.com/martin-satriano/profil/spieler/640109,,,,,,,,la_liga
+#14 Javi Muñoz,Getafe CF,https://www.transfermarkt.com/javi-munoz/profil/spieler/282421,,,,,,,,la_liga
+#7 Juanmi,Getafe CF,https://www.transfermarkt.com/juanmi/profil/spieler/126737,,,,,,,,la_liga
+#1 Jiri Letacek,Getafe CF,https://www.transfermarkt.com/jiri-letacek/profil/spieler/339079,,,,,,,,la_liga
+#26 Davinchi,Getafe CF,https://www.transfermarkt.com/davinchi/profil/spieler/1268764,,,,,,,,la_liga
+#17 Kiko Femenía,Getafe CF,https://www.transfermarkt.com/kiko-femenia/profil/spieler/76467,,,,,,,,la_liga
+Yvan Neyou,Getafe CF,https://www.transfermarkt.com/yvan-neyou/profil/spieler/469669,,,,,,,,la_liga
+#18 Álex Sancris,Getafe CF,https://www.transfermarkt.com/alex-sancris/profil/spieler/560705,,,,,,,,la_liga
+#37 Rafa Rodríguez,Málaga CF,https://www.transfermarkt.com/rafa-rodriguez/profil/spieler/1057394,,,,,,,,la_liga
+#35 Aarón Ochoa,Málaga CF,https://www.transfermarkt.com/aaron-ochoa/profil/spieler/1109577,,,,,,,,la_liga
+#23 Izan Merino,Málaga CF,https://www.transfermarkt.com/izan-merino/profil/spieler/1078436,,,,,,,,la_liga
+Pablo Arriaza,Málaga CF,https://www.transfermarkt.com/pablo-arriaza/profil/spieler/1057392,,,,,,,,la_liga
+#7 Haitam Abaida,Málaga CF,https://www.transfermarkt.com/haitam-abaida/profil/spieler/667996,,,,,,,,la_liga
+#16 Diego Murillo,Málaga CF,https://www.transfermarkt.com/diego-murillo/profil/spieler/635930,,,,,,,,la_liga
+#8 Juanpe Jiménez,Málaga CF,https://www.transfermarkt.com/juanpe-jimenez/profil/spieler/455066,,,,,,,,la_liga
+#3 Carlos Puga,Málaga CF,https://www.transfermarkt.com/carlos-puga/profil/spieler/776703,,,,,,,,la_liga
+Moussa Diarra,Málaga CF,https://www.transfermarkt.com/moussa-diarra/profil/spieler/923080,,,,,,,,la_liga
+#24 Julen Lobete,Málaga CF,https://www.transfermarkt.com/julen-lobete/profil/spieler/625654,,,,,,,,la_liga
+#11 Joaquín Muñoz,Málaga CF,https://www.transfermarkt.com/joaquin-munoz/profil/spieler/396334,,,,,,,,la_liga
+#4 Einar Galilea,Málaga CF,https://www.transfermarkt.com/einar-galilea/profil/spieler/251046,,,,,,,,la_liga
+#21 Adrián Niño,Málaga CF,https://www.transfermarkt.com/adrian-nino/profil/spieler/926849,,,,,,,,la_liga
+#6 Ramón Enríquez,Málaga CF,https://www.transfermarkt.com/ramon-enriquez/profil/spieler/567222,,,,,,,,la_liga
+#10 David Larrubia,Málaga CF,https://www.transfermarkt.com/david-larrubia/profil/spieler/635939,,,,,,,,la_liga
+#1 Alfonso Herrero,Málaga CF,https://www.transfermarkt.com/alfonso-herrero/profil/spieler/129478,,,,,,,,la_liga
+#36 Ángel Recio,Málaga CF,https://www.transfermarkt.com/angel-recio/profil/spieler/897521,,,,,,,,la_liga
+#18 Dani Sánchez,Málaga CF,https://www.transfermarkt.com/dani-sanchez/profil/spieler/622951,,,,,,,,la_liga
+#31 Rafita Garrido,Málaga CF,https://www.transfermarkt.com/rafita-garrido/profil/spieler/1064717,,,,,,,,la_liga
+#22 Dani Lorenzo,Málaga CF,https://www.transfermarkt.com/dani-lorenzo/profil/spieler/960562,,,,,,,,la_liga
+#9 Chupe,Málaga CF,https://www.transfermarkt.com/chupe/profil/spieler/780817,,,,,,,,la_liga
+Álex Pastor,Málaga CF,https://www.transfermarkt.com/alex-pastor/profil/spieler/398056,,,,,,,,la_liga
+#13 Carlos López,Málaga CF,https://www.transfermarkt.com/carlos-lopez/profil/spieler/1004298,,,,,,,,la_liga

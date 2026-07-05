@@ -2,8 +2,8 @@ import pandas as pd
 import os
 import codecs
 
-INPUT_CSV = "scraper/output/premier_league_players_new.csv"
-OUTPUT_CSV = "scraper/output/premier_league_players_clean.csv"
+INPUT_CSV = "scraper/output/all_leagues_players.csv"
+OUTPUT_CSV = "scraper/output/all_leagues_players_clean.csv"
 
 def detect_encoding_simple(filepath):
     """
